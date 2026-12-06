@@ -1,0 +1,114 @@
+{
+  "updatedAt": "2026-12-06T17:25:00+01:00",
+  "alerts": [
+    {
+      "startsAt": "2026-12-05T10:00:00+01:00",
+      "endsAt": "2026-12-06T20:00:00+01:00",
+      "title": "Feria del Automóvil en Feria Valencia (sábado 5 y domingo 6)",
+      "place": "Feria Valencia, avenida de les Fires (Benimàmet), València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Sábado 5 y domingo 6 de diciembre (último día), coincidiendo el sábado con la Expo 42K del Maratón: más visitantes y tráfico en los accesos a Feria Valencia (CV-35 y avenida de les Fires). La web oficial no publica el horario de 2026; la prensa indica de 10:00 a 20:00. Demanda de vuelta hacia el centro a última hora de la tarde.",
+      "source": "https://www.feriavalencia.com/calendario/",
+      "sourceName": "Feria Valencia (calendario)"
+    },
+    {
+      "startsAt": "2026-12-06T04:00:00+01:00",
+      "endsAt": "2026-12-07T11:59:00+01:00",
+      "title": "Aviso amarillo por lluvias hasta el lunes 7 por la mañana (València y litoral sur)",
+      "place": "València ciudad, litoral norte y litoral sur de Valencia (l'Horta, la Ribera, la Safor)",
+      "zone": "Otra zona",
+      "kind": "lluvia",
+      "level": "medio",
+      "detail": "AEMET mantiene el aviso amarillo por lluvias: en el litoral norte de Valencia (incluye València ciudad, sobre todo el sur de la zona) AEMET lo amplía hasta las 05:59 del lunes 7, con hasta 20 mm en una hora y 60 mm en 12 horas; en el litoral sur de Valencia sigue hasta las 11:59 del lunes 7, con hasta 20 mm en una hora y 80 mm en 12 horas. Coincide con el Maratón y el concierto de Niña Pastori: con lluvia sube la demanda de taxi, sobre todo a la salida de la meta y de los eventos. Precaución en la V-31, A-7, V-30 y accesos a l'Horta Sud; no cruces barrancos ni pasos inferiores inundados. Fuente: AEMET.",
+      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "sourceName": "AEMET (avisos meteorológicos)"
+    },
+    {
+      "startsAt": "2026-12-06T19:30:00+01:00",
+      "endsAt": "2026-12-06T23:30:00+01:00",
+      "title": "Niña Pastori en el Auditorio Roig Arena",
+      "place": "Sala Auditorio Roig Arena (acceso D8-D10), avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Domingo 6 de diciembre a las 21:00 en la sala Auditorio del Roig Arena, entradas agotadas; apertura de puertas a las 19:30. Salida de público hacia las 23:00. Ojo: mismo día que el Maratón y con lluvia prevista, revisa si siguen cortes en la zona por la tarde.",
+      "source": "https://www.roigarena.com/es/event/nina-pastori-20261206/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-07T08:00:00+01:00",
+      "endsAt": "2026-12-07T18:00:00+01:00",
+      "title": "Crucero Mein Schiff 4 en el puerto (7/12)",
+      "place": "Terminal de cruceros, puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Lunes 7 de diciembre: escala del Mein Schiff 4, llegada prevista a las 08:00 y salida a las 18:00, con unos 2.500 pasajeros (coincide con el Clio). Buena demanda desde la terminal hacia el centro y la Ciudad de las Artes por la mañana y de vuelta al puerto a primera hora de la tarde (antes de las 17:00). Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-07T08:00:00+01:00",
+      "endsAt": "2026-12-07T20:00:00+01:00",
+      "title": "Crucero Clio en el puerto (7/12)",
+      "place": "Terminal de cruceros, puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "bajo",
+      "detail": "Lunes 7 de diciembre: escala del crucero Clio, llegada prevista a las 08:00 y salida a las 20:00, con unos 95 pasajeros. Barco pequeño: demanda moderada desde la terminal hacia el centro por la mañana. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-07T19:00:00+01:00",
+      "endsAt": "2026-12-07T23:59:00+01:00",
+      "title": "Bunbury en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "alto",
+      "detail": "Lunes 7 de diciembre a las 20:30 en la sala principal del Roig Arena (Nuevas Mutaciones Tour 2026). Llegadas de público desde las 19:00 y salida masiva hacia las 23:00; buena zona para esperar a la salida.",
+      "source": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-08T07:00:00+01:00",
+      "endsAt": "2026-12-08T19:00:00+01:00",
+      "title": "Crucero Seven Seas Navigator en el puerto (8/12)",
+      "place": "Terminal de cruceros, puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "bajo",
+      "detail": "Martes 8 de diciembre (festivo): escala del Seven Seas Navigator, llegada prevista a las 07:00 y salida a las 19:00, con unos 530 pasajeros. Demanda moderada desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-08T19:00:00+01:00",
+      "endsAt": "2026-12-08T23:59:00+01:00",
+      "title": "Jay Wheeler en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "alto",
+      "detail": "Martes 8 de diciembre (festivo) a las 20:30 en el Roig Arena; apertura de puertas a las 19:00. Llegadas de público desde las 19:00 y salida masiva hacia las 23:00; buena zona para esperar a la salida.",
+      "source": "https://www.roigarena.com/es/event/jay-wheeler-20261208/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-09T18:00:00+01:00",
+      "endsAt": "2026-12-09T21:30:00+01:00",
+      "title": "Valencia Basket - Mirai Euskotren en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 9 de diciembre a las 19:00 en el Roig Arena. Llegadas de público desde las 18:00 y salida hacia las 21:00; demanda moderada a la salida.",
+      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-euskotren-20261209/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    }
+  ],
+  "traffic": []
+}
