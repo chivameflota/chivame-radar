@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-06T17:25:00+01:00",
+  "updatedAt": "2026-12-06T21:20:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-05T10:00:00+01:00",
-      "endsAt": "2026-12-06T20:00:00+01:00",
-      "title": "Feria del Automóvil en Feria Valencia (sábado 5 y domingo 6)",
-      "place": "Feria Valencia, avenida de les Fires (Benimàmet), València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 5 y domingo 6 de diciembre (último día), coincidiendo el sábado con la Expo 42K del Maratón: más visitantes y tráfico en los accesos a Feria Valencia (CV-35 y avenida de les Fires). La web oficial no publica el horario de 2026; la prensa indica de 10:00 a 20:00. Demanda de vuelta hacia el centro a última hora de la tarde.",
-      "source": "https://www.feriavalencia.com/calendario/",
-      "sourceName": "Feria Valencia (calendario)"
-    },
     {
       "startsAt": "2026-12-06T04:00:00+01:00",
       "endsAt": "2026-12-07T11:59:00+01:00",
