@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-07T07:25:00+01:00",
+  "updatedAt": "2026-12-07T13:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-06T04:00:00+01:00",
-      "endsAt": "2026-12-07T11:59:00+01:00",
-      "title": "Aviso amarillo por lluvias en el litoral sur de Valencia hasta las 12:00 del lunes 7",
-      "place": "Litoral sur de Valencia (l'Horta Sud, la Ribera, la Safor)",
-      "zone": "Otra zona",
-      "kind": "lluvia",
-      "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por lluvias en el litoral sur de Valencia hasta las 11:59 del lunes 7, con hasta 20 mm en una hora y 80 mm en 12 horas. En el litoral norte (incluye València ciudad) el aviso terminó a las 06:00, aunque la probabilidad de lluvia sigue alta esta mañana. Con lluvia sube la demanda de taxi a primera hora. Precaución en la V-31, A-7, V-30 y accesos a l'Horta Sud; no cruces barrancos ni pasos inferiores inundados. Fuente: AEMET.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "sourceName": "AEMET (avisos meteorológicos)"
-    },
     {
       "startsAt": "2026-12-07T08:00:00+01:00",
       "endsAt": "2026-12-07T18:00:00+01:00",
