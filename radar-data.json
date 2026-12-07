@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:25:00+01:00",
+  "updatedAt": "2026-12-07T19:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-07T08:00:00+01:00",
-      "endsAt": "2026-12-07T18:00:00+01:00",
-      "title": "Crucero Mein Schiff 4 en el puerto (7/12)",
-      "place": "Terminal de cruceros, puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Lunes 7 de diciembre: escala del Mein Schiff 4, llegada prevista a las 08:00 y salida a las 18:00, con unos 2.500 pasajeros (coincide con el Clio). Buena demanda desde la terminal hacia el centro y la Ciudad de las Artes por la mañana y de vuelta al puerto a primera hora de la tarde (antes de las 17:00). Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-07T08:00:00+01:00",
       "endsAt": "2026-12-07T20:00:00+01:00",
