@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:20:00+01:00",
+  "updatedAt": "2026-12-07T01:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-06T04:00:00+01:00",
@@ -9,21 +9,9 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por lluvias: en el litoral norte de Valencia (incluye València ciudad, sobre todo el sur de la zona) AEMET lo amplía hasta las 05:59 del lunes 7, con hasta 20 mm en una hora y 60 mm en 12 horas; en el litoral sur de Valencia sigue hasta las 11:59 del lunes 7, con hasta 20 mm en una hora y 80 mm en 12 horas. Coincide con el Maratón y el concierto de Niña Pastori: con lluvia sube la demanda de taxi, sobre todo a la salida de la meta y de los eventos. Precaución en la V-31, A-7, V-30 y accesos a l'Horta Sud; no cruces barrancos ni pasos inferiores inundados. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por lluvias: en el litoral norte de Valencia (incluye València ciudad) hasta las 05:59 del lunes 7, con hasta 20 mm en una hora y 60 mm en 12 horas; en el litoral sur de Valencia hasta las 11:59 del lunes 7, con hasta 20 mm en una hora y 80 mm en 12 horas. Con lluvia sube la demanda de taxi a primera hora. Precaución en la V-31, A-7, V-30 y accesos a l'Horta Sud; no cruces barrancos ni pasos inferiores inundados. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos meteorológicos)"
-    },
-    {
-      "startsAt": "2026-12-06T19:30:00+01:00",
-      "endsAt": "2026-12-06T23:30:00+01:00",
-      "title": "Niña Pastori en el Auditorio Roig Arena",
-      "place": "Sala Auditorio Roig Arena (acceso D8-D10), avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Domingo 6 de diciembre a las 21:00 en la sala Auditorio del Roig Arena, entradas agotadas; apertura de puertas a las 19:30. Salida de público hacia las 23:00. Ojo: mismo día que el Maratón y con lluvia prevista, revisa si siguen cortes en la zona por la tarde.",
-      "source": "https://www.roigarena.com/es/event/nina-pastori-20261206/",
-      "sourceName": "Roig Arena (agenda oficial)"
     },
     {
       "startsAt": "2026-12-07T08:00:00+01:00",
@@ -95,6 +83,30 @@
       "level": "bajo",
       "detail": "Miércoles 9 de diciembre a las 19:00 en el Roig Arena. Llegadas de público desde las 18:00 y salida hacia las 21:00; demanda moderada a la salida.",
       "source": "https://www.roigarena.com/es/event/valencia-basket-vs-euskotren-20261209/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-10T19:30:00+01:00",
+      "endsAt": "2026-12-10T23:00:00+01:00",
+      "title": "Valencia Basket - Crvena Zvezda (Euroliga) en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 10 de diciembre a las 20:30 en el Roig Arena (Euroliga). Llegadas de público desde las 19:30 y salida hacia las 22:30. Coincide con Alex Ubago en el Auditorio: mucha gente en la zona a la salida.",
+      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-Crvena-20261210/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-10T20:00:00+01:00",
+      "endsAt": "2026-12-10T23:30:00+01:00",
+      "title": "Alex Ubago en el Auditorio Roig Arena",
+      "place": "Sala Auditorio Roig Arena (acceso D8-D10), avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Jueves 10 de diciembre a las 21:00 en la sala Auditorio del Roig Arena; apertura de puertas a las 20:00. Salida de público hacia las 23:00, poco después del partido de Euroliga.",
+      "source": "https://www.roigarena.com/es/event/alex-ubago-20261210/",
       "sourceName": "Roig Arena (agenda oficial)"
     }
   ],
