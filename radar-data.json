@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:25:00+01:00",
+  "updatedAt": "2026-12-07T03:35:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-06T04:00:00+01:00",
@@ -84,6 +84,18 @@
       "detail": "Miércoles 9 de diciembre a las 19:00 en el Roig Arena. Llegadas de público desde las 18:00 y salida hacia las 21:00; demanda moderada a la salida.",
       "source": "https://www.roigarena.com/es/event/valencia-basket-vs-euskotren-20261209/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-10T17:30:00+01:00",
+      "endsAt": "2026-12-10T23:30:00+01:00",
+      "title": "Ópera Lohengrin en el Palau de les Arts (estreno)",
+      "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
+      "zone": "Ciudad de las Artes",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 10 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (estreno de Lohengrin, de Wagner; más funciones el 13, 16, 19 y 22 de diciembre). Llegadas de público desde las 17:30. Es una ópera larga con descansos: la salida será a última hora de la noche, buena zona para esperar a la salida. Coincide con los eventos del Roig Arena.",
+      "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
+      "sourceName": "Les Arts (programación oficial)"
     },
     {
       "startsAt": "2026-12-10T19:30:00+01:00",
