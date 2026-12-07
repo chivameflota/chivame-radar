@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-07T19:25:00+01:00",
+  "updatedAt": "2026-12-07T21:20:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-07T08:00:00+01:00",
-      "endsAt": "2026-12-07T20:00:00+01:00",
-      "title": "Crucero Clio en el puerto (7/12)",
-      "place": "Terminal de cruceros, puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "bajo",
-      "detail": "Lunes 7 de diciembre: escala del crucero Clio, llegada prevista a las 08:00 y salida a las 20:00, con unos 95 pasajeros. Barco pequeño: demanda moderada desde la terminal hacia el centro por la mañana. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-07T19:00:00+01:00",
       "endsAt": "2026-12-07T23:59:00+01:00",
