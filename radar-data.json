@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-07T21:20:00+01:00",
+  "updatedAt": "2026-12-08T01:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-07T19:00:00+01:00",
-      "endsAt": "2026-12-07T23:59:00+01:00",
-      "title": "Bunbury en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "alto",
-      "detail": "Lunes 7 de diciembre a las 20:30 en la sala principal del Roig Arena (Nuevas Mutaciones Tour 2026). Llegadas de público desde las 19:00 y salida masiva hacia las 23:00; buena zona para esperar a la salida.",
-      "source": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
     {
       "startsAt": "2026-12-08T07:00:00+01:00",
       "endsAt": "2026-12-08T19:00:00+01:00",
@@ -83,6 +71,30 @@
       "level": "bajo",
       "detail": "Jueves 10 de diciembre a las 21:00 en la sala Auditorio del Roig Arena; apertura de puertas a las 20:00. Salida de público hacia las 23:00, poco después del partido de Euroliga.",
       "source": "https://www.roigarena.com/es/event/alex-ubago-20261210/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-11T19:00:00+01:00",
+      "endsAt": "2026-12-11T23:59:00+01:00",
+      "title": "Love of Lesbian en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "alto",
+      "detail": "Viernes 11 de diciembre: apertura de puertas a las 19:00, telonero a las 19:40 y concierto a las 21:00 en la sala principal del Roig Arena (último concierto antes de la pausa del grupo). Llegadas de público desde las 19:00 y salida masiva hacia las 23:30; buena zona para esperar a la salida. Coincide con Hens en el Auditorio.",
+      "source": "https://www.roigarena.com/es/event/Love-of-lesbian-20261211/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-11T20:00:00+01:00",
+      "endsAt": "2026-12-11T23:30:00+01:00",
+      "title": "Hens en el Auditorio Roig Arena",
+      "place": "Sala Auditorio Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Viernes 11 de diciembre a las 21:00 en la sala Auditorio del Roig Arena. Salida de público hacia las 23:00, a la vez que Love of Lesbian en la sala principal: mucha gente en la zona.",
+      "source": "https://www.roigarena.com/es/event/hens-20261211/",
       "sourceName": "Roig Arena (agenda oficial)"
     }
   ],
