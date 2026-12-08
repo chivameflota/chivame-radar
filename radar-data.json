@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-08T01:25:00+01:00",
+  "updatedAt": "2026-12-08T19:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-08T07:00:00+01:00",
-      "endsAt": "2026-12-08T19:00:00+01:00",
-      "title": "Crucero Seven Seas Navigator en el puerto (8/12)",
-      "place": "Terminal de cruceros, puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "bajo",
-      "detail": "Martes 8 de diciembre (festivo): escala del Seven Seas Navigator, llegada prevista a las 07:00 y salida a las 19:00, con unos 530 pasajeros. Demanda moderada desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-08T19:00:00+01:00",
       "endsAt": "2026-12-08T23:59:00+01:00",
