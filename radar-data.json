@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-09T03:30:00+01:00",
+  "updatedAt": "2026-12-09T23:20:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-09T18:00:00+01:00",
-      "endsAt": "2026-12-09T21:30:00+01:00",
-      "title": "Valencia Basket - Mirai Euskotren en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Miércoles 9 de diciembre a las 19:00 en el Roig Arena. Llegadas de público desde las 18:00 y salida hacia las 21:00; demanda moderada a la salida.",
-      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-euskotren-20261209/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
     {
       "startsAt": "2026-12-10T17:30:00+01:00",
       "endsAt": "2026-12-10T23:30:00+01:00",
