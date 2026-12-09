@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-08T19:25:00+01:00",
+  "updatedAt": "2026-12-09T01:30:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-08T19:00:00+01:00",
-      "endsAt": "2026-12-08T23:59:00+01:00",
-      "title": "Jay Wheeler en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "alto",
-      "detail": "Martes 8 de diciembre (festivo) a las 20:30 en el Roig Arena; apertura de puertas a las 19:00. Llegadas de público desde las 19:00 y salida masiva hacia las 23:00; buena zona para esperar a la salida.",
-      "source": "https://www.roigarena.com/es/event/jay-wheeler-20261208/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
     {
       "startsAt": "2026-12-09T18:00:00+01:00",
       "endsAt": "2026-12-09T21:30:00+01:00",
@@ -84,20 +72,55 @@
       "detail": "Viernes 11 de diciembre a las 21:00 en la sala Auditorio del Roig Arena. Salida de público hacia las 23:00, a la vez que Love of Lesbian en la sala principal: mucha gente en la zona.",
       "source": "https://www.roigarena.com/es/event/hens-20261211/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-12T07:00:00+01:00",
+      "endsAt": "2026-12-12T21:00:00+01:00",
+      "title": "Crucero MSC Sinfonia en el puerto (12/12)",
+      "place": "Terminal de cruceros, puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Sábado 12 de diciembre: escala del MSC Sinfonia, llegada prevista a las 07:00 y salida a las 21:00, con unos 2.160 pasajeros. Demanda desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-12T13:00:00+01:00",
+      "endsAt": "2026-12-12T16:30:00+01:00",
+      "title": "Levante UD - Deportivo Alavés en el Ciutat de València",
+      "place": "Estadio Ciutat de València, calle de San Vicente de Paúl, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Sábado 12 de diciembre a las 14:00 (LALIGA EA SPORTS). Llegadas de público desde las 13:00 y salida hacia las 16:00; buena zona para esperar a la salida.",
+      "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
+      "sourceName": "LALIGA (calendario oficial)"
+    },
+    {
+      "startsAt": "2026-12-12T18:30:00+01:00",
+      "endsAt": "2026-12-12T23:59:00+01:00",
+      "title": "Melendi en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "alto",
+      "detail": "Sábado 12 de diciembre a las 20:30 en el Roig Arena; apertura de puertas a las 18:30 (repite el domingo 13). Llegadas de público desde las 18:30 y salida masiva hacia las 23:00; buena zona para esperar a la salida. Coincide con Sofía Ellar en el Auditorio.",
+      "source": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261212/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-12T20:00:00+01:00",
+      "endsAt": "2026-12-12T23:30:00+01:00",
+      "title": "Sofía Ellar en el Auditorio Roig Arena",
+      "place": "Sala Auditorio Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Sábado 12 de diciembre a las 21:00 en la sala Auditorio del Roig Arena; apertura de puertas a las 20:00. Salida de público hacia las 23:00, a la vez que Melendi en la sala principal: mucha gente en la zona.",
+      "source": "https://www.roigarena.com/es/event/sofia-ellar-20261212/",
+      "sourceName": "Roig Arena (agenda oficial)"
     }
   ],
-  "traffic": [
-    {
-      "startsAt": "2026-12-08T16:00:00+01:00",
-      "endsAt": "2026-12-08T23:59:00+01:00",
-      "title": "Operación retorno del puente: tráfico denso en salidas de València (8/12)",
-      "place": "Salidas de València por la A-3 (Madrid) y la A-7 / V-31 (sur)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Martes 8 de diciembre (festivo): segunda fase de la operación retorno del puente de la Constitución-Inmaculada de la DGT, para quienes vuelven a comunidades donde el lunes 7 fue festivo (Madrid, Andalucía, Murcia, Castilla y León, Aragón, entre otras). La DGT prevé intensidades elevadas entre las 16:00 y las 23:00; es probable que las salidas de València hacia Madrid y hacia el sur vayan más cargadas. El dispositivo termina a medianoche. Fuente: DGT.",
-      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261203-operacion-especial-trafico-constitucion-inmaculada/",
-      "sourceName": "DGT (nota de prensa)"
-    }
-  ]
+  "traffic": []
 }
