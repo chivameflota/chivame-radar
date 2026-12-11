@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:30:00+01:00",
+  "updatedAt": "2026-12-11T15:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-11T18:45:00+01:00",
@@ -60,6 +60,18 @@
       "detail": "Sábado 12 de diciembre a las 14:00 (LALIGA EA SPORTS). Llegadas de público desde las 13:00 y salida hacia las 16:00; buena zona para esperar a la salida.",
       "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
       "sourceName": "LALIGA (calendario oficial)"
+    },
+    {
+      "startsAt": "2026-12-12T18:15:00+01:00",
+      "endsAt": "2026-12-12T21:15:00+01:00",
+      "title": "Orquestra de València en el Palau de la Música (12/12)",
+      "place": "Sala Iturbi, Palau de la Música, paseo de la Alameda, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Sábado 12 de diciembre a las 19:00 en la Sala Iturbi del Palau de la Música (concierto de abono de la Orquestra de València). Llegadas de público desde las 18:15 y salida hacia las 21:00 por el paseo de la Alameda, a la vez que los controles de Navidad en el centro.",
+      "source": "https://www.valencia.es/documents/d/guest/agenda-palau-de-la-m_sica-diciembre-2026",
+      "sourceName": "Ayuntamiento de València (agenda del Palau de la Música)"
     },
     {
       "startsAt": "2026-12-12T18:30:00+01:00",
