@@ -1,41 +1,17 @@
 {
-  "updatedAt": "2026-12-10T13:30:00+01:00",
+  "updatedAt": "2026-12-11T01:30:00+01:00",
   "alerts": [
     {
-      "startsAt": "2026-12-10T17:30:00+01:00",
-      "endsAt": "2026-12-10T23:30:00+01:00",
-      "title": "Ópera Lohengrin en el Palau de les Arts (estreno)",
+      "startsAt": "2026-12-11T18:45:00+01:00",
+      "endsAt": "2026-12-11T22:00:00+01:00",
+      "title": "Recital de Lawrence Brownlee en el Palau de les Arts",
       "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
       "zone": "Ciudad de las Artes",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Jueves 10 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (estreno de Lohengrin, de Wagner; más funciones el 13, 16, 19 y 22 de diciembre). Llegadas de público desde las 17:30. Es una ópera larga con descansos: la salida será a última hora de la noche, buena zona para esperar a la salida. Coincide con los eventos del Roig Arena.",
-      "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
-      "sourceName": "Les Arts (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-10T19:30:00+01:00",
-      "endsAt": "2026-12-10T23:00:00+01:00",
-      "title": "Valencia Basket - Crvena Zvezda (Euroliga) en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Jueves 10 de diciembre a las 20:30 en el Roig Arena (Euroliga). Llegadas de público desde las 19:30 y salida hacia las 22:30. Coincide con Alex Ubago en el Auditorio: mucha gente en la zona a la salida.",
-      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-Crvena-20261210/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-10T20:00:00+01:00",
-      "endsAt": "2026-12-10T23:30:00+01:00",
-      "title": "Alex Ubago en el Auditorio Roig Arena",
-      "place": "Sala Auditorio Roig Arena (acceso D8-D10), avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
       "kind": "concierto",
       "level": "bajo",
-      "detail": "Jueves 10 de diciembre a las 21:00 en la sala Auditorio del Roig Arena; apertura de puertas a las 20:00. Salida de público hacia las 23:00, poco después del partido de Euroliga.",
-      "source": "https://www.roigarena.com/es/event/alex-ubago-20261210/",
-      "sourceName": "Roig Arena (agenda oficial)"
+      "detail": "Viernes 11 de diciembre a las 19:30 en la Sala Principal del Palau de les Arts (recital de lied del tenor Lawrence Brownlee). Llegadas de público desde las 18:45 y salida hacia las 21:30, antes de la salida de los conciertos del Roig Arena.",
+      "source": "https://www.lesarts.com/es/programacion/c/1299-lawrence-brownlee.html",
+      "sourceName": "Les Arts (programación oficial)"
     },
     {
       "startsAt": "2026-12-11T19:00:00+01:00",
