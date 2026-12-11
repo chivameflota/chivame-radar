@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-11T15:30:00+01:00",
+  "updatedAt": "2026-12-11T23:20:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-11T18:45:00+01:00",
-      "endsAt": "2026-12-11T22:00:00+01:00",
-      "title": "Recital de Lawrence Brownlee en el Palau de les Arts",
-      "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Viernes 11 de diciembre a las 19:30 en la Sala Principal del Palau de les Arts (recital de lied del tenor Lawrence Brownlee). Llegadas de público desde las 18:45 y salida hacia las 21:30, antes de la salida de los conciertos del Roig Arena.",
-      "source": "https://www.lesarts.com/es/programacion/c/1299-lawrence-brownlee.html",
-      "sourceName": "Les Arts (programación oficial)"
-    },
     {
       "startsAt": "2026-12-11T19:00:00+01:00",
       "endsAt": "2026-12-11T23:59:00+01:00",
