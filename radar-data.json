@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-12T17:25:00+01:00",
+  "updatedAt": "2026-12-12T21:20:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-12T07:00:00+01:00",
-      "endsAt": "2026-12-12T21:00:00+01:00",
-      "title": "Crucero MSC Sinfonia en el puerto (12/12)",
-      "place": "Terminal de cruceros, puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Sábado 12 de diciembre: escala del MSC Sinfonia, llegada prevista a las 07:00 y salida a las 21:00, con unos 2.160 pasajeros. Demanda desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horario según la previsión de Valenciaport; la escala se confirma 24 h antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
-    },
-    {
-      "startsAt": "2026-12-12T18:15:00+01:00",
-      "endsAt": "2026-12-12T21:15:00+01:00",
-      "title": "Orquestra de València en el Palau de la Música (12/12)",
-      "place": "Sala Iturbi, Palau de la Música, paseo de la Alameda, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Sábado 12 de diciembre a las 19:00 en la Sala Iturbi del Palau de la Música (concierto de abono de la Orquestra de València). Llegadas de público desde las 18:15 y salida hacia las 21:00 por el paseo de la Alameda, a la vez que los controles de Navidad en el centro.",
-      "source": "https://www.valencia.es/documents/d/guest/agenda-palau-de-la-m_sica-diciembre-2026",
-      "sourceName": "Ayuntamiento de València (agenda del Palau de la Música)"
-    },
     {
       "startsAt": "2026-12-12T18:30:00+01:00",
       "endsAt": "2026-12-12T23:59:00+01:00",
