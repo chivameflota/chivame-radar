@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:25:00+01:00",
+  "updatedAt": "2026-12-13T11:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-13T17:00:00+01:00",
@@ -99,18 +99,6 @@
     }
   ],
   "traffic": [
-    {
-      "startsAt": "2026-12-13T08:30:00+01:00",
-      "endsAt": "2026-12-13T10:30:00+01:00",
-      "title": "Carrera Pas Ras al Port: cortes en la Marina y el Cabanyal (13/12)",
-      "place": "Marina de València (norte y sur) y paseo de la playa del Cabanyal, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Domingo 13 de diciembre de 9:00 a 10:30: carrera Pas Ras al Port, con nuevo recorrido por la Marina norte y sur y la playa del Cabanyal. Habrá cortes de tráfico en la zona durante la prueba; evita el frente marítimo a esas horas. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/val/mobilitat/incidencies-i-previsions",
-      "sourceName": "Ayuntamiento de València (incidencias y previsiones)"
-    },
     {
       "startsAt": "2026-12-13T17:00:00+01:00",
       "endsAt": "2026-12-13T22:00:00+01:00",
