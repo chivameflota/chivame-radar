@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:25:00+01:00",
+  "updatedAt": "2026-12-13T09:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-13T17:00:00+01:00",
@@ -48,6 +48,18 @@
       "detail": "Martes 15 de diciembre a las 21:00 en la sala Auditorio del Roig Arena. Salida de público hacia las 23:00, poco después del final del partido del Valencia Basket: mucha gente en la zona.",
       "source": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-16T07:30:00+01:00",
+      "endsAt": "2026-12-16T18:00:00+01:00",
+      "title": "Crucero Celestyal Discovery en el puerto (16/12)",
+      "place": "Terminal de cruceros, Puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Miércoles 16 de diciembre: escala del Celestyal Discovery, llegada prevista a las 8:00 y salida a las 18:00 (unas 1.580 personas según la previsión del puerto). Demanda de taxi desde la terminal hacia el centro por la mañana y regreso al puerto antes de las 17:00. La escala se confirma 24 h antes. Fuente: Autoridad Portuaria de València.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
     },
     {
       "startsAt": "2026-12-16T17:30:00+01:00",
