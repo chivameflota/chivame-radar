@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-12T23:25:00+01:00",
+  "updatedAt": "2026-12-13T01:35:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-12T18:30:00+01:00",
-      "endsAt": "2026-12-12T23:59:00+01:00",
-      "title": "Melendi en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "alto",
-      "detail": "Sábado 12 de diciembre a las 20:30 en el Roig Arena; apertura de puertas a las 18:30 (repite el domingo 13). Llegadas de público desde las 18:30 y salida masiva hacia las 23:00; buena zona para esperar a la salida. Coincide con Sofía Ellar en el Auditorio.",
-      "source": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261212/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-12T20:00:00+01:00",
-      "endsAt": "2026-12-12T23:30:00+01:00",
-      "title": "Sofía Ellar en el Auditorio Roig Arena",
-      "place": "Sala Auditorio Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Sábado 12 de diciembre a las 21:00 en la sala Auditorio del Roig Arena; apertura de puertas a las 20:00. Salida de público hacia las 23:00, a la vez que Melendi en la sala principal: mucha gente en la zona.",
-      "source": "https://www.roigarena.com/es/event/sofia-ellar-20261212/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
     {
       "startsAt": "2026-12-13T17:00:00+01:00",
       "endsAt": "2026-12-13T23:00:00+01:00",
@@ -71,6 +47,30 @@
       "level": "bajo",
       "detail": "Martes 15 de diciembre a las 21:00 en la sala Auditorio del Roig Arena. Salida de público hacia las 23:00, poco después del final del partido del Valencia Basket: mucha gente en la zona.",
       "source": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-16T18:30:00+01:00",
+      "endsAt": "2026-12-16T22:00:00+01:00",
+      "title": "Valencia Basket - Emlak Konut en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Miércoles 16 de diciembre a las 19:30 en el Roig Arena (partido de baloncesto del Valencia Basket). Llegadas de público desde las 18:30 y salida hacia las 21:30; buena zona para esperar a la salida. Coincide con Raya Real en el Auditorio.",
+      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-konut-202612/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-16T19:30:00+01:00",
+      "endsAt": "2026-12-16T23:00:00+01:00",
+      "title": "Raya Real en el Auditorio Roig Arena",
+      "place": "Sala Auditorio Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Miércoles 16 de diciembre a las 20:30 en la sala Auditorio del Roig Arena. Salida de público hacia las 22:30, poco después del final del partido del Valencia Basket: mucha gente en la zona.",
+      "source": "https://www.roigarena.com/es/event/raya-real-20261216/",
       "sourceName": "Roig Arena (agenda oficial)"
     }
   ],
