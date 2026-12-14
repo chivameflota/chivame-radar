@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-13T23:20:00+01:00",
+  "updatedAt": "2026-12-14T01:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-13T18:30:00+01:00",
-      "endsAt": "2026-12-13T23:59:00+01:00",
-      "title": "Melendi en el Roig Arena (13/12)",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "alto",
-      "detail": "Domingo 13 de diciembre a las 20:30 en el Roig Arena (segunda fecha). Llegadas de público desde las 18:30 y salida masiva hacia las 23:00; buena zona para esperar a la salida.",
-      "source": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261213/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
     {
       "startsAt": "2026-12-15T19:30:00+01:00",
       "endsAt": "2026-12-15T23:00:00+01:00",
