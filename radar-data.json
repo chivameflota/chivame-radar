@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:25:00+01:00",
+  "updatedAt": "2026-12-15T01:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-15T19:30:00+01:00",
@@ -72,6 +72,30 @@
       "detail": "Miércoles 16 de diciembre a las 20:30 en la sala Auditorio del Roig Arena. Salida de público hacia las 22:30, poco después del final del partido del Valencia Basket: mucha gente en la zona.",
       "source": "https://www.roigarena.com/es/event/raya-real-20261216/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-18T17:00:00+01:00",
+      "endsAt": "2026-12-18T21:30:00+01:00",
+      "title": "Japan Sound Quest en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Viernes 18 de diciembre a las 18:00 en el Roig Arena (concierto de música de videojuegos). Llegadas de público desde las 17:00 y salida prevista hacia las 21:00; buena zona para esperar a la salida.",
+      "source": "https://www.roigarena.com/es/event/japan-sound-quest-20261218/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-18T18:45:00+01:00",
+      "endsAt": "2026-12-18T22:00:00+01:00",
+      "title": "Concierto sinfónico (Manacorda) en el Palau de les Arts",
+      "place": "Auditori, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
+      "zone": "Ciudad de las Artes",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Viernes 18 de diciembre a las 19:30 en el Auditori del Palau de les Arts (Cuarta de Mahler, dir. Antonello Manacorda). Salida de público hacia las 21:15.",
+      "source": "https://www.lesarts.com/es/programacion.html",
+      "sourceName": "Les Arts (programación oficial)"
     }
   ],
   "traffic": []
