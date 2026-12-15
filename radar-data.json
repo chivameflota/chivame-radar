@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:30:00+01:00",
+  "updatedAt": "2026-12-15T07:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-15T19:30:00+01:00",
@@ -98,5 +98,18 @@
       "sourceName": "Les Arts (programación oficial)"
     }
   ],
-  "traffic": []
+  "traffic": [
+    {
+      "startsAt": "2026-12-18T17:00:00+01:00",
+      "endsAt": "2026-12-18T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (desde el 18/12)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Desde el viernes 18 de diciembre y cada día hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    }
+  ]
 }
