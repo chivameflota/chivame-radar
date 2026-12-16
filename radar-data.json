@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:20:00+01:00",
+  "updatedAt": "2026-12-16T21:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-16T09:00:00+01:00",
@@ -57,7 +57,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre cielo cubierto con tormenta por la mañana (probabilidad de lluvia del 100 % entre las 6:00 y las 12:00), viernes 18 lluvia de madrugada y por la mañana (95 % entre las 0:00 y las 12:00) y sábado 19 lluvia escasa por la tarde (75 % entre las 12:00 y las 24:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre cielo cubierto con tormenta por la mañana (probabilidad de lluvia del 100 % entre las 6:00 y las 12:00), viernes 18 lluvia de madrugada y por la mañana (95 % entre las 0:00 y las 12:00) y sábado 19 lluvia escasa por la tarde (65 % entre las 12:00 y las 24:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
