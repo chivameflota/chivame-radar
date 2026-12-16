@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:30:00+01:00",
+  "updatedAt": "2026-12-16T13:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-16T07:30:00+01:00",
@@ -12,6 +12,18 @@
       "detail": "Miércoles 16 de diciembre: escala del Celestyal Discovery, llegada prevista a las 8:00 y salida a las 18:00 (unas 1.580 personas según la previsión del puerto). Demanda de taxi desde la terminal hacia el centro por la mañana y regreso al puerto antes de las 17:00. La escala se confirma 24 h antes. Fuente: Autoridad Portuaria de València.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
       "sourceName": "Valenciaport (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-16T09:00:00+01:00",
+      "endsAt": "2026-12-17T19:00:00+01:00",
+      "title": "Cumbre de drones EDOS en Feria Valencia (16 y 17/12)",
+      "place": "Feria Valencia, avenida de las Ferias s/n, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 16 y jueves 17 de diciembre: congreso y exposición profesional de operadores de drones en Feria Valencia (se esperan más de 1.200 visitantes profesionales). Posibles carreras desde Feria Valencia hacia el centro, hoteles y aeropuerto al terminar la jornada, sobre todo por la tarde. Horario diario no confirmado en la web oficial.",
+      "source": "https://feriavalencia.com/calendario/",
+      "sourceName": "Feria Valencia (calendario oficial)"
     },
     {
       "startsAt": "2026-12-16T17:30:00+01:00",
