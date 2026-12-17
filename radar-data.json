@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:25:00+01:00",
+  "updatedAt": "2026-12-17T01:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-16T09:00:00+01:00",
@@ -14,42 +14,6 @@
       "sourceName": "Feria Valencia (calendario oficial)"
     },
     {
-      "startsAt": "2026-12-16T17:30:00+01:00",
-      "endsAt": "2026-12-16T23:30:00+01:00",
-      "title": "Ópera Lohengrin en el Palau de les Arts (16/12)",
-      "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Miércoles 16 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (duración 4 h 35 min con descansos). Llegadas de público desde las 17:30 y salida hacia las 23:05, poco después de la salida del Valencia Basket y Raya Real en el Roig Arena.",
-      "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
-      "sourceName": "Les Arts (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-16T18:30:00+01:00",
-      "endsAt": "2026-12-16T22:00:00+01:00",
-      "title": "Valencia Basket - Emlak Konut en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Miércoles 16 de diciembre a las 19:30 en el Roig Arena (partido de baloncesto del Valencia Basket). Llegadas de público desde las 18:30 y salida hacia las 21:30; buena zona para esperar a la salida. Coincide con Raya Real en el Auditorio.",
-      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-konut-202612/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-16T19:30:00+01:00",
-      "endsAt": "2026-12-16T23:00:00+01:00",
-      "title": "Raya Real en el Auditorio Roig Arena",
-      "place": "Sala Auditorio Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Miércoles 16 de diciembre a las 20:30 en la sala Auditorio del Roig Arena. Salida de público hacia las 22:30, poco después del final del partido del Valencia Basket: mucha gente en la zona.",
-      "source": "https://www.roigarena.com/es/event/raya-real-20261216/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
       "startsAt": "2026-12-17T06:00:00+01:00",
       "endsAt": "2026-12-19T23:59:00+01:00",
       "title": "Lluvia y tormenta previstas el jueves por la mañana, el viernes de madrugada y el sábado por la tarde",
@@ -57,7 +21,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre cielo cubierto con tormenta por la mañana (probabilidad de lluvia del 100 % entre las 6:00 y las 12:00), viernes 18 lluvia de madrugada y por la mañana (95 % entre las 0:00 y las 12:00) y sábado 19 lluvia escasa por la tarde (65 % entre las 12:00 y las 24:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre cielo cubierto con tormenta por la mañana (probabilidad de lluvia del 100 % entre las 6:00 y las 12:00), viernes 18 lluvia de madrugada y por la mañana (100 % entre las 0:00 y las 12:00) y sábado 19 lluvia escasa por la tarde (65 % entre las 12:00 y las 24:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
@@ -143,6 +107,30 @@
       "level": "bajo",
       "detail": "Sábado 19 de diciembre a las 19:00 (puertas 18:15) en la sala Auditorio del Roig Arena. Salida de público hacia las 21:00, con el festival Locos por la Música aún en marcha en la sala grande.",
       "source": "https://www.roigarena.com/es/event/toni-pons-20261219/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-20T11:30:00+01:00",
+      "endsAt": "2026-12-20T15:00:00+01:00",
+      "title": "Valencia Basket - La Laguna Tenerife en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 20 de diciembre a las 12:30 en el Roig Arena (partido de baloncesto del Valencia Basket). Llegadas de público desde las 11:30 y salida hacia las 14:30; buena zona para esperar a la salida.",
+      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-TENERIFE-20261220/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-20T16:45:00+01:00",
+      "endsAt": "2026-12-20T20:00:00+01:00",
+      "title": "Valencia Basket - Cadi La Seu (femenino) en el Roig Arena",
+      "place": "Roig Arena, avenida del Professor López Piñero, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 20 de diciembre a las 17:30 en el Roig Arena (partido de baloncesto femenino del Valencia Basket). Salida de público hacia las 19:30.",
+      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-cadi-20261220/",
       "sourceName": "Roig Arena (agenda oficial)"
     }
   ],
