@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:30:00+01:00",
+  "updatedAt": "2026-12-17T11:20:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-16T09:00:00+01:00",
@@ -16,12 +16,12 @@
     {
       "startsAt": "2026-12-17T06:00:00+01:00",
       "endsAt": "2026-12-19T23:59:00+01:00",
-      "title": "Lluvia y tormenta previstas el jueves por la mañana, el viernes por la mañana y el sábado por la tarde",
+      "title": "Lluvia y tormenta previstas el jueves hasta media tarde, el viernes por la mañana y el sábado por la tarde",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre cielo cubierto con tormenta por la mañana (probabilidad de lluvia del 100 % entre las 6:00 y las 12:00 y del 40 % entre las 12:00 y las 18:00; seco por la noche), viernes 18 lluvia por la mañana (100 % entre las 6:00 y las 12:00; seco de madrugada y por la tarde) y sábado 19 lluvia escasa por la tarde (65 % entre las 12:00 y las 24:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo): jueves 17 de diciembre lluvia por la mañana (probabilidad del 100 % entre las 6:00 y las 12:00) y tormenta con lluvia escasa por la tarde (75 % entre las 12:00 y las 18:00; seco por la noche), viernes 18 lluvia escasa por la mañana (100 % entre las 6:00 y las 12:00, 25 % por la tarde; seco de madrugada y por la noche) y sábado 19 lluvia escasa por la tarde, coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
