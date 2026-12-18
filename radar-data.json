@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-18T05:25:00+01:00",
+  "updatedAt": "2026-12-18T11:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-18T06:00:00+01:00",
       "endsAt": "2026-12-19T23:59:00+01:00",
-      "title": "Lluvia y posible tormenta el viernes por la mañana y lluvia escasa el sábado por la tarde",
+      "title": "Lluvia escasa y posible tormenta hasta las 13:00 del viernes; sábado con viento y poca lluvia",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo): jueves 17 por la noche seco. Viernes 18 lluvia escasa por la mañana (100 % entre las 6:00 y las 12:00, con un 60 % de probabilidad de tormenta entre las 7:00 y las 13:00; 20 % por la tarde; seco de madrugada y por la noche) y sábado 19 lluvia escasa por la tarde (50 % a partir de las 12:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Domingo 20 seco. Más demanda de taxi y tráfico más lento. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): viernes 18 lluvia escasa hasta las 13:00 (100 % entre las 7:00 y las 13:00, con un 55 % de probabilidad de tormenta); tarde y noche secas. Sábado 19 por la mañana seco; por la tarde y la noche, poca lluvia (10 % entre las 13:00 y las 19:00 y 20 % a partir de las 19:00) y viento con rachas de hasta 45 km/h entre las 11:00 y las 16:00, coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena. Domingo 20 seco. Más demanda de taxi y tráfico más lento mientras llueva. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
