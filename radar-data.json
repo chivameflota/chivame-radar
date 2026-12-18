@@ -1,41 +1,17 @@
 {
-  "updatedAt": "2026-12-18T21:20:00+01:00",
+  "updatedAt": "2026-12-18T23:20:00+01:00",
   "alerts": [
     {
-      "startsAt": "2026-12-18T21:00:00+01:00",
+      "startsAt": "2026-12-18T23:00:00+01:00",
       "endsAt": "2026-12-21T23:59:00+01:00",
       "title": "Noche seca; viento del oeste del sábado al lunes y lluvia probable el lunes por la tarde",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): noche del viernes 18 seca y con poco viento. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (10 % de 12:00 a 18:00 y 20 % a partir de las 18:00). Domingo 20: seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: rachas de hasta 50 km/h por la mañana y lluvia probable por la tarde (60 %); más demanda de taxi y tráfico lento a la salida del trabajo si llueve. AEMET tiene aviso amarillo por viento el sábado (12:00-20:00) solo en el interior de la provincia, no en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): resto de la noche del viernes 18 seca. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (20 % de 12:00 a 18:00 y 15 % a partir de las 18:00). Domingo 20: casi seco, viento del oeste con rachas de hasta 50 km/h. Lunes 21: rachas de hasta 50 km/h por la mañana y lluvia probable por la tarde (60 %); más demanda de taxi y tráfico lento a la salida del trabajo si llueve. AEMET tiene aviso amarillo por viento el sábado (12:00-20:00) solo en el interior de la provincia, no en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-18T17:00:00+01:00",
-      "endsAt": "2026-12-18T21:30:00+01:00",
-      "title": "Japan Sound Quest en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Viernes 18 de diciembre a las 18:00 en el Roig Arena (concierto de música de videojuegos). Llegadas de público desde las 17:00 y salida prevista hacia las 21:00; buena zona para esperar a la salida.",
-      "source": "https://www.roigarena.com/es/event/japan-sound-quest-20261218/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-18T18:45:00+01:00",
-      "endsAt": "2026-12-18T22:00:00+01:00",
-      "title": "Concierto sinfónico (Manacorda) en el Palau de les Arts",
-      "place": "Auditori, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Viernes 18 de diciembre a las 19:30 en el Auditori del Palau de les Arts (Cuarta de Mahler, dir. Antonello Manacorda). Salida de público hacia las 21:15.",
-      "source": "https://www.lesarts.com/es/programacion.html",
-      "sourceName": "Les Arts (programación oficial)"
     },
     {
       "startsAt": "2026-12-19T06:30:00+01:00",
@@ -136,14 +112,14 @@
   ],
   "traffic": [
     {
-      "startsAt": "2026-12-18T17:00:00+01:00",
-      "endsAt": "2026-12-18T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (desde el 18/12)",
+      "startsAt": "2026-12-19T17:00:00+01:00",
+      "endsAt": "2026-12-19T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "Desde el viernes 18 de diciembre y cada día hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     }
