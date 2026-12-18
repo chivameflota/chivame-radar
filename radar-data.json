@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:20:00+01:00",
+  "updatedAt": "2026-12-18T05:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-18T06:00:00+01:00",
@@ -120,6 +120,18 @@
       "detail": "Domingo 20 de diciembre a las 17:30 en el Roig Arena (partido de baloncesto femenino del Valencia Basket). Salida de público hacia las 19:30.",
       "source": "https://www.roigarena.com/es/event/valencia-basket-vs-cadi-20261220/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-21T07:30:00+01:00",
+      "endsAt": "2026-12-21T18:00:00+01:00",
+      "title": "Crucero Mein Schiff 4 en el puerto (21/12)",
+      "place": "Terminal de cruceros, Puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Lunes 21 de diciembre: escala del Mein Schiff 4, llegada prevista a las 8:00 y salida a las 18:00 (unas 2.500 personas según la previsión del puerto). Demanda de taxi desde la terminal hacia el centro por la mañana y regreso al puerto por la tarde, antes de las 17:00. La escala se confirma 24 h antes. Fuente: Autoridad Portuaria de València.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Valenciaport (previsión de cruceros 2026)"
     }
   ],
   "traffic": [
