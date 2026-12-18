@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-18T19:20:00+01:00",
+  "updatedAt": "2026-12-18T21:20:00+01:00",
   "alerts": [
     {
-      "startsAt": "2026-12-18T19:00:00+01:00",
+      "startsAt": "2026-12-18T21:00:00+01:00",
       "endsAt": "2026-12-21T23:59:00+01:00",
-      "title": "Noche seca; viento fuerte del oeste del sábado al lunes y lluvia el lunes por la tarde",
+      "title": "Noche seca; viento del oeste del sábado al lunes y lluvia probable el lunes por la tarde",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): noche del viernes 18 seca y con poco viento. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 45 km/h entre las 6:00 y las 12:00 (hasta 35 km/h por la tarde), coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (10 % de 12:00 a 18:00 y 20 % a partir de las 18:00). Domingo 20 y lunes 21: viento del oeste con rachas de hasta 55 km/h; domingo seco. Lunes 21 por la tarde, probabilidad de lluvia del 40 %. AEMET tiene aviso amarillo por viento el sábado solo en el interior de la provincia, no en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): noche del viernes 18 seca y con poco viento. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (10 % de 12:00 a 18:00 y 20 % a partir de las 18:00). Domingo 20: seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: rachas de hasta 50 km/h por la mañana y lluvia probable por la tarde (60 %); más demanda de taxi y tráfico lento a la salida del trabajo si llueve. AEMET tiene aviso amarillo por viento el sábado (12:00-20:00) solo en el interior de la provincia, no en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
