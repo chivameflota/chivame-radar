@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T07:20:00+01:00",
+  "updatedAt": "2026-12-19T11:20:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-19T07:00:00+01:00",
       "endsAt": "2026-12-22T12:00:00+01:00",
-      "title": "Sábado con viento del suroeste; rachas del oeste el domingo y lluvia probable del lunes tarde al martes por la mañana",
+      "title": "Sábado con viento del suroeste y algún chubasco por la tarde; rachas del oeste el domingo y lluvia probable del lunes tarde al martes por la mañana",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en València ciudad): sábado 19, mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (20 % de 12:00 a 18:00 y 15 % a partir de las 18:00). Domingo 20: casi seco, viento del oeste con rachas de hasta 50 km/h. Lunes 21: lluvia probable por la tarde (60 %) y martes 22 por la mañana (50 %); más demanda de taxi y tráfico lento a la salida del trabajo y en la entrada del martes si llueve. AEMET tiene aviso amarillo por viento en el interior de la provincia el sábado (12:00-20:00) y el domingo (8:00-24:00), y aviso amarillo marítimo desde la medianoche del sábado y todo el domingo en el litoral sur (viento del oeste y noroeste de 50 a 60 km/h en el mar); ninguno en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en València ciudad): sábado 19, viento del suroeste con rachas de hasta 40-45 km/h y posibilidad de chubascos por la tarde (35 % de 12:00 a 18:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena; noche seca. Domingo 20: seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (75 %). Martes 22 por la mañana: lluvia probable (50 %) y rachas de viento del oeste de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET tiene aviso amarillo por viento en el interior de la provincia el sábado (12:00-20:00) y el domingo (8:00-24:00), y aviso amarillo por fenómenos costeros desde la medianoche del sábado: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta el final del domingo. Ninguno en tierra en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
