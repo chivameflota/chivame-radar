@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:20:00+01:00",
+  "updatedAt": "2026-12-19T01:20:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-18T23:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): resto de la noche del viernes 18 seca. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (20 % de 12:00 a 18:00 y 15 % a partir de las 18:00). Domingo 20: casi seco, viento del oeste con rachas de hasta 50 km/h. Lunes 21: rachas de hasta 50 km/h por la mañana y lluvia probable por la tarde (60 %); más demanda de taxi y tráfico lento a la salida del trabajo si llueve. AEMET tiene aviso amarillo por viento el sábado (12:00-20:00) solo en el interior de la provincia, no en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en el litoral de Valencia): resto de la noche del viernes 18 seca. Sábado 19: mañana seca con viento del suroeste y rachas de hasta 40 km/h, coincidiendo con la llegada de público al Valencia-Espanyol en Mestalla y a Locos por la Música en el Roig Arena; poca lluvia por la tarde y la noche (20 % de 12:00 a 18:00 y 15 % a partir de las 18:00). Domingo 20: casi seco, viento del oeste con rachas de hasta 50 km/h. Lunes 21: rachas de hasta 50 km/h por la mañana y lluvia probable por la tarde (60 %); más demanda de taxi y tráfico lento a la salida del trabajo si llueve. AEMET tiene aviso amarillo por viento en el interior de la provincia el sábado (12:00-20:00) y el domingo (8:00-24:00), y aviso amarillo marítimo el domingo en el litoral sur (viento del oeste y noroeste de 50 a 60 km/h en el mar); ninguno en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
