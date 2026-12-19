@@ -1,41 +1,17 @@
 {
-  "updatedAt": "2026-12-19T17:20:00+01:00",
+  "updatedAt": "2026-12-19T23:20:00+01:00",
   "alerts": [
     {
-      "startsAt": "2026-12-19T07:00:00+01:00",
+      "startsAt": "2026-12-19T23:00:00+01:00",
       "endsAt": "2026-12-22T12:00:00+01:00",
-      "title": "Sábado con viento del suroeste y algún chubasco por la tarde; rachas del oeste el domingo y lluvia probable del lunes tarde al martes por la mañana",
+      "title": "Domingo seco con rachas del oeste; lluvia probable el lunes por la tarde y el martes por la mañana",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en València ciudad): sábado 19, viento del suroeste con rachas de hasta 40-45 km/h y posibilidad de chubascos por la tarde (35 % de 12:00 a 18:00), coincidiendo con el Valencia-Espanyol en Mestalla y Locos por la Música en el Roig Arena; noche seca. Domingo 20: seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (75 %). Martes 22 por la mañana: lluvia probable (50 %) y rachas de viento del oeste de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET tiene aviso amarillo por viento en el interior de la provincia el sábado (12:00-20:00) y el domingo (8:00-24:00), y aviso amarillo por fenómenos costeros desde la medianoche del sábado: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta el final del domingo. Ninguno en tierra en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en València ciudad): domingo 20, seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (80 %). Martes 22 por la mañana: lluvia probable (70 %) y rachas de viento de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros desde la medianoche del sábado: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta el final del domingo. Ninguno en tierra en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-19T06:30:00+01:00",
-      "endsAt": "2026-12-19T21:00:00+01:00",
-      "title": "Crucero MSC Sinfonia en el puerto (19/12)",
-      "place": "Terminal de cruceros, Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Sábado 19 de diciembre: escala del MSC Sinfonia, llegada prevista a las 7:00 y salida a las 21:00 (unas 2.160 personas según la previsión del puerto). Demanda de taxi desde la terminal hacia el centro por la mañana y regreso al puerto por la tarde, antes de las 20:00. La escala se confirma 24 h antes. Fuente: Autoridad Portuaria de València.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
-    },
-    {
-      "startsAt": "2026-12-19T15:00:00+01:00",
-      "endsAt": "2026-12-19T18:45:00+01:00",
-      "title": "Valencia CF - RCD Espanyol en Mestalla",
-      "place": "Estadio de Mestalla, avenida de Suecia, València",
-      "zone": "Mestalla",
-      "kind": "evento",
-      "level": "alto",
-      "detail": "Sábado 19 de diciembre a las 16:15 en Mestalla (LaLiga). Llegadas de público desde las 15:00 y salida hacia las 18:15; tráfico denso en avenida de Aragón, Blasco Ibáñez y avenida de Suecia. Coincide con el festival Locos por la Música en el Roig Arena.",
-      "source": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos",
-      "sourceName": "LaLiga (próximos partidos)"
     },
     {
       "startsAt": "2026-12-19T15:30:00+01:00",
@@ -60,18 +36,6 @@
       "detail": "Sábado 19 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (duración 4 h 35 min con descansos). Llegadas de público desde las 17:30 y salida hacia las 23:05.",
       "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
       "sourceName": "Les Arts (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-19T18:15:00+01:00",
-      "endsAt": "2026-12-19T21:30:00+01:00",
-      "title": "Toni Pons en el Auditorio Roig Arena",
-      "place": "Sala Auditorio Roig Arena (acceso D8-D10), avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Sábado 19 de diciembre a las 19:00 (puertas 18:15) en la sala Auditorio del Roig Arena. Salida de público hacia las 21:00, con el festival Locos por la Música aún en marcha en la sala grande.",
-      "source": "https://www.roigarena.com/es/event/toni-pons-20261219/",
-      "sourceName": "Roig Arena (agenda oficial)"
     },
     {
       "startsAt": "2026-12-20T11:30:00+01:00",
@@ -148,8 +112,8 @@
   ],
   "traffic": [
     {
-      "startsAt": "2026-12-19T17:00:00+01:00",
-      "endsAt": "2026-12-19T22:00:00+01:00",
+      "startsAt": "2026-12-20T17:00:00+01:00",
+      "endsAt": "2026-12-20T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
