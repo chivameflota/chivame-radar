@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:20:00+01:00",
+  "updatedAt": "2026-12-20T01:20:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-19T23:00:00+01:00",
@@ -9,33 +9,9 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en València ciudad): domingo 20, seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (80 %). Martes 22 por la mañana: lluvia probable (70 %) y rachas de viento de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros desde la medianoche del sábado: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta el final del domingo. Ninguno en tierra en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en València ciudad): domingo 20, seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (80 %). Martes 22 por la mañana: lluvia probable (70 %) y rachas de viento de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta las 10:00 del lunes 21. Ninguno en tierra en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-19T15:30:00+01:00",
-      "endsAt": "2026-12-19T23:59:00+01:00",
-      "title": "Festival Locos por la Música en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "alto",
-      "detail": "Sábado 19 de diciembre: puertas a las 16:00 e inicio a las 17:00; la última actuación está anunciada a las 23:20, así que la salida principal será pasada la medianoche. Gran aforo: buena zona para esperar a la salida. Los horarios pueden cambiar.",
-      "source": "https://www.roigarena.com/es/event/locos-por-la-musica-20261219/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-19T17:30:00+01:00",
-      "endsAt": "2026-12-19T23:30:00+01:00",
-      "title": "Ópera Lohengrin en el Palau de les Arts (19/12)",
-      "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 19 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (duración 4 h 35 min con descansos). Llegadas de público desde las 17:30 y salida hacia las 23:05.",
-      "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
-      "sourceName": "Les Arts (programación oficial)"
     },
     {
       "startsAt": "2026-12-20T11:30:00+01:00",
