@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:20:00+01:00",
+  "updatedAt": "2026-12-20T07:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-19T23:00:00+01:00",
@@ -84,6 +84,18 @@
       "detail": "Martes 22 de diciembre a las 20:45 en el Roig Arena (partido de baloncesto del Valencia Basket). Llegadas de público desde las 20:00 y salida hacia las 22:45; buena zona para esperar a la salida.",
       "source": "https://www.roigarena.com/es/event/valencia-basket-vs-hozono-20261222/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-23T19:00:00+01:00",
+      "endsAt": "2026-12-23T22:00:00+01:00",
+      "title": "Bublé Christmas Tribute en el Palau de les Arts (23/12)",
+      "place": "Auditori, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
+      "zone": "Ciudad de las Artes",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Miércoles 23 de diciembre a las 19:30 en el Auditori del Palau de les Arts (concierto de Navidad). Llegadas de público desde las 19:00 y salida hacia las 21:30.",
+      "source": "https://www.lesarts.com/es/programacion/c/1441-buble-christmas-tribute.html",
+      "sourceName": "Les Arts (programación oficial)"
     }
   ],
   "traffic": [
