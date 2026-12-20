@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:25:00+01:00",
+  "updatedAt": "2026-12-20T11:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-19T23:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en València ciudad): domingo 20, seco, viento del oeste con rachas de hasta 45 km/h. Lunes 21: lluvia probable por la tarde (80 %). Martes 22 por la mañana: lluvia probable (70 %) y rachas de viento de hasta 70 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta las 10:00 del lunes 21. Ninguno en tierra en València ciudad. Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en València ciudad): domingo 20, seco, viento del oeste con rachas de hasta 50 km/h. Lunes 21: lluvia muy probable por la tarde (75 % de 12:00 a 18:00 y 50 % de 18:00 a 24:00). Martes 22 por la mañana: lluvia probable (75 %) y rachas de hasta 50 km/h por la tarde. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros: en el litoral norte de Valencia hasta las 15:00 del domingo y en el litoral sur hasta las 10:00 del lunes 21. Ninguno en tierra en València ciudad. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
