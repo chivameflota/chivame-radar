@@ -1,29 +1,17 @@
 {
-  "updatedAt": "2026-12-20T15:20:00+01:00",
+  "updatedAt": "2026-12-20T21:20:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-19T23:00:00+01:00",
       "endsAt": "2026-12-23T12:00:00+01:00",
-      "title": "Lluvia probable el lunes por la tarde y el martes por la mañana; rachas de viento hasta el miércoles",
+      "title": "Lluvia muy probable el lunes por la tarde y el martes por la mañana; rachas de viento hasta el miércoles",
       "place": "València ciudad y litoral norte de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en tierra en València ciudad): domingo 20, seco, rachas de hasta 40 km/h por la noche. Lunes 21: lluvia muy probable por la tarde (75 % de 12:00 a 18:00 y 50 % de 18:00 a 24:00). Martes 22 por la mañana: lluvia probable (75 %) y rachas de hasta 50 km/h por la tarde. Miércoles 23 por la mañana: seco con rachas de hasta 55 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros en el litoral sur de Valencia hasta las 10:00 del lunes 21 (el del litoral norte terminó a las 15:00 del domingo). Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en tierra en València ciudad): noche del domingo 20, seco. Lunes 21: madrugada seca con rachas de hasta 50 km/h; lluvia muy probable por la tarde (90 % de 12:00 a 24:00; 75 % de 12:00 a 18:00 y 50 % de 18:00 a 24:00). Martes 22 por la mañana: lluvia probable (75 %) y rachas de hasta 45 km/h. Miércoles 23 por la mañana: seco con rachas de hasta 60 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes y en la entrada del martes si llueve. AEMET mantiene aviso amarillo por fenómenos costeros en el litoral sur de Valencia hasta las 10:00 del lunes 21 (el del litoral norte terminó a las 15:00 del domingo). Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-20T16:45:00+01:00",
-      "endsAt": "2026-12-20T20:00:00+01:00",
-      "title": "Valencia Basket - Cadi La Seu (femenino) en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Domingo 20 de diciembre a las 17:30 en el Roig Arena (partido de baloncesto femenino del Valencia Basket). Salida de público hacia las 19:30.",
-      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-cadi-20261220/",
-      "sourceName": "Roig Arena (agenda oficial)"
     },
     {
       "startsAt": "2026-12-21T07:30:00+01:00",
