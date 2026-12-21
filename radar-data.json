@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-21T05:25:00+01:00",
+  "updatedAt": "2026-12-21T09:30:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T01:30:00+01:00",
       "endsAt": "2026-12-23T12:00:00+01:00",
-      "title": "Lluvia muy probable el lunes por la tarde; rachas de viento el martes y el miércoles",
+      "title": "Lluvia muy probable el lunes por la tarde; rachas fuertes de viento el martes",
       "place": "València ciudad y litoral de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Previsión oficial (sin aviso activo en tierra en València ciudad): lunes 21, mañana seca con rachas de hasta 45 km/h de madrugada; lluvia muy probable por la tarde (90 % de 12:00 a 18:00 y 45 % de 18:00 a 24:00). Martes 22: lluvia poco probable por la mañana (35 %), tarde seca y rachas de hasta 55-57 km/h. Miércoles 23 por la mañana: seco con rachas de hasta 60 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes si llueve. Costa: AEMET mantiene aviso amarillo por fenómenos costeros en el litoral sur de Valencia hasta las 10:00 del lunes 21 y activa otro en el litoral sur el martes 22 de 15:00 a 24:00; en el litoral norte (València ciudad) no hay aviso. Interior: aviso amarillo por viento en el interior norte y sur de Valencia el martes 22 de 0:00 a 15:00 (precaución en carreteras hacia el interior, como la A-3 o la CV-35). Fuente: AEMET.",
+      "detail": "Previsión oficial (sin aviso activo en tierra en València ciudad): lunes 21, mañana seca; lluvia muy probable por la tarde (90 % de 13:00 a 19:00 y 45 % de 19:00 a 01:00), con rachas de hasta 46-47 km/h. Martes 22: lluvia poco probable (20 % de madrugada, 10 % por la mañana), tarde seca y rachas de hasta 55-61 km/h, sobre todo de 11:00 a 19:00. Miércoles 23 de madrugada: rachas de hasta 59 km/h. Más demanda de taxi y tráfico lento a la salida del trabajo el lunes si llueve. Costa: AEMET mantiene aviso amarillo por fenómenos costeros en el litoral sur de Valencia hasta las 10:00 del lunes 21 y activa otro en el litoral sur el martes 22 de 15:00 a 24:00; en el litoral norte (València ciudad) no hay aviso. Interior: aviso amarillo por viento en el interior norte y sur de Valencia el martes 22 de 0:00 a 15:00 (precaución en carreteras hacia el interior, como la A-3 o la CV-35). Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/municipios/valencia-id46250",
       "sourceName": "AEMET (predicción para València)"
     },
