@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:30:00+01:00",
+  "updatedAt": "2026-12-21T21:23:58+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET amplía el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) a todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros en el litoral norte y sur de Valencia el martes 22 de 12:00 a 24:00. Previsión para València: lunes 21 por la noche, lluvia posible (40 % de 19:00 a 01:00); martes 22, lluvia débil posible de madrugada (50 % de 01:00 a 07:00) y resto del día seco, con rachas de 60-65 km/h de 13:00 a 15:00 y superiores a 50 km/h hasta la medianoche. Miércoles 23 de madrugada: rachas de hasta 49 km/h. Sin emergencias activas según el 112 Comunitat Valenciana. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: lluvia posible el lunes 21 por la noche (40 %) y el martes 22 de madrugada (50 % hasta las 06:00); resto del martes seco, con las rachas más fuertes entre las 12:00 y las 18:00 (hasta 72 km/h hacia las 17:00) y de unos 50 km/h o más hasta las 22:00. Miércoles 23 de madrugada: rachas de hasta 56 km/h hasta las 02:00. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
@@ -38,6 +38,18 @@
       "sourceName": "Les Arts (programación oficial)"
     },
     {
+      "startsAt": "2026-12-22T19:00:00+01:00",
+      "endsAt": "2026-12-22T22:00:00+01:00",
+      "title": "Concierto de Vasko Vassilev en el Palau de la Música (22/12)",
+      "place": "Sala Iturbi, Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Martes 22 de diciembre a las 19:30 en la Sala Iturbi del Palau de la Música. Llegadas de público desde las 19:00 y salida estimada hacia las 21:30. Aviso amarillo por viento a esa hora.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/disfruta-de-la-navidad-en-el-palau-de-la-musica-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
       "startsAt": "2026-12-22T20:00:00+01:00",
       "endsAt": "2026-12-22T23:00:00+01:00",
       "title": "Valencia Basket - Hozono Global Jairis en el Roig Arena",
@@ -60,12 +72,36 @@
       "detail": "Miércoles 23 de diciembre a las 19:30 en el Auditori del Palau de les Arts (concierto de Navidad). Llegadas de público desde las 19:00 y salida hacia las 21:30.",
       "source": "https://www.lesarts.com/es/programacion/c/1441-buble-christmas-tribute.html",
       "sourceName": "Les Arts (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-24T20:00:00+01:00",
+      "endsAt": "2026-12-25T12:00:00+01:00",
+      "title": "Nochebuena: Metrovalencia reduce el servicio la noche del 24 y la mañana del 25",
+      "place": "Red de metro y tranvía de València y área metropolitana",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Metrovalencia reduce el servicio de trenes y tranvías la noche del jueves 24 y la mañana del viernes 25 de diciembre. Puede haber más demanda de taxi antes y después de las cenas de Nochebuena y la mañana de Navidad. La franja de este aviso es orientativa: consulta los horarios exactos en la web de Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/",
+      "sourceName": "Metrovalencia (FGV)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-21T17:00:00+01:00",
       "endsAt": "2026-12-21T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-22T17:00:00+01:00",
+      "endsAt": "2026-12-22T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
