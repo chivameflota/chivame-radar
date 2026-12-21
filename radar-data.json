@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:23:58+01:00",
+  "updatedAt": "2026-12-21T23:23:38+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,21 +9,9 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: lluvia posible el lunes 21 por la noche (40 %) y el martes 22 de madrugada (50 % hasta las 06:00); resto del martes seco, con las rachas más fuertes entre las 12:00 y las 18:00 (hasta 72 km/h hacia las 17:00) y de unos 50 km/h o más hasta las 22:00. Miércoles 23 de madrugada: rachas de hasta 56 km/h hasta las 02:00. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: poca lluvia (20 % el lunes 21 por la noche y 30 % el martes 22 hasta las 06:00); resto del martes seco. Rachas de unos 60 km/h hacia las 04:00-05:00, y las más fuertes entre las 11:00 y las 18:00 (hasta 69 km/h hacia las 18:00), con unos 50 km/h el resto de la noche. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-21T19:00:00+01:00",
-      "endsAt": "2026-12-21T22:00:00+01:00",
-      "title": "Gran Concierto de Navidad en el Palau de la Música (21/12)",
-      "place": "Sala Iturbi, Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Lunes 21 de diciembre a las 19:30 en la Sala Iturbi del Palau de la Música (concierto de Navidad de valses y polcas). Llegadas de público desde las 19:00 y salida hacia las 21:30. Si se cumple la lluvia prevista para la tarde del lunes, habrá más demanda de taxi a la salida.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/valses-y-polcas-en-el-gran-concierto-de-navidad-del-palau-de-la-musica",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-22T17:30:00+01:00",
@@ -74,6 +62,18 @@
       "sourceName": "Les Arts (programación oficial)"
     },
     {
+      "startsAt": "2026-12-23T20:00:00+01:00",
+      "endsAt": "2026-12-23T23:00:00+01:00",
+      "title": "Concierto del Orfeó Universitari y Voces8 Scholars en el Palau de la Música (23/12)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Miércoles 23 de diciembre a las 20:30 en el Palau de la Música. Llegadas de público desde las 20:00 y salida estimada hacia las 22:30.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
       "startsAt": "2026-12-24T20:00:00+01:00",
       "endsAt": "2026-12-25T12:00:00+01:00",
       "title": "Nochebuena: Metrovalencia reduce el servicio la noche del 24 y la mañana del 25",
@@ -88,8 +88,8 @@
   ],
   "traffic": [
     {
-      "startsAt": "2026-12-21T17:00:00+01:00",
-      "endsAt": "2026-12-21T22:00:00+01:00",
+      "startsAt": "2026-12-22T17:00:00+01:00",
+      "endsAt": "2026-12-22T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
@@ -100,8 +100,8 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-22T17:00:00+01:00",
-      "endsAt": "2026-12-22T22:00:00+01:00",
+      "startsAt": "2026-12-23T17:00:00+01:00",
+      "endsAt": "2026-12-23T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
