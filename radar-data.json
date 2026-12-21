@@ -1,29 +1,17 @@
 {
-  "updatedAt": "2026-12-21T13:30:00+01:00",
+  "updatedAt": "2026-12-21T19:30:00+01:00",
   "alerts": [
     {
-      "startsAt": "2026-12-21T01:30:00+01:00",
-      "endsAt": "2026-12-23T12:00:00+01:00",
-      "title": "Lluvia casi segura el lunes por la tarde; aviso amarillo por viento el martes por la mañana",
+      "startsAt": "2026-12-21T19:00:00+01:00",
+      "endsAt": "2026-12-23T07:00:00+01:00",
+      "title": "Aviso amarillo por viento todo el martes 22 en el litoral de Valencia (rachas de 70 km/h)",
       "place": "València ciudad y litoral de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Aviso amarillo de AEMET por viento en el litoral norte y sur de Valencia (incluye València ciudad) el martes 22 de 0:00 a 12:00: rachas máximas de 70 km/h del oeste y noroeste, sobre todo en el prelitoral; también en el interior norte y sur de Valencia a la misma hora. Precaución con ramas, toldos y objetos caídos y en carreteras hacia el interior (A-3, CV-35). Costa: aviso amarillo por fenómenos costeros en el litoral norte y sur de Valencia el martes 22 de 12:00 a 24:00. Previsión para València: lunes 21, lluvia casi segura por la tarde (100 % de 13:00 a 19:00 y 40 % de 19:00 a 01:00), con rachas de hasta 48 km/h entre las 15:00 y las 17:00; más demanda de taxi y tráfico lento a la salida del trabajo. Martes 22: lluvia débil posible de madrugada (50 % de 01:00 a 07:00), resto del día seco; rachas de 60-65 km/h de 13:00 a 15:00 y superiores a 50 km/h hasta la noche. Miércoles 23 de madrugada: rachas de hasta 49 km/h. Sin emergencias activas según el 112 Comunitat Valenciana. Fuente: AEMET.",
+      "detail": "AEMET amplía el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) a todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros en el litoral norte y sur de Valencia el martes 22 de 12:00 a 24:00. Previsión para València: lunes 21 por la noche, lluvia posible (40 % de 19:00 a 01:00); martes 22, lluvia débil posible de madrugada (50 % de 01:00 a 07:00) y resto del día seco, con rachas de 60-65 km/h de 13:00 a 15:00 y superiores a 50 km/h hasta la medianoche. Miércoles 23 de madrugada: rachas de hasta 49 km/h. Sin emergencias activas según el 112 Comunitat Valenciana. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-21T07:30:00+01:00",
-      "endsAt": "2026-12-21T18:00:00+01:00",
-      "title": "Crucero Mein Schiff 4 en el puerto (21/12)",
-      "place": "Terminal de cruceros, Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Lunes 21 de diciembre: escala del Mein Schiff 4, llegada prevista a las 8:00 y salida a las 18:00 (unas 2.500 personas según la previsión del puerto). Demanda de taxi desde la terminal hacia el centro por la mañana y regreso al puerto por la tarde, antes de las 17:00. La escala se confirma 24 h antes. Fuente: Autoridad Portuaria de València.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Valenciaport (previsión de cruceros 2026)"
     },
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
