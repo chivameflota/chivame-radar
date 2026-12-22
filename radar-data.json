@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:23:38+01:00",
+  "updatedAt": "2026-12-22T01:23:22+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: poca lluvia (20 % el lunes 21 por la noche y 30 % el martes 22 hasta las 06:00); resto del martes seco. Rachas de unos 60 km/h hacia las 04:00-05:00, y las más fuertes entre las 11:00 y las 18:00 (hasta 69 km/h hacia las 18:00), con unos 50 km/h el resto de la noche. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: poca lluvia (30 % el martes 22 hasta las 06:00); resto del martes seco. Rachas de unos 60 km/h hacia las 04:00-05:00, y las más fuertes entre las 11:00 y las 18:00 (hasta 69 km/h hacia las 18:00); unos 50 km/h el resto de la noche del martes. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
@@ -84,6 +84,18 @@
       "detail": "Metrovalencia reduce el servicio de trenes y tranvías la noche del jueves 24 y la mañana del viernes 25 de diciembre. Puede haber más demanda de taxi antes y después de las cenas de Nochebuena y la mañana de Navidad. La franja de este aviso es orientativa: consulta los horarios exactos en la web de Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (FGV)"
+    },
+    {
+      "startsAt": "2026-12-25T08:30:00+01:00",
+      "endsAt": "2026-12-25T17:00:00+01:00",
+      "title": "Crucero Star Explorer en el puerto (25/12, unos 170 pasajeros)",
+      "place": "Terminal de cruceros, Puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "bajo",
+      "detail": "Viernes 25 de diciembre: llegada prevista a las 9:00 y salida a las 17:00, con unos 172 pasajeros (barco pequeño). Coincide con la mañana de Navidad, con servicio reducido de Metrovalencia. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
     }
   ],
   "traffic": [
@@ -102,6 +114,18 @@
     {
       "startsAt": "2026-12-23T17:00:00+01:00",
       "endsAt": "2026-12-23T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-24T17:00:00+01:00",
+      "endsAt": "2026-12-24T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
