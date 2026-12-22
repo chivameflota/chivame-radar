@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:22:59+01:00",
+  "updatedAt": "2026-12-22T13:23:28+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,9 +9,21 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. En el interior de la provincia, aviso amarillo hasta las 12:00 con rachas de 80 km/h. Costa: aviso amarillo por fenómenos costeros de 12:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m). Previsión para València: sin lluvia. Rachas más fuertes entre las 12:00 y las 15:00 (hasta 61 km/h) y de 19:00 a 23:00 (hasta 63 km/h, hacia las 19:00); unos 50 km/h a medianoche y después amaina durante la madrugada del miércoles 23. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde y la noche, y en carreteras hacia el interior (A-3, CV-35) hasta mediodía. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 12:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m). Previsión para València: sin lluvia. Rachas más fuertes entre las 12:00 y las 15:00 (hasta 61 km/h) y de 19:00 a 23:00 (hasta 63 km/h, hacia las 19:00); unos 50 km/h a medianoche y después amaina durante la madrugada del miércoles 23. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde y la noche. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
+    },
+    {
+      "startsAt": "2026-12-22T13:20:00+01:00",
+      "endsAt": "2026-12-22T15:30:00+01:00",
+      "title": "Metrovalencia: metros y tranvías circulan con retraso (22/12)",
+      "place": "Red de metro y tranvía de València y área metropolitana",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Metrovalencia informa en su web de que trenes y tranvías circulan con retraso (consultado el martes 22 a las 13:23). No indica las líneas afectadas, la causa ni la hora de normalización. Puede haber más demanda de taxi cerca de las estaciones. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/",
+      "sourceName": "Metrovalencia (FGV)"
     },
     {
       "startsAt": "2026-12-22T17:30:00+01:00",
