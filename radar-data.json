@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:24:17+01:00",
+  "updatedAt": "2026-12-22T23:25:43+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 18:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m mar adentro). Previsión para València: sin lluvia. Rachas de unos 55 km/h hasta las 24:00, unos 45 km/h hacia medianoche y amaina rápido desde la 1:00 del miércoles 23 (unos 30 km/h o menos). Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas esta noche. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 18:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m mar adentro). Previsión para València: sin lluvia. Rachas de unos 60 km/h hasta las 24:00, unos 50 km/h en la primera hora del miércoles 23, unos 40 km/h entre la 1:00 y las 3:00 y unos 30 km/h o menos desde las 4:00. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas esta noche. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
@@ -24,54 +24,6 @@
       "detail": "Martes 22 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (duración 4 h 35 min con descansos). Llegadas de público desde las 17:30 y salida hacia las 23:05.",
       "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
       "sourceName": "Les Arts (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-22T19:00:00+01:00",
-      "endsAt": "2026-12-22T22:00:00+01:00",
-      "title": "Concierto de Vasko Vassilev en el Palau de la Música (22/12)",
-      "place": "Sala Iturbi, Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Martes 22 de diciembre a las 19:30 en la Sala Iturbi del Palau de la Música. Llegadas de público desde las 19:00 y salida estimada hacia las 21:30. Aviso amarillo por viento a esa hora.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/disfruta-de-la-navidad-en-el-palau-de-la-musica-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-22T19:30:00+01:00",
-      "endsAt": "2026-12-22T23:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (22/12)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Martes 22 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-22T20:00:00+01:00",
-      "endsAt": "2026-12-22T23:00:00+01:00",
-      "title": "Valencia Basket - Hozono Global Jairis en el Roig Arena",
-      "place": "Roig Arena, avenida del Professor López Piñero, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Martes 22 de diciembre a las 20:45 en el Roig Arena (partido de baloncesto del Valencia Basket). Llegadas de público desde las 20:00 y salida hacia las 22:45; buena zona para esperar a la salida.",
-      "source": "https://www.roigarena.com/es/event/valencia-basket-vs-hozono-20261222/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-22T20:00:00+01:00",
-      "endsAt": "2026-12-22T23:15:00+01:00",
-      "title": "Ballet El Lago de los Cisnes en La Rambleta (22/12)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Martes 22 de diciembre a las 20:30 en La Rambleta (duración 2 h 20 min). Llegadas de público desde las 20:00 y salida estimada hacia las 22:50.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/ballet-el-lago-de-los-cisnes-y-el-cascanueces-en-valencia",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-23T19:00:00+01:00",
@@ -123,6 +75,18 @@
     },
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
+      "endsAt": "2026-12-25T02:00:00+01:00",
+      "title": "Nochebuena: la EMT retira los buses diurnos desde las 20:00 (24/12)",
+      "place": "Red de autobuses de la EMT, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 24 de diciembre: las líneas diurnas de la EMT se retiran de forma progresiva a partir de las 20:00 y se refuerzan las líneas con servicio ampliado. Coincide con el servicio reducido de Metrovalencia esa noche, así que puede haber más demanda de taxi antes y después de las cenas. La hora de fin de este aviso es orientativa.",
+      "source": "https://www.emtvalencia.es/wp/estado-del-servicio/",
+      "sourceName": "EMT València (estado del servicio)"
+    },
+    {
+      "startsAt": "2026-12-24T20:00:00+01:00",
       "endsAt": "2026-12-25T12:00:00+01:00",
       "title": "Nochebuena: Metrovalencia reduce el servicio la noche del 24 y la mañana del 25",
       "place": "Red de metro y tranvía de València y área metropolitana",
@@ -159,18 +123,6 @@
     }
   ],
   "traffic": [
-    {
-      "startsAt": "2026-12-22T17:00:00+01:00",
-      "endsAt": "2026-12-22T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
     {
       "startsAt": "2026-12-23T17:00:00+01:00",
       "endsAt": "2026-12-23T22:00:00+01:00",
