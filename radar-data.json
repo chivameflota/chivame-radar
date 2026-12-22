@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T19:23:04+01:00",
+  "updatedAt": "2026-12-22T21:24:17+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
-      "endsAt": "2026-12-23T03:00:00+01:00",
+      "endsAt": "2026-12-23T01:00:00+01:00",
       "title": "Aviso amarillo por viento hoy martes 22 en el litoral de Valencia (rachas de 70 km/h)",
       "place": "València ciudad y litoral de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 18:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m mar adentro). Previsión para València: sin lluvia. Rachas de 55 a 63 km/h entre las 19:00 y las 23:00, unos 50 km/h hacia medianoche y después amaina durante la madrugada del miércoles 23. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas esta noche. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 18:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m mar adentro). Previsión para València: sin lluvia. Rachas de unos 55 km/h hasta las 24:00, unos 45 km/h hacia medianoche y amaina rápido desde la 1:00 del miércoles 23 (unos 30 km/h o menos). Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas esta noche. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
