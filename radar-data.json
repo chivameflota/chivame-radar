@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:23:22+01:00",
+  "updatedAt": "2026-12-22T07:23:21+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: poca lluvia (30 % el martes 22 hasta las 06:00); resto del martes seco. Rachas de unos 60 km/h hacia las 04:00-05:00, y las más fuertes entre las 11:00 y las 18:00 (hasta 69 km/h hacia las 18:00); unos 50 km/h el resto de la noche del martes. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: sin lluvia el martes 22 desde las 07:00. Rachas más fuertes entre las 11:00 y las 14:00 (hasta 67 km/h) y entre las 17:00 y las 19:00 (hasta 69 km/h); unos 50 km/h el resto de la noche. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
@@ -50,6 +50,18 @@
       "sourceName": "Roig Arena (agenda oficial)"
     },
     {
+      "startsAt": "2026-12-22T20:00:00+01:00",
+      "endsAt": "2026-12-22T23:15:00+01:00",
+      "title": "Ballet El Lago de los Cisnes en La Rambleta (22/12)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Martes 22 de diciembre a las 20:30 en La Rambleta (duración 2 h 20 min). Llegadas de público desde las 20:00 y salida estimada hacia las 22:50.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/ballet-el-lago-de-los-cisnes-y-el-cascanueces-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
       "startsAt": "2026-12-23T19:00:00+01:00",
       "endsAt": "2026-12-23T22:00:00+01:00",
       "title": "Bublé Christmas Tribute en el Palau de les Arts (23/12)",
@@ -72,6 +84,18 @@
       "detail": "Miércoles 23 de diciembre a las 20:30 en el Palau de la Música. Llegadas de público desde las 20:00 y salida estimada hacia las 22:30.",
       "source": "https://palauvalencia.com/",
       "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-23T20:00:00+01:00",
+      "endsAt": "2026-12-23T23:15:00+01:00",
+      "title": "Ballet El Cascanueces en La Rambleta (23/12)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 23 de diciembre a las 20:30 en La Rambleta (duración 2 h 20 min). Llegadas de público desde las 20:00 y salida estimada hacia las 22:50.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/ballet-el-lago-de-los-cisnes-y-el-cascanueces-en-valencia",
+      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
