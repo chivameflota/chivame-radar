@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:23:40+01:00",
+  "updatedAt": "2026-12-22T11:22:59+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. En el interior de la provincia, aviso amarillo hasta las 12:00 con rachas de 80 km/h. Costa: aviso amarillo por fenómenos costeros de 12:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m). Previsión para València: sin lluvia. Rachas más fuertes entre las 11:00 y las 15:00 (hasta 67 km/h) y sobre todo hacia las 18:00 (hasta 76 km/h); unos 50 km/h el resto de la noche y hasta las 02:00 del miércoles 23, después amaina. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. En el interior de la provincia, aviso amarillo hasta las 12:00 con rachas de 80 km/h. Costa: aviso amarillo por fenómenos costeros de 12:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m). Previsión para València: sin lluvia. Rachas más fuertes entre las 12:00 y las 15:00 (hasta 61 km/h) y de 19:00 a 23:00 (hasta 63 km/h, hacia las 19:00); unos 50 km/h a medianoche y después amaina durante la madrugada del miércoles 23. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde y la noche, y en carreteras hacia el interior (A-3, CV-35) hasta mediodía. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
