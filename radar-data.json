@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T07:23:21+01:00",
+  "updatedAt": "2026-12-22T09:23:40+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-21T19:00:00+01:00",
-      "endsAt": "2026-12-23T07:00:00+01:00",
-      "title": "Aviso amarillo por viento todo el martes 22 en el litoral de Valencia (rachas de 70 km/h)",
+      "endsAt": "2026-12-23T03:00:00+01:00",
+      "title": "Aviso amarillo por viento hoy martes 22 en el litoral de Valencia (rachas de 70 km/h)",
       "place": "València ciudad y litoral de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) todo el martes 22, de 0:00 a 24:00: rachas máximas de 70 km/h del oeste y noroeste, por la mañana en el prelitoral y por la tarde-noche en la línea de costa. En el interior de la provincia, aviso amarillo de 0:00 a 12:00 con rachas de 80 km/h. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde-noche, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Costa: aviso amarillo por fenómenos costeros el martes 22 de 12:00 a 24:00 (olas de 2 a 3 m). Previsión para València: sin lluvia el martes 22 desde las 07:00. Rachas más fuertes entre las 11:00 y las 14:00 (hasta 67 km/h) y entre las 17:00 y las 19:00 (hasta 69 km/h); unos 50 km/h el resto de la noche. Miércoles 23 de madrugada: rachas de hasta 57 km/h hasta las 02:00. Fuente: AEMET.",
+      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. En el interior de la provincia, aviso amarillo hasta las 12:00 con rachas de 80 km/h. Costa: aviso amarillo por fenómenos costeros de 12:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m). Previsión para València: sin lluvia. Rachas más fuertes entre las 11:00 y las 15:00 (hasta 67 km/h) y sobre todo hacia las 18:00 (hasta 76 km/h); unos 50 km/h el resto de la noche y hasta las 02:00 del miércoles 23, después amaina. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas por la tarde, y en carreteras hacia el interior (A-3, CV-35) por la mañana. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "sourceName": "AEMET (avisos y predicción para València)"
     },
@@ -35,6 +35,18 @@
       "level": "bajo",
       "detail": "Martes 22 de diciembre a las 19:30 en la Sala Iturbi del Palau de la Música. Llegadas de público desde las 19:00 y salida estimada hacia las 21:30. Aviso amarillo por viento a esa hora.",
       "source": "https://www.visitvalencia.com/agenda-valencia/disfruta-de-la-navidad-en-el-palau-de-la-musica-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-22T19:30:00+01:00",
+      "endsAt": "2026-12-22T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (22/12)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Martes 22 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -72,6 +84,18 @@
       "detail": "Miércoles 23 de diciembre a las 19:30 en el Auditori del Palau de les Arts (concierto de Navidad). Llegadas de público desde las 19:00 y salida hacia las 21:30.",
       "source": "https://www.lesarts.com/es/programacion/c/1441-buble-christmas-tribute.html",
       "sourceName": "Les Arts (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-23T19:30:00+01:00",
+      "endsAt": "2026-12-23T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (23/12)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 23 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-23T20:00:00+01:00",
@@ -120,6 +144,18 @@
       "detail": "Viernes 25 de diciembre: llegada prevista a las 9:00 y salida a las 17:00, con unos 172 pasajeros (barco pequeño). Coincide con la mañana de Navidad, con servicio reducido de Metrovalencia. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
       "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-25T19:00:00+01:00",
+      "endsAt": "2026-12-25T22:30:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (25/12)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Viernes 25 de diciembre a las 19:30 en el Teatro Olympia. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
