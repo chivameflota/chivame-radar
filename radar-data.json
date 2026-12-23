@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:25:43+01:00",
+  "updatedAt": "2026-12-23T01:24:05+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-21T19:00:00+01:00",
-      "endsAt": "2026-12-23T01:00:00+01:00",
-      "title": "Aviso amarillo por viento hoy martes 22 en el litoral de Valencia (rachas de 70 km/h)",
-      "place": "València ciudad y litoral de Valencia",
-      "zone": "Otra zona",
-      "kind": "lluvia",
-      "level": "medio",
-      "detail": "AEMET mantiene el aviso amarillo por viento en el litoral norte y sur de Valencia (incluye València ciudad) hasta las 24:00 del martes 22: rachas máximas de 70 km/h del noroeste. Costa: aviso amarillo por fenómenos costeros de 18:00 a 24:00 (viento de 50 a 60 km/h y olas de 2 a 3 m mar adentro). Previsión para València: sin lluvia. Rachas de unos 60 km/h hasta las 24:00, unos 50 km/h en la primera hora del miércoles 23, unos 40 km/h entre la 1:00 y las 3:00 y unos 30 km/h o menos desde las 4:00. Precaución con ramas, toldos y objetos caídos, sobre todo en paseos marítimos, puerto y playas esta noche. Fuente: AEMET.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-      "sourceName": "AEMET (avisos y predicción para València)"
-    },
-    {
-      "startsAt": "2026-12-22T17:30:00+01:00",
-      "endsAt": "2026-12-22T23:30:00+01:00",
-      "title": "Ópera Lohengrin en el Palau de les Arts (22/12, última función)",
-      "place": "Sala Principal, Palau de les Arts, Ciutat de les Arts i les Ciències, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Martes 22 de diciembre a las 18:30 en la Sala Principal del Palau de les Arts (duración 4 h 35 min con descansos). Llegadas de público desde las 17:30 y salida hacia las 23:05.",
-      "source": "https://www.lesarts.com/es/programacion/c/1286-lohengrin.html",
-      "sourceName": "Les Arts (programación oficial)"
-    },
     {
       "startsAt": "2026-12-23T19:00:00+01:00",
       "endsAt": "2026-12-23T22:00:00+01:00",
@@ -120,6 +96,66 @@
       "detail": "Viernes 25 de diciembre a las 19:30 en el Teatro Olympia. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-26T06:30:00+01:00",
+      "endsAt": "2026-12-26T21:00:00+01:00",
+      "title": "Crucero MSC Sinfonia en el puerto (26/12, unos 2.160 pasajeros)",
+      "place": "Terminal de cruceros, Puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Sábado 26 de diciembre: llegada prevista a las 7:00 y salida a las 21:00, con unos 2.160 pasajeros como máximo. Puede haber demanda desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-26T16:30:00+01:00",
+      "endsAt": "2026-12-26T20:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 17:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-26T17:15:00+01:00",
+      "endsAt": "2026-12-26T20:30:00+01:00",
+      "title": "Rudolph, el musical en el Auditorio Roig Arena (26/12, entradas agotadas)",
+      "place": "Sala Auditorio Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Sábado 26 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: llegadas desde las 17:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261226/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-26T18:30:00+01:00",
+      "endsAt": "2026-12-26T21:30:00+01:00",
+      "title": "Concierto de María Parrado y la Orquesta Sinfónica Belles Arts en el Palau de la Música (26/12)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre a las 19:00 en el Palau de la Música. Llegadas de público desde las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-26T20:00:00+01:00",
+      "endsAt": "2026-12-26T23:59:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 20:30)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre a las 20:30 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 20:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
@@ -150,6 +186,18 @@
     {
       "startsAt": "2026-12-25T17:00:00+01:00",
       "endsAt": "2026-12-25T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-26T17:00:00+01:00",
+      "endsAt": "2026-12-26T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
