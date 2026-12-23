@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:23:51+01:00",
+  "updatedAt": "2026-12-23T17:24:57+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-23T19:00:00+01:00",
@@ -242,6 +242,18 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-26T18:30:00+01:00",
+      "endsAt": "2026-12-26T20:30:00+01:00",
+      "title": "Carrera San Silvestre en Castellar-l'Oliveral: desvíos de la EMT (26/12, desde las 18:30)",
+      "place": "Castellar-l'Oliveral, València (entrada a Castellar, avenida del Doctor Ruiz i Comes y camino del Tremolar)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre, a partir de las 18:30: la EMT desvía sus autobuses en Castellar-l'Oliveral por la carrera San Silvestre. Los buses evitan el recorrido habitual por el interior del barrio, así que puede haber calles cortadas al paso de la carrera. Calcula más tiempo para entrar o salir de Castellar. La hora de fin no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.emtvalencia.es/wp/wp-content/uploads/2026/12/Desvios-actos-barrios-26-12-2026.pdf",
+      "sourceName": "EMT València (recorridos alternativos)"
     }
   ]
 }
