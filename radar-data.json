@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:23:00+01:00",
+  "updatedAt": "2026-12-23T09:23:51+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-23T19:00:00+01:00",
@@ -172,6 +172,18 @@
   ],
   "traffic": [
     {
+      "startsAt": "2026-12-23T16:00:00+01:00",
+      "endsAt": "2026-12-23T22:00:00+01:00",
+      "title": "Operación salida de Navidad: horas de más tráfico en carretera (23/12, de 16:00 a 22:00)",
+      "place": "Salidas de València por carretera",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Miércoles 23 de diciembre, primer día de la fase de Navidad de la DGT: las peores horas para viajar serán de 16:00 a 22:00, con salidas desde las grandes ciudades. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que salgan de la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
+      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/",
+      "sourceName": "DGT (operación especial Navidad 2026-2027)"
+    },
+    {
       "startsAt": "2026-12-23T17:00:00+01:00",
       "endsAt": "2026-12-23T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -194,6 +206,18 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-25T09:00:00+01:00",
+      "endsAt": "2026-12-25T14:00:00+01:00",
+      "title": "Operación especial de Navidad: más tráfico de salida por la mañana (25/12, de 9:00 a 14:00)",
+      "place": "Salidas de València por carretera",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Viernes 25 de diciembre: la DGT espera desplazamientos de salida con más intensidad de 9:00 a 14:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que salgan de la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
+      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/",
+      "sourceName": "DGT (operación especial Navidad 2026-2027)"
     },
     {
       "startsAt": "2026-12-25T17:00:00+01:00",
