@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:23:18+01:00",
+  "updatedAt": "2026-12-24T01:24:39+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -120,6 +120,90 @@
       "detail": "Sábado 26 de diciembre a las 20:30 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 20:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-27T10:30:00+01:00",
+      "endsAt": "2026-12-27T20:30:00+01:00",
+      "title": "Expojove y Joc&Rol en Feria Valencia (27/12)",
+      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Coincide en Feria Valencia con el segundo y último día de Joc&Rol.",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-27T11:15:00+01:00",
+      "endsAt": "2026-12-27T14:30:00+01:00",
+      "title": "Rudolph, el musical en el Auditorio Roig Arena (27/12, función de las 12:00)",
+      "place": "Sala Auditorio Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre a las 12:00 en la Sala Auditorio del Roig Arena (ese día hay dos funciones: 12:00 y 18:00). Público familiar: llegadas desde las 11:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/rudolph-musical-2026122712-1200/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-27T11:30:00+01:00",
+      "endsAt": "2026-12-27T15:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (27/12, función de las 12:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre a las 12:00 en el Teatro Olympia (ese día hay dos funciones: 12:00 y 17:00). Llegadas de público desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-27T16:30:00+01:00",
+      "endsAt": "2026-12-27T19:00:00+01:00",
+      "title": "Concierto El Cascanueces en el Palau de la Música (27/12, función de las 17:00)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre a las 17:00 en el Palau de la Música, con la Orquesta Sinfónica Belles Arts (ese día hay dos funciones: 17:00 y 19:30). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-27T16:30:00+01:00",
+      "endsAt": "2026-12-27T20:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (27/12, función de las 17:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 12:00 y 17:00). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-27T17:15:00+01:00",
+      "endsAt": "2026-12-27T20:30:00+01:00",
+      "title": "Rudolph, el musical en el Auditorio Roig Arena (27/12, función de las 18:00, entradas agotadas)",
+      "place": "Sala Auditorio Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: llegadas desde las 17:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261227/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-27T19:00:00+01:00",
+      "endsAt": "2026-12-27T22:00:00+01:00",
+      "title": "Concierto El Cascanueces en el Palau de la Música (27/12, función de las 19:30)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre a las 19:30 en el Palau de la Música, con la Orquesta Sinfónica Belles Arts (ese día hay dos funciones: 17:00 y 19:30). Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
     }
   ],
   "traffic": [
@@ -182,6 +266,30 @@
       "detail": "Sábado 26 de diciembre, a partir de las 18:30: la EMT desvía sus autobuses en Castellar-l'Oliveral por la carrera San Silvestre. Los buses evitan el recorrido habitual por el interior del barrio, así que puede haber calles cortadas al paso de la carrera. Calcula más tiempo para entrar o salir de Castellar. La hora de fin no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.emtvalencia.es/wp/wp-content/uploads/2026/12/Desvios-actos-barrios-26-12-2026.pdf",
       "sourceName": "EMT València (recorridos alternativos)"
+    },
+    {
+      "startsAt": "2026-12-27T16:00:00+01:00",
+      "endsAt": "2026-12-27T23:00:00+01:00",
+      "title": "Operación especial de Navidad: retorno por carretera (27/12, de 16:00 a 23:00)",
+      "place": "Entradas a València por carretera",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre: la DGT espera el retorno de Navidad, con intensidad elevada hacia las grandes ciudades sobre todo de 16:00 a 23:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que entren en la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
+      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/",
+      "sourceName": "DGT (operación especial Navidad 2026-2027)"
+    },
+    {
+      "startsAt": "2026-12-27T17:00:00+01:00",
+      "endsAt": "2026-12-27T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     }
   ]
 }
