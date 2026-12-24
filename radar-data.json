@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:24:27+01:00",
+  "updatedAt": "2026-12-24T21:26:06+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -16,14 +16,26 @@
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
       "endsAt": "2026-12-25T12:00:00+01:00",
-      "title": "Nochebuena: Metrovalencia reduce el servicio la noche del 24 y la mañana del 25",
+      "title": "Nochebuena: últimos metros desde Colón entre las 21:31 y las 22:07 (24/12)",
       "place": "Red de metro y tranvía de València y área metropolitana",
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Metrovalencia reduce el servicio de trenes y tranvías la noche del jueves 24 y la mañana del viernes 25 de diciembre. Puede haber más demanda de taxi antes y después de las cenas de Nochebuena y la mañana de Navidad. La franja de este aviso es orientativa: consulta los horarios exactos en la web de Metrovalencia.",
-      "source": "https://www.metrovalencia.es/es/",
-      "sourceName": "Metrovalencia (FGV)"
+      "detail": "Jueves 24 de diciembre, últimas salidas desde Colón según el planificador oficial: a Torrent Avinguda a las 21:31, al aeropuerto a las 21:39 y a Marítim a las 22:07. Después puede haber más demanda de taxi, sobre todo a la salida de las cenas. El viernes 25 el servicio empieza más tarde: primer metro de Colón al aeropuerto a las 7:16. En otras estaciones las horas cambian; la franja de este aviso es orientativa. Fuente: Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/consulta-de-horarios-y-planificador/",
+      "sourceName": "Metrovalencia (horarios y planificador)"
+    },
+    {
+      "startsAt": "2026-12-24T22:00:00+01:00",
+      "endsAt": "2026-12-25T07:47:00+01:00",
+      "title": "Aeropuerto sin metro esta noche: último a València a las 22:06 (24/12)",
+      "place": "Aeropuerto de València, Manises",
+      "zone": "Aeropuerto Manises",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 24 de diciembre: el último metro del aeropuerto a Colón sale a las 22:06 y el siguiente es el viernes 25 a las 7:47, según el planificador oficial. Quien aterrice entre esas horas no tendrá metro, así que puede haber más demanda de taxi si hay llegadas. Consulta los vuelos en la web de Aena. Recuerda que la N-220 está cortada por obras junto al aeropuerto. Fuente: Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/consulta-de-horarios-y-planificador/",
+      "sourceName": "Metrovalencia (horarios y planificador)"
     },
     {
       "startsAt": "2026-12-25T08:30:00+01:00",
