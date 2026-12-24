@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:26:06+01:00",
+  "updatedAt": "2026-12-24T23:22:37+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -254,18 +254,6 @@
       "detail": "El Ayuntamiento mantiene cortada por obras toda la calle San Pablo y el acceso directo de la calle Xàtiva a la plaza de San Agustín; quedan dos carriles libres para circular por la zona. Los autobuses de la EMT se desvían por Padilla y Periodista Azzati. El corte está activo desde el 30 de septiembre y la web municipal no indica fecha de fin; la franja de este aviso es orientativa. Calcula más tiempo en las carreras por la zona de la Estación del Norte y San Vicente Mártir. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-24T17:00:00+01:00",
-      "endsAt": "2026-12-24T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
       "startsAt": "2026-12-25T09:00:00+01:00",
