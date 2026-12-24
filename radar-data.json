@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:23:37+01:00",
+  "updatedAt": "2026-12-24T17:24:27+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -69,7 +69,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Sábado 26 de diciembre, de 11:00 a 20:00 (abre hasta el 4 de enero). Público familiar: llegadas desde las 10:30 y salidas repartidas por la tarde, con más movimiento hacia el cierre de las 20:00. Ese día también empieza en Feria Valencia el evento Joc&Rol (26 y 27 de diciembre).",
+      "detail": "Sábado 26 de diciembre, de 11:00 a 20:00 (abre hasta el 4 de enero). Público familiar: llegadas desde las 10:30 y salidas repartidas por la tarde, con más movimiento hacia el cierre de las 20:00. Ese día también empieza en Feria Valencia el evento Joc&Rol (26 y 27 de diciembre). Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el sábado 26 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
       "source": "https://www.expojove.com/",
       "sourceName": "Expojove (web oficial de Feria Valencia)"
     },
@@ -129,7 +129,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Domingo 27 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Coincide en Feria Valencia con el segundo y último día de Joc&Rol.",
+      "detail": "Domingo 27 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Coincide en Feria Valencia con el segundo y último día de Joc&Rol. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el domingo 27 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
       "source": "https://www.expojove.com/",
       "sourceName": "Expojove (web oficial de Feria Valencia)"
     },
