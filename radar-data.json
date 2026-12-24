@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:24:39+01:00",
+  "updatedAt": "2026-12-24T09:23:27+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -207,6 +207,18 @@
     }
   ],
   "traffic": [
+    {
+      "startsAt": "2026-12-24T09:00:00+01:00",
+      "endsAt": "2026-12-27T23:59:00+01:00",
+      "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
+      "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT mantiene cortada por obras la calzada de la V-30 entre el km 2,0 y el km 0,0, en sentido este. El corte está activo desde el 13 de octubre y la DGT prevé que dure hasta el 28 de febrero de 2027. Evita ese tramo y consulta el recorrido alternativo en el mapa de tráfico de la DGT o en el 011 antes de salir. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
     {
       "startsAt": "2026-12-24T17:00:00+01:00",
       "endsAt": "2026-12-24T22:00:00+01:00",
