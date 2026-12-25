@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-25T21:22:51+01:00",
+  "updatedAt": "2026-12-25T23:23:19+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-25T19:00:00+01:00",
-      "endsAt": "2026-12-25T22:30:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (25/12)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Viernes 25 de diciembre a las 19:30 en el Teatro Olympia. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad hasta las 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
       "endsAt": "2026-12-26T21:00:00+01:00",
@@ -244,26 +232,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-25T17:00:00+01:00",
-      "endsAt": "2026-12-25T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
       "startsAt": "2026-12-25T17:22:00+01:00",
-      "endsAt": "2026-12-25T23:30:00+01:00",
+      "endsAt": "2026-12-26T00:30:00+01:00",
       "title": "Metrovalencia: posibles retrasos en el tranvía de la línea 4 (25/12)",
       "place": "Línea 4 del tranvía, València y área metropolitana",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Metrovalencia informa en su web de que los tranvías de la línea 4 pueden circular con retraso por una reorganización del servicio (consultado el viernes 25 a las 21:22). No indica la hora de normalización. Puede haber algo más de demanda de taxi cerca de las paradas. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
+      "detail": "Metrovalencia informa en su web de que los tranvías de la línea 4 pueden circular con retraso por una reorganización del servicio (consultado el viernes 25 a las 23:22). No indica la hora de normalización. Puede haber algo más de demanda de taxi cerca de las paradas. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (FGV)"
     },
