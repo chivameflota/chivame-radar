@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-25T09:23:21+01:00",
+  "updatedAt": "2026-12-25T11:23:46+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-25T07:00:00+01:00",
-      "endsAt": "2026-12-25T12:00:00+01:00",
-      "title": "Navidad: metro y tranvía con servicio reducido esta mañana (25/12)",
-      "place": "Red de metro y tranvía de València y área metropolitana",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Viernes 25 de diciembre: Metrovalencia reduce el servicio de trenes y tranvías durante la mañana. Puede haber más demanda de taxi en trayectos que normalmente se hacen en metro, también al aeropuerto. La web oficial no indica en su aviso la hora exacta en que se normaliza; la franja de este aviso es orientativa. Fuente: Metrovalencia.",
-      "source": "https://www.metrovalencia.es/es/consulta-de-horarios-y-planificador/",
-      "sourceName": "Metrovalencia (horarios y planificador)"
-    },
     {
       "startsAt": "2026-12-25T08:30:00+01:00",
       "endsAt": "2026-12-25T17:00:00+01:00",
@@ -21,7 +9,7 @@
       "zone": "Puerto · Cruceros",
       "kind": "crucero",
       "level": "bajo",
-      "detail": "Viernes 25 de diciembre: llegada prevista a las 9:00 y salida a las 17:00, con unos 172 pasajeros (barco pequeño). Coincide con la mañana de Navidad, con servicio reducido de Metrovalencia. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
+      "detail": "Viernes 25 de diciembre: llegada prevista a las 9:00 y salida a las 17:00, con unos 172 pasajeros (barco pequeño). Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
       "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
     },
