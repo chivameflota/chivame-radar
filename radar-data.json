@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-25T01:24:29+01:00",
+  "updatedAt": "2026-12-25T03:23:34+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-24T20:00:00+01:00",
-      "endsAt": "2026-12-25T02:00:00+01:00",
-      "title": "Nochebuena: la EMT retira los buses diurnos desde las 20:00 (24/12)",
-      "place": "Red de autobuses de la EMT, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Jueves 24 de diciembre: las líneas diurnas de la EMT se retiran de forma progresiva a partir de las 20:00 y se refuerzan las líneas con servicio ampliado. Coincide con el servicio reducido de Metrovalencia esa noche, así que puede haber más demanda de taxi antes y después de las cenas. La hora de fin de este aviso es orientativa.",
-      "source": "https://www.emtvalencia.es/wp/estado-del-servicio/",
-      "sourceName": "EMT València (estado del servicio)"
-    },
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
       "endsAt": "2026-12-25T12:00:00+01:00",
