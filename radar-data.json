@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:23:21+01:00",
+  "updatedAt": "2026-12-25T15:24:23+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-25T08:30:00+01:00",
@@ -254,30 +254,6 @@
       "detail": "El Ayuntamiento mantiene cortada por obras toda la calle San Pablo y el acceso directo de la calle Xàtiva a la plaza de San Agustín; quedan dos carriles libres para circular por la zona. Los autobuses de la EMT se desvían por Padilla y Periodista Azzati. El corte está activo desde el 30 de septiembre y la web municipal no indica fecha de fin; la franja de este aviso es orientativa. Calcula más tiempo en las carreras por la zona de la Estación del Norte y San Vicente Mártir. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-25T09:00:00+01:00",
-      "endsAt": "2026-12-25T14:00:00+01:00",
-      "title": "Operación especial de Navidad: más tráfico de salida por la mañana (25/12, de 9:00 a 14:00)",
-      "place": "Salidas de València por carretera",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Viernes 25 de diciembre: la DGT espera desplazamientos de salida con más intensidad de 9:00 a 14:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que salgan de la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
-      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx",
-      "sourceName": "La Moncloa / DGT (operación especial Navidad 2026-2027)"
-    },
-    {
-      "startsAt": "2026-12-25T13:19:00+01:00",
-      "endsAt": "2026-12-25T14:30:00+01:00",
-      "title": "V-31 (pista de Silla): accidente y retenciones en Alfafar, sentido Alicante (25/12)",
-      "place": "V-31, entre València (km 13,0) y Alfafar (km 10,5), sentido Alicante",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Viernes 25 de diciembre, 13:19: la DGT informa de un accidente en la V-31 a la altura de Alfafar (km 10,5), sentido Alicante, con el carril izquierdo cerrado y tráfico lento desde el km 13,0. También hay tráfico lento más adelante, entre Alfafar y Massanassa (del km 10 al km 9). Calcula más tiempo en las salidas de València hacia l'Horta Sud. La DGT no indica hora de fin; la franja de este aviso es orientativa. Consulta el estado actual en la DGT o en el 011. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-25T17:00:00+01:00",
