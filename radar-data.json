@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-25T15:24:23+01:00",
+  "updatedAt": "2026-12-25T17:22:59+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-25T08:30:00+01:00",
-      "endsAt": "2026-12-25T17:00:00+01:00",
-      "title": "Crucero Star Explorer en el puerto (25/12, unos 170 pasajeros)",
-      "place": "Terminal de cruceros, Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "bajo",
-      "detail": "Viernes 25 de diciembre: llegada prevista a las 9:00 y salida a las 17:00, con unos 172 pasajeros (barco pequeño). Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-25T19:00:00+01:00",
       "endsAt": "2026-12-25T22:30:00+01:00",
@@ -266,6 +254,18 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-25T17:22:00+01:00",
+      "endsAt": "2026-12-25T19:30:00+01:00",
+      "title": "Metrovalencia: posibles retrasos en el tranvía de la línea 4 (25/12)",
+      "place": "Línea 4 del tranvía, València y área metropolitana",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Metrovalencia informa en su web de que los tranvías de la línea 4 pueden circular con retraso por una reorganización del servicio (consultado el viernes 25 a las 17:22). No indica la hora de normalización. Puede haber algo más de demanda de taxi cerca de las paradas. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/",
+      "sourceName": "Metrovalencia (FGV)"
     },
     {
       "startsAt": "2026-12-26T17:00:00+01:00",
