@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:23:28+01:00",
+  "updatedAt": "2026-12-25T21:22:51+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-25T19:00:00+01:00",
@@ -257,13 +257,13 @@
     },
     {
       "startsAt": "2026-12-25T17:22:00+01:00",
-      "endsAt": "2026-12-25T21:30:00+01:00",
+      "endsAt": "2026-12-25T23:30:00+01:00",
       "title": "Metrovalencia: posibles retrasos en el tranvía de la línea 4 (25/12)",
       "place": "Línea 4 del tranvía, València y área metropolitana",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Metrovalencia informa en su web de que los tranvías de la línea 4 pueden circular con retraso por una reorganización del servicio (consultado el viernes 25 a las 19:22). No indica la hora de normalización. Puede haber algo más de demanda de taxi cerca de las paradas. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
+      "detail": "Metrovalencia informa en su web de que los tranvías de la línea 4 pueden circular con retraso por una reorganización del servicio (consultado el viernes 25 a las 21:22). No indica la hora de normalización. Puede haber algo más de demanda de taxi cerca de las paradas. La hora de fin de este aviso es orientativa: consulta la web de Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (FGV)"
     },
