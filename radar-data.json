@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:22:37+01:00",
+  "updatedAt": "2026-12-25T01:24:29+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-24T20:00:00+01:00",
@@ -216,12 +216,48 @@
       "detail": "Domingo 27 de diciembre a las 19:30 en el Palau de la Música, con la Orquesta Sinfónica Belles Arts (ese día hay dos funciones: 17:00 y 19:30). Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://palauvalencia.com/",
       "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-28T10:30:00+01:00",
+      "endsAt": "2026-12-28T20:30:00+01:00",
+      "title": "Expojove en Feria Valencia (28/12)",
+      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Lunes 28 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el lunes 28 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-28T17:00:00+01:00",
+      "endsAt": "2026-12-28T20:30:00+01:00",
+      "title": "Rudolph, el musical en el Auditorio Roig Arena (28/12, entradas agotadas)",
+      "place": "Sala Auditorio Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Lunes 28 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: apertura de puertas a las 17:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261228/",
+      "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-28T19:30:00+01:00",
+      "endsAt": "2026-12-28T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (28/12)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Lunes 28 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2026-12-27T23:59:00+01:00",
+      "endsAt": "2026-12-28T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -233,7 +269,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2026-12-27T23:59:00+01:00",
+      "endsAt": "2026-12-28T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -245,7 +281,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2026-12-27T23:59:00+01:00",
+      "endsAt": "2026-12-28T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -264,8 +300,8 @@
       "kind": "tráfico",
       "level": "medio",
       "detail": "Viernes 25 de diciembre: la DGT espera desplazamientos de salida con más intensidad de 9:00 a 14:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que salgan de la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
-      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/",
-      "sourceName": "DGT (operación especial Navidad 2026-2027)"
+      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx",
+      "sourceName": "La Moncloa / DGT (operación especial Navidad 2026-2027)"
     },
     {
       "startsAt": "2026-12-25T17:00:00+01:00",
@@ -312,12 +348,24 @@
       "kind": "tráfico",
       "level": "medio",
       "detail": "Domingo 27 de diciembre: la DGT espera el retorno de Navidad, con intensidad elevada hacia las grandes ciudades sobre todo de 16:00 a 23:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que entren en la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
-      "source": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/",
-      "sourceName": "DGT (operación especial Navidad 2026-2027)"
+      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx",
+      "sourceName": "La Moncloa / DGT (operación especial Navidad 2026-2027)"
     },
     {
       "startsAt": "2026-12-27T17:00:00+01:00",
       "endsAt": "2026-12-27T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-28T17:00:00+01:00",
+      "endsAt": "2026-12-28T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
