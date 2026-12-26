@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:24:21+01:00",
+  "updatedAt": "2026-12-26T17:23:20+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
@@ -389,13 +389,13 @@
     },
     {
       "startsAt": "2026-12-26T14:15:00+01:00",
-      "endsAt": "2026-12-26T17:30:00+01:00",
+      "endsAt": "2026-12-26T19:30:00+01:00",
       "title": "V-31 (pista de Silla): accidente y tráfico lento entre Catarroja y València, sentido València",
       "place": "V-31, entre Catarroja (km 8,0) y València (km 11,9), sentido València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT informa de circulación lenta por un accidente desde las 14:15 del sábado 26 en la V-31, entre el km 8,0 (Catarroja) y el km 11,9 (València), en sentido València. Calcula más tiempo si entras en la ciudad desde Silla o l'Horta Sud y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT mantiene activo, según sus datos de las 17:21 del sábado 26, el aviso de circulación lenta por un accidente en la V-31, entre el km 8,0 (Catarroja) y el km 11,9 (València), en sentido València; empezó a las 14:15. También avisa de vehículos averiados en la V-31 en el km 3,5 (Silla) y en el km 9,4 (Massanassa). Calcula más tiempo si entras en la ciudad desde Silla o l'Horta Sud y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
