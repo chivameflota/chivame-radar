@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:22:48+01:00",
+  "updatedAt": "2026-12-26T23:23:16+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T11:30:00+01:00",
@@ -26,18 +26,6 @@
       "sourceName": "Visit València (agenda)"
     },
     {
-      "startsAt": "2026-12-26T18:30:00+01:00",
-      "endsAt": "2026-12-26T21:30:00+01:00",
-      "title": "Concierto de María Parrado y la Orquesta Sinfónica Belles Arts en el Palau de la Música (26/12)",
-      "place": "Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Sábado 26 de diciembre a las 19:00 en el Palau de la Música. Llegadas de público desde las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://palauvalencia.com/",
-      "sourceName": "Palau de la Música (programación oficial)"
-    },
-    {
       "startsAt": "2026-12-26T20:00:00+01:00",
       "endsAt": "2026-12-26T23:59:00+01:00",
       "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 20:30)",
@@ -48,18 +36,6 @@
       "detail": "Sábado 26 de diciembre a las 20:30 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 20:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-26T20:00:00+01:00",
-      "endsAt": "2026-12-26T21:30:00+01:00",
-      "title": "Espectáculo pirotécnico de Navidad en la plaza del Ayuntamiento (26/12, 20:30)",
-      "place": "Plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 26 de diciembre a las 20:30 en la plaza del Ayuntamiento, gratuito y al aire libre. Puede haber mucha gente en el centro antes y después. Coincide con los controles de acceso al centro de 17:00 a 22:00, así que calcula más tiempo si tienes que acercarte. La hora de fin no está confirmada; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/espect%C3%A1culos-pirot%C3%A9cnicos-navidad-2026-val%C3%A8ncia",
-      "sourceName": "Ayuntamiento de València (programación pirotécnica de Navidad)"
     },
     {
       "startsAt": "2026-12-27T10:30:00+01:00",
@@ -338,30 +314,6 @@
       "detail": "El Ayuntamiento mantiene cortada por obras toda la calle San Pablo y el acceso directo de la calle Xàtiva a la plaza de San Agustín; quedan dos carriles libres para circular por la zona. Los autobuses de la EMT se desvían por Padilla y Periodista Azzati. El corte está activo desde el 30 de septiembre y la web municipal no indica fecha de fin; la franja de este aviso es orientativa. Calcula más tiempo en las carreras por la zona de la Estación del Norte y San Vicente Mártir. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-26T17:00:00+01:00",
-      "endsAt": "2026-12-26T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2026-12-26T20:30:00+01:00",
-      "endsAt": "2026-12-26T22:30:00+01:00",
-      "title": "CV-36: carril cortado por un vehículo averiado en València, sentido entrada",
-      "place": "CV-36 (carretera de Torrent), km 0,9, València, sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un carril cortado por un vehículo detenido en la CV-36, en el km 0,9 (València), en sentido entrada a la ciudad. Está activo desde las 20:29 del sábado 26 y seguía en sus datos de las 21:21. Calcula algo más de tiempo si vienes de Torrent y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-27T16:00:00+01:00",
