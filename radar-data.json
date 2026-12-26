@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:24:04+01:00",
+  "updatedAt": "2026-12-26T05:24:12+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
@@ -26,6 +26,18 @@
       "sourceName": "Expojove (web oficial de Feria Valencia)"
     },
     {
+      "startsAt": "2026-12-26T11:30:00+01:00",
+      "endsAt": "2026-12-26T23:30:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (26/12, funciones a las 12:00, 17:00 y 20:30)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre en La Rambleta, con tres funciones: 12:00, 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
       "startsAt": "2026-12-26T16:30:00+01:00",
       "endsAt": "2026-12-26T20:00:00+01:00",
       "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 17:00)",
@@ -35,6 +47,18 @@
       "level": "bajo",
       "detail": "Sábado 26 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-26T16:30:00+01:00",
+      "endsAt": "2026-12-27T00:30:00+01:00",
+      "title": "Feria de Atracciones de Navidad junto al puerto (26/12, cierra a las 00:00)",
+      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Sábado 26 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 00:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 00:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -74,6 +98,18 @@
       "sourceName": "Visit València (agenda)"
     },
     {
+      "startsAt": "2026-12-26T20:00:00+01:00",
+      "endsAt": "2026-12-26T21:30:00+01:00",
+      "title": "Espectáculo pirotécnico de Navidad en la plaza del Ayuntamiento (26/12, 20:30)",
+      "place": "Plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Sábado 26 de diciembre a las 20:30 en la plaza del Ayuntamiento, gratuito y al aire libre. Puede haber mucha gente en el centro antes y después. Coincide con los controles de acceso al centro de 17:00 a 22:00, así que calcula más tiempo si tienes que acercarte. La hora de fin no está confirmada; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/espect%C3%A1culos-pirot%C3%A9cnicos-navidad-2026-val%C3%A8ncia",
+      "sourceName": "Ayuntamiento de València (programación pirotécnica de Navidad)"
+    },
+    {
       "startsAt": "2026-12-27T10:30:00+01:00",
       "endsAt": "2026-12-27T20:30:00+01:00",
       "title": "Expojove y Joc&Rol en Feria Valencia (27/12)",
@@ -110,6 +146,18 @@
       "sourceName": "Visit València (agenda)"
     },
     {
+      "startsAt": "2026-12-27T11:30:00+01:00",
+      "endsAt": "2026-12-27T23:30:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (27/12, funciones a las 12:00, 17:00 y 20:30)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre en La Rambleta, con tres funciones: 12:00, 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
       "startsAt": "2026-12-27T16:30:00+01:00",
       "endsAt": "2026-12-27T19:00:00+01:00",
       "title": "Concierto El Cascanueces en el Palau de la Música (27/12, función de las 17:00)",
@@ -131,6 +179,18 @@
       "level": "bajo",
       "detail": "Domingo 27 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 12:00 y 17:00). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-27T16:30:00+01:00",
+      "endsAt": "2026-12-27T23:30:00+01:00",
+      "title": "Feria de Atracciones de Navidad junto al puerto (27/12, cierra a las 23:00)",
+      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 27 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -168,6 +228,18 @@
       "detail": "Lunes 28 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el lunes 28 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
       "source": "https://www.expojove.com/",
       "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-28T11:30:00+01:00",
+      "endsAt": "2026-12-28T20:00:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (28/12, funciones a las 12:00 y 17:00)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Lunes 28 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-28T17:00:00+01:00",
@@ -216,6 +288,30 @@
       "detail": "Martes 29 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia anuncia servicio especial a Fira València del 26 de diciembre al 4 de enero.",
       "source": "https://www.expojove.com/",
       "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-29T11:30:00+01:00",
+      "endsAt": "2026-12-29T20:00:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (29/12, funciones a las 12:00 y 17:00)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Martes 29 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-29T11:30:00+01:00",
+      "endsAt": "2026-12-29T14:30:00+01:00",
+      "title": "Jurassic Game en el Teatro Olympia (29/12, 12:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Martes 29 de diciembre a las 12:00 en el Teatro Olympia. Público familiar con niños: llegadas desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/espectaculo-de-dinosaurios-jurassic-game-en-valencia",
+      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-29T17:00:00+01:00",
@@ -290,6 +386,18 @@
       "detail": "El Ayuntamiento mantiene cortada por obras toda la calle San Pablo y el acceso directo de la calle Xàtiva a la plaza de San Agustín; quedan dos carriles libres para circular por la zona. Los autobuses de la EMT se desvían por Padilla y Periodista Azzati. El corte está activo desde el 30 de septiembre y la web municipal no indica fecha de fin; la franja de este aviso es orientativa. Calcula más tiempo en las carreras por la zona de la Estación del Norte y San Vicente Mártir. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-26T03:00:00+01:00",
+      "endsAt": "2026-12-26T09:30:00+01:00",
+      "title": "A-3: quitanieves trabajando entre Buñol y Requena, en los dos sentidos",
+      "place": "A-3, entre Requena (km 291) y Buñol (km 319)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT informa desde las 3:02 del sábado 26 de vehículos quitanieves en la A-3 entre el km 291 (Requena) y el km 319 (Buñol), en los dos sentidos. No indica corte ni nieve en la calzada, y AEMET no tiene avisos activos en la Comunitat Valenciana. Si tienes una carrera larga hacia Requena o Madrid, circula con precaución y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-26T17:00:00+01:00",
