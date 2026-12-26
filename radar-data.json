@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:24:16+01:00",
+  "updatedAt": "2026-12-26T21:22:48+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-26T06:30:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "title": "Crucero MSC Sinfonia en el puerto (26/12, unos 2.160 pasajeros)",
-      "place": "Terminal de cruceros, Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Sábado 26 de diciembre: llegada prevista a las 7:00 y salida a las 21:00, con unos 2.160 pasajeros como máximo. Puede haber demanda desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
-    },
-    {
-      "startsAt": "2026-12-26T10:30:00+01:00",
-      "endsAt": "2026-12-26T20:30:00+01:00",
-      "title": "Expojove abre en Feria Valencia (26/12, primer día)",
-      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 26 de diciembre, de 11:00 a 20:00 (abre hasta el 4 de enero). Público familiar: llegadas desde las 10:30 y salidas repartidas por la tarde, con más movimiento hacia el cierre de las 20:00. Ese día también empieza en Feria Valencia el evento Joc&Rol (26 y 27 de diciembre). Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el sábado 26 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
     {
       "startsAt": "2026-12-26T11:30:00+01:00",
       "endsAt": "2026-12-26T23:30:00+01:00",
@@ -39,18 +15,6 @@
     },
     {
       "startsAt": "2026-12-26T16:30:00+01:00",
-      "endsAt": "2026-12-26T20:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 17:00)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Sábado 26 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-26T16:30:00+01:00",
       "endsAt": "2026-12-27T00:30:00+01:00",
       "title": "Feria de Atracciones de Navidad junto al puerto (26/12, cierra a las 00:00)",
       "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
@@ -60,18 +24,6 @@
       "detail": "Sábado 26 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 00:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 00:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-26T17:15:00+01:00",
-      "endsAt": "2026-12-26T20:30:00+01:00",
-      "title": "Rudolph, el musical en el Auditorio Roig Arena (26/12, 18:00)",
-      "place": "Sala Auditorio Roig Arena, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 26 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena. Público familiar: apertura de puertas a las 17:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261226/",
-      "sourceName": "Roig Arena (agenda oficial)"
     },
     {
       "startsAt": "2026-12-26T18:30:00+01:00",
@@ -400,38 +352,14 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-26T18:30:00+01:00",
-      "endsAt": "2026-12-26T20:30:00+01:00",
-      "title": "Carrera San Silvestre en Castellar-l'Oliveral: desvíos de la EMT (26/12, desde las 18:30)",
-      "place": "Castellar-l'Oliveral, València (entrada a Castellar, avenida del Doctor Ruiz i Comes y camino del Tremolar)",
+      "startsAt": "2026-12-26T20:30:00+01:00",
+      "endsAt": "2026-12-26T22:30:00+01:00",
+      "title": "CV-36: carril cortado por un vehículo averiado en València, sentido entrada",
+      "place": "CV-36 (carretera de Torrent), km 0,9, València, sentido València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Sábado 26 de diciembre, a partir de las 18:30: la EMT desvía sus autobuses en Castellar-l'Oliveral por la carrera San Silvestre. Los buses evitan el recorrido habitual por el interior del barrio, así que puede haber calles cortadas al paso de la carrera. Calcula más tiempo para entrar o salir de Castellar. La hora de fin no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.emtvalencia.es/wp/wp-content/uploads/2026/12/Desvios-actos-barrios-26-12-2026.pdf",
-      "sourceName": "EMT València (recorridos alternativos)"
-    },
-    {
-      "startsAt": "2026-12-26T18:30:00+01:00",
-      "endsAt": "2026-12-26T20:30:00+01:00",
-      "title": "V-30 (vía de servicio): accidente y tráfico lento en València, sentido puerto",
-      "place": "Vía de servicio de la V-30, València (del km 1,4 al km 0,4, sentido puerto)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un accidente en la vía de servicio de la V-30, en el km 0,4 (València), sentido puerto, con el paso estrechado y circulación lenta desde el km 1,4. Está activo desde las 18:32 del sábado 26. La calzada de la V-30 está cortada por obras en esa misma zona (del km 2,0 al km 0,0), así que calcula más tiempo en las carreras al puerto y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-26T18:40:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "title": "Entradas a València con tráfico lento: V-31 (pista de Silla), A-3, CV-35 y CV-500",
-      "place": "V-31 (de Silla a Massanassa y de Alfafar a València), A-3 (Mislata), CV-35 (de Paterna a València) y CV-500 (València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa, según sus datos de las 19:22 del sábado 26, de circulación lenta hacia València en la V-31 (del km 5,0 al 8,5, entre Silla y Massanassa, y del km 9,8 al 13,0, entre Alfafar y València), la A-3 (del km 351 al 352, en Mislata), la CV-35 (del km 5,0 al 2,5, entre Paterna y València) y la CV-500 (del km 9,5 al 8,6). El accidente de la V-31 de esta tarde ya no figura en sus datos. Calcula más tiempo si entras en la ciudad y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un carril cortado por un vehículo detenido en la CV-36, en el km 0,9 (València), en sentido entrada a la ciudad. Está activo desde las 20:29 del sábado 26 y seguía en sus datos de las 21:21. Calcula algo más de tiempo si vienes de Torrent y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
