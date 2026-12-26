@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:23:20+01:00",
+  "updatedAt": "2026-12-26T19:24:16+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
@@ -388,18 +388,6 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-26T14:15:00+01:00",
-      "endsAt": "2026-12-26T19:30:00+01:00",
-      "title": "V-31 (pista de Silla): accidente y tráfico lento entre Catarroja y València, sentido València",
-      "place": "V-31, entre Catarroja (km 8,0) y València (km 11,9), sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT mantiene activo, según sus datos de las 17:21 del sábado 26, el aviso de circulación lenta por un accidente en la V-31, entre el km 8,0 (Catarroja) y el km 11,9 (València), en sentido València; empezó a las 14:15. También avisa de vehículos averiados en la V-31 en el km 3,5 (Silla) y en el km 9,4 (Massanassa). Calcula más tiempo si entras en la ciudad desde Silla o l'Horta Sud y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-26T17:00:00+01:00",
       "endsAt": "2026-12-26T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -422,6 +410,30 @@
       "detail": "Sábado 26 de diciembre, a partir de las 18:30: la EMT desvía sus autobuses en Castellar-l'Oliveral por la carrera San Silvestre. Los buses evitan el recorrido habitual por el interior del barrio, así que puede haber calles cortadas al paso de la carrera. Calcula más tiempo para entrar o salir de Castellar. La hora de fin no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.emtvalencia.es/wp/wp-content/uploads/2026/12/Desvios-actos-barrios-26-12-2026.pdf",
       "sourceName": "EMT València (recorridos alternativos)"
+    },
+    {
+      "startsAt": "2026-12-26T18:30:00+01:00",
+      "endsAt": "2026-12-26T20:30:00+01:00",
+      "title": "V-30 (vía de servicio): accidente y tráfico lento en València, sentido puerto",
+      "place": "Vía de servicio de la V-30, València (del km 1,4 al km 0,4, sentido puerto)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un accidente en la vía de servicio de la V-30, en el km 0,4 (València), sentido puerto, con el paso estrechado y circulación lenta desde el km 1,4. Está activo desde las 18:32 del sábado 26. La calzada de la V-30 está cortada por obras en esa misma zona (del km 2,0 al km 0,0), así que calcula más tiempo en las carreras al puerto y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-26T18:40:00+01:00",
+      "endsAt": "2026-12-26T21:00:00+01:00",
+      "title": "Entradas a València con tráfico lento: V-31 (pista de Silla), A-3, CV-35 y CV-500",
+      "place": "V-31 (de Silla a Massanassa y de Alfafar a València), A-3 (Mislata), CV-35 (de Paterna a València) y CV-500 (València)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa, según sus datos de las 19:22 del sábado 26, de circulación lenta hacia València en la V-31 (del km 5,0 al 8,5, entre Silla y Massanassa, y del km 9,8 al 13,0, entre Alfafar y València), la A-3 (del km 351 al 352, en Mislata), la CV-35 (del km 5,0 al 2,5, entre Paterna y València) y la CV-500 (del km 9,5 al 8,6). El accidente de la V-31 de esta tarde ya no figura en sus datos. Calcula más tiempo si entras en la ciudad y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-27T16:00:00+01:00",
