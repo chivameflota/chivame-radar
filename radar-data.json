@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:24:12+01:00",
+  "updatedAt": "2026-12-26T07:23:21+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
@@ -388,14 +388,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-26T03:00:00+01:00",
+      "startsAt": "2026-12-26T06:35:00+01:00",
       "endsAt": "2026-12-26T09:30:00+01:00",
-      "title": "A-3: quitanieves trabajando entre Buñol y Requena, en los dos sentidos",
-      "place": "A-3, entre Requena (km 291) y Buñol (km 319)",
+      "title": "A-7: accidente entre Rafelbunyol y El Puig, sentido Barcelona, con tráfico lento",
+      "place": "A-7, entre Rafelbunyol y El Puig de Santa Maria (km 312), sentido Barcelona",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT informa desde las 3:02 del sábado 26 de vehículos quitanieves en la A-3 entre el km 291 (Requena) y el km 319 (Buñol), en los dos sentidos. No indica corte ni nieve en la calzada, y AEMET no tiene avisos activos en la Comunitat Valenciana. Si tienes una carrera larga hacia Requena o Madrid, circula con precaución y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT informa de un accidente desde las 6:37 del sábado 26 en la A-7, a la altura del km 312, en sentido Barcelona: carril izquierdo cortado y circulación lenta. Calcula más tiempo si vas hacia Sagunt o Castelló por ese tramo y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
