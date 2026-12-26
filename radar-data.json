@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:23:30+01:00",
+  "updatedAt": "2026-12-26T13:23:56+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-26T06:30:00+01:00",
@@ -64,12 +64,12 @@
     {
       "startsAt": "2026-12-26T17:15:00+01:00",
       "endsAt": "2026-12-26T20:30:00+01:00",
-      "title": "Rudolph, el musical en el Auditorio Roig Arena (26/12, entradas agotadas)",
+      "title": "Rudolph, el musical en el Auditorio Roig Arena (26/12, 18:00)",
       "place": "Sala Auditorio Roig Arena, València",
       "zone": "Roig Arena",
       "kind": "evento",
       "level": "medio",
-      "detail": "Sábado 26 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: llegadas desde las 17:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "detail": "Sábado 26 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena. Público familiar: apertura de puertas a las 17:15. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.roigarena.com/es/event/rudolph-musical-20261226/",
       "sourceName": "Roig Arena (agenda oficial)"
     },
