@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:24:00+01:00",
+  "updatedAt": "2026-12-27T07:25:01+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-27T10:30:00+01:00",
@@ -424,14 +424,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T04:49:00+01:00",
-      "endsAt": "2026-12-27T08:00:00+01:00",
-      "title": "CV-35: carriles estrechados por un obstáculo en la vía, sentido València",
-      "place": "CV-35 (pista de Ademuz), km 13, San Antonio de Benagéber, sentido València",
+      "startsAt": "2026-12-27T07:01:00+01:00",
+      "endsAt": "2026-12-27T09:00:00+01:00",
+      "title": "V-21: vehículo detenido y arcén derecho cortado, sentido València",
+      "place": "V-21, km 16,5, Alboraia, sentido València",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un obstáculo en la calzada y carriles estrechados en la CV-35, en el km 13 (San Antonio de Benagéber), en sentido València. Está activo desde las 4:49 del domingo 27 y seguía en sus datos de las 5:23. Pasa con precaución y consulta el 011 antes de salir. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la V-21, en el km 16,5 (Alboraia), en sentido València, con el arcén derecho cortado. Está activo desde las 7:01 del domingo 27 y seguía en sus datos de las 7:23. Pasa con precaución en la entrada a la ciudad. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-27T07:01:00+01:00",
+      "endsAt": "2026-12-27T09:00:00+01:00",
+      "title": "V-31 (pista de Silla): vehículo detenido en Sedaví, sentido sur",
+      "place": "V-31, km 11,1, Sedaví, sentido sur (salida de València)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la V-31, en el km 11,1 (Sedaví), en sentido sur. No indica carriles cortados. Está activo desde las 7:01 del domingo 27 y seguía en sus datos de las 7:23. Pasa con precaución al salir de la ciudad. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
