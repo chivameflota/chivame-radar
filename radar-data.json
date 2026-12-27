@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:24:00+01:00",
+  "updatedAt": "2026-12-27T23:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-27T11:30:00+01:00",
@@ -24,18 +24,6 @@
       "detail": "Domingo 27 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-27T19:00:00+01:00",
-      "endsAt": "2026-12-27T22:00:00+01:00",
-      "title": "Concierto El Cascanueces en el Palau de la Música (27/12, función de las 19:30)",
-      "place": "Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Domingo 27 de diciembre a las 19:30 en el Palau de la Música, con la Orquesta Sinfónica Belles Arts (ese día hay dos funciones: 17:00 y 19:30). Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://palauvalencia.com/",
-      "sourceName": "Palau de la Música (programación oficial)"
     },
     {
       "startsAt": "2026-12-27T20:30:00+01:00",
@@ -340,52 +328,40 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T19:48:00+01:00",
-      "endsAt": "2026-12-27T23:00:00+01:00",
-      "title": "V-30: vehículos detenidos en Quart de Poblet y Paterna",
-      "place": "V-30, km 10,6 (Quart de Poblet, sentido puerto) y km 14,3 (Paterna, sentido Paterna)",
+      "startsAt": "2026-12-27T22:59:00+01:00",
+      "endsAt": "2026-12-28T01:00:00+01:00",
+      "title": "CV-30: vehículo detenido en València",
+      "place": "CV-30, km 4,9, València, sentido noroeste",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la V-30: km 10,6 (Quart de Poblet, sentido puerto, desde las 19:48) y km 14,3 (Paterna, sentido Paterna, desde las 21:12). No indica carriles cortados. Seguían en sus datos de las 21:23 del domingo 27. Pasa con precaución si usas la V-30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-30, en el km 4,9 (València), en sentido noroeste. No indica carriles cortados. Está activo desde las 22:59 y seguía en sus datos de las 23:21 del domingo 27. Pasa con precaución si usas la ronda norte. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T20:37:00+01:00",
-      "endsAt": "2026-12-27T23:00:00+01:00",
-      "title": "V-21: vehículos detenidos y arcén cortado en el Puig de Santa Maria, sentido Barcelona",
-      "place": "V-21, km 6,1, el Puig de Santa Maria, sentido norte (salida de València)",
+      "startsAt": "2026-12-27T23:10:00+01:00",
+      "endsAt": "2026-12-28T01:00:00+01:00",
+      "title": "V-30: vehículos detenidos en Quart de Poblet y València, sentido puerto",
+      "place": "V-30, km 12,2 (Quart de Poblet) y vía de servicio, km 3,8 (València), sentido puerto",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-21, en el km 6,1 (el Puig de Santa Maria), en sentido Barcelona, con el arcén derecho cortado. El aviso está activo desde las 20:37. Seguía en sus datos de las 21:23 del domingo 27. Calcula más tiempo al salir de València hacia Sagunt. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de dos vehículos detenidos en sentido puerto: V-30, km 12,2 (Quart de Poblet, desde las 23:10), y vía de servicio de la V-30, km 3,8 (València, desde las 23:16). No indica carriles cortados. Seguían en sus datos de las 23:21 del domingo 27. Pasa con precaución si vas hacia el puerto. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T16:00:00+01:00",
-      "endsAt": "2026-12-27T23:00:00+01:00",
-      "title": "Operación especial de Navidad: retorno por carretera (27/12, de 16:00 a 23:00)",
-      "place": "Entradas a València por carretera",
+      "startsAt": "2026-12-27T23:18:00+01:00",
+      "endsAt": "2026-12-28T01:00:00+01:00",
+      "title": "V-31 (pista de Silla): vehículo detenido en la vía de servicio en Alfafar",
+      "place": "Vía de servicio de la V-31, km 10,2, Alfafar, sentido entrada a València",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre: la DGT espera el retorno de Navidad, con intensidad elevada hacia las grandes ciudades sobre todo de 16:00 a 23:00. Es una previsión general para toda España, sin tramos concretos de València. Calcula más tiempo en las carreras que entren en la ciudad y consulta el estado de las carreteras en la DGT o en el 011.",
-      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx",
-      "sourceName": "La Moncloa / DGT (operación especial Navidad 2026-2027)"
-    },
-    {
-      "startsAt": "2026-12-27T17:00:00+01:00",
-      "endsAt": "2026-12-27T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la vía de servicio de la V-31, en el km 10,2 (Alfafar), sentido entrada a València. No indica carriles cortados. Está activo desde las 23:18 y seguía en sus datos de las 23:21 del domingo 27. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-28T17:00:00+01:00",
