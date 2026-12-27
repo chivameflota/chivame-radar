@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-26T23:23:16+01:00",
+  "updatedAt": "2026-12-27T01:24:33+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-26T11:30:00+01:00",
-      "endsAt": "2026-12-26T23:30:00+01:00",
-      "title": "Festival Mundial de Magia en La Rambleta (26/12, funciones a las 12:00, 17:00 y 20:30)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Sábado 26 de diciembre en La Rambleta, con tres funciones: 12:00, 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-26T16:30:00+01:00",
-      "endsAt": "2026-12-27T00:30:00+01:00",
-      "title": "Feria de Atracciones de Navidad junto al puerto (26/12, cierra a las 00:00)",
-      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Sábado 26 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 00:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 00:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-26T20:00:00+01:00",
-      "endsAt": "2026-12-26T23:59:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (26/12, función de las 20:30)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Sábado 26 de diciembre a las 20:30 en el Teatro Olympia (ese día hay dos funciones: 17:00 y 20:30). Llegadas de público desde las 20:00. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
     {
       "startsAt": "2026-12-27T10:30:00+01:00",
       "endsAt": "2026-12-27T20:30:00+01:00",
@@ -134,6 +98,18 @@
       "sourceName": "Roig Arena (agenda oficial)"
     },
     {
+      "startsAt": "2026-12-27T17:30:00+01:00",
+      "endsAt": "2026-12-27T20:30:00+01:00",
+      "title": "Concierto de Ara Malikian en el Palacio de Congresos (27/12, función de las 18:00)",
+      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre a las 18:00 en el Palacio de Congresos (ese día hay dos funciones: 18:00 y 21:00). Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 17:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://aramalikian.com/conciertos/",
+      "sourceName": "Ara Malikian (web oficial del artista)"
+    },
+    {
       "startsAt": "2026-12-27T19:00:00+01:00",
       "endsAt": "2026-12-27T22:00:00+01:00",
       "title": "Concierto El Cascanueces en el Palau de la Música (27/12, función de las 19:30)",
@@ -144,6 +120,18 @@
       "detail": "Domingo 27 de diciembre a las 19:30 en el Palau de la Música, con la Orquesta Sinfónica Belles Arts (ese día hay dos funciones: 17:00 y 19:30). Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://palauvalencia.com/",
       "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-27T20:30:00+01:00",
+      "endsAt": "2026-12-27T23:45:00+01:00",
+      "title": "Concierto de Ara Malikian en el Palacio de Congresos (27/12, función de las 21:00)",
+      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Domingo 27 de diciembre a las 21:00 en el Palacio de Congresos (ese día hay dos funciones: 18:00 y 21:00). Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 20:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://aramalikian.com/conciertos/",
+      "sourceName": "Ara Malikian (web oficial del artista)"
     },
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -192,6 +180,18 @@
       "detail": "Lunes 28 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-28T19:30:00+01:00",
+      "endsAt": "2026-12-28T22:30:00+01:00",
+      "title": "Concierto Zimmer, Williams y 100 años de cine en el Palacio de Congresos (28/12)",
+      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Lunes 28 de diciembre a las 20:00 en el Palacio de Congresos. Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://excelentiamusica.com/conciertos-valencia/",
+      "sourceName": "Excelentia (promotor del concierto)"
     },
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -276,12 +276,120 @@
       "detail": "Martes 29 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-29T19:30:00+01:00",
+      "endsAt": "2026-12-29T23:00:00+01:00",
+      "title": "Concierto de Great Straits en el Palacio de Congresos (29/12)",
+      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Martes 29 de diciembre a las 20:30 en el Palacio de Congresos; apertura de puertas a las 19:30. Aforo de unas 1.400 personas según el Palacio de Congresos. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.enterticket.es/eventos/great-straits-the-great-songs-of-dire-straits-en-valencia-392790",
+      "sourceName": "Enterticket (venta de entradas enlazada por el Palacio de Congresos)"
+    },
+    {
+      "startsAt": "2026-12-30T07:30:00+01:00",
+      "endsAt": "2026-12-30T18:00:00+01:00",
+      "title": "Cruceros Celestyal Discovery y Star Explorer en el puerto (30/12, unos 1.750 pasajeros)",
+      "place": "Puerto de València",
+      "zone": "Puerto · Cruceros",
+      "kind": "crucero",
+      "level": "medio",
+      "detail": "Miércoles 30 de diciembre: Celestyal Discovery, llegada prevista a las 8:00 y salida a las 18:00 (unos 1.582 pasajeros como máximo); Star Explorer, de 8:00 a 17:00 (unos 172). Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
+      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
+      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-30T10:30:00+01:00",
+      "endsAt": "2026-12-30T20:30:00+01:00",
+      "title": "Expojove en Feria Valencia (30/12)",
+      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Miércoles 30 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el miércoles 30 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-30T11:30:00+01:00",
+      "endsAt": "2026-12-30T14:00:00+01:00",
+      "title": "Concierto familiar de Dani Miquel en el Palau de la Música (30/12)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Miércoles 30 de diciembre a las 12:00 en el Palau de la Música. Público familiar con niños: llegadas desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-30T11:30:00+01:00",
+      "endsAt": "2026-12-30T20:00:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (30/12, funciones a las 12:00 y 17:00)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 30 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-30T18:00:00+01:00",
+      "endsAt": "2026-12-30T21:30:00+01:00",
+      "title": "Concierto de Revolver en el Palacio de Congresos (30/12)",
+      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Miércoles 30 de diciembre a las 19:00 en el Palacio de Congresos; apertura de puertas a las 18:00. Aforo de unas 1.400 personas según el Palacio de Congresos. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.enterticket.es/eventos/concierto-revolver-valencia-palacio-de-congresos-miercoles-30-de-diciembre-70162",
+      "sourceName": "Enterticket (venta de entradas enlazada por el Palacio de Congresos)"
+    },
+    {
+      "startsAt": "2026-12-30T19:00:00+01:00",
+      "endsAt": "2026-12-30T22:00:00+01:00",
+      "title": "Concierto de Gabrieli Roar en el Palau de la Música (30/12)",
+      "place": "Palau de la Música, passeig de l'Albereda 30, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Miércoles 30 de diciembre a las 19:30 en el Palau de la Música. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://palauvalencia.com/",
+      "sourceName": "Palau de la Música (programación oficial)"
+    },
+    {
+      "startsAt": "2026-12-30T19:00:00+01:00",
+      "endsAt": "2026-12-30T22:30:00+01:00",
+      "title": "San Silvestre Popular Valenciana (30/12, 20:00): hasta 18.000 dorsales en el centro",
+      "place": "Salida en calle Xàtiva con San Vicente Mártir; meta en la plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "Miércoles 30 de diciembre a las 20:00: carrera popular de 5 km con 18.000 dorsales generales. Salida en la calle Xàtiva y meta en la plaza del Ayuntamiento; el tiempo máximo es de 1 hora y 15 minutos. Mucha demanda de ida al centro antes de las 20:00 y de vuelta desde las 20:30; recoge fuera del recorrido. La franja de este aviso es orientativa.",
+      "source": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026",
+      "sourceName": "Ayuntamiento de València (reglamento y recorrido de la San Silvestre 2026)"
+    },
+    {
+      "startsAt": "2026-12-30T19:30:00+01:00",
+      "endsAt": "2026-12-30T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (30/12)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Miércoles 30 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2026-12-29T23:59:00+01:00",
+      "endsAt": "2026-12-30T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -293,7 +401,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2026-12-29T23:59:00+01:00",
+      "endsAt": "2026-12-30T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -305,7 +413,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2026-12-29T23:59:00+01:00",
+      "endsAt": "2026-12-30T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -362,6 +470,30 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-30T17:00:00+01:00",
+      "endsAt": "2026-12-30T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-30T19:00:00+01:00",
+      "endsAt": "2026-12-30T22:00:00+01:00",
+      "title": "San Silvestre: carrera por el centro y la ronda (30/12, salida a las 20:00)",
+      "place": "Calle Xàtiva, Guillem de Castro, paseo de la Ciutadella y plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Miércoles 30 de diciembre a las 20:00: la carrera sale de la calle Xàtiva (cruce con San Vicente Mártir), rodea Ciutat Vella por Guillem de Castro y el paseo de la Ciutadella y termina en la plaza del Ayuntamiento. Evita el recorrido y cruzar el centro a esas horas. No hemos encontrado publicado el horario oficial de los cortes de este año: puede haber cortes antes por el montaje. La franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026",
+      "sourceName": "Ayuntamiento de València (reglamento y recorrido de la San Silvestre 2026)"
     }
   ]
 }
