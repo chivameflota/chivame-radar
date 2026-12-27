@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:25:00+01:00",
+  "updatedAt": "2026-12-27T11:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-27T10:30:00+01:00",
@@ -424,26 +424,38 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T04:37:00+01:00",
-      "endsAt": "2026-12-27T12:00:00+01:00",
-      "title": "A-3: quitanieves trabajando entre Caudete de las Fuentes y Buñol, en los dos sentidos",
-      "place": "A-3, del km 270 al km 319, entre Caudete de las Fuentes y Buñol",
+      "startsAt": "2026-12-27T09:43:00+01:00",
+      "endsAt": "2026-12-27T13:00:00+01:00",
+      "title": "V-21: vehículo detenido y corte de carril en Massalfassar, sentido València",
+      "place": "V-21, km 9,3, Massalfassar, sentido sur (entrada a València)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de quitanieves trabajando en la A-3 entre el km 270 (Caudete de las Fuentes) y el km 319 (Buñol), en los dos sentidos. No indica carriles cortados. Está activo desde las 4:37 del domingo 27 y seguía en sus datos de las 9:22. Tenlo en cuenta en carreras largas hacia Requena, Utiel o Madrid. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "La DGT avisa de un vehículo detenido con corte de carril en la V-21, en el km 9,3 (Massalfassar), en sentido València. Está activo desde las 9:43 del domingo 27 y seguía en sus datos de las 11:22. Calcula más tiempo al entrar en la ciudad por el norte. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T09:16:00+01:00",
-      "endsAt": "2026-12-27T11:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículo detenido en València, sentido sur",
-      "place": "V-31, km 13,5, València, sentido sur (salida de València)",
+      "startsAt": "2026-12-27T10:39:00+01:00",
+      "endsAt": "2026-12-27T12:30:00+01:00",
+      "title": "V-31 (pista de Silla): vehículo detenido en la vía de servicio en Alfafar",
+      "place": "Vía de servicio de la V-31, km 9,6, Alfafar",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-31, en el km 13,5 (València), en sentido sur. No indica carriles cortados. Está activo desde las 9:16 del domingo 27 y seguía en sus datos de las 9:22. Pasa con precaución al salir de la ciudad. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la vía de servicio de la V-31, en el km 9,6 (Alfafar). No indica carriles cortados. Está activo desde las 10:39 del domingo 27 y seguía en sus datos de las 11:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-27T11:17:00+01:00",
+      "endsAt": "2026-12-27T12:30:00+01:00",
+      "title": "CV-35: vehículo detenido en Burjassot, sentido salida de València",
+      "place": "CV-35, km 3,9, Burjassot, sentido oeste (salida de València)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-35, en el km 3,9 (Burjassot), en sentido oeste. No indica carriles cortados. Está activo desde las 11:17 del domingo 27 y seguía en sus datos de las 11:22. Pasa con precaución al salir de la ciudad. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
