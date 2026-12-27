@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:26:00+01:00",
+  "updatedAt": "2026-12-27T21:24:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-27T10:30:00+01:00",
-      "endsAt": "2026-12-27T20:30:00+01:00",
-      "title": "Expojove y Joc&Rol en Feria Valencia (27/12)",
-      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Coincide en Feria Valencia con el segundo y último día de Joc&Rol. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el domingo 27 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
     {
       "startsAt": "2026-12-27T11:30:00+01:00",
       "endsAt": "2026-12-27T23:30:00+01:00",
@@ -27,18 +15,6 @@
     },
     {
       "startsAt": "2026-12-27T16:30:00+01:00",
-      "endsAt": "2026-12-27T20:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (27/12, función de las 17:00)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Domingo 27 de diciembre a las 17:00 en el Teatro Olympia (ese día hay dos funciones: 12:00 y 17:00). Llegadas de público desde las 16:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-27T16:30:00+01:00",
       "endsAt": "2026-12-27T23:30:00+01:00",
       "title": "Feria de Atracciones de Navidad junto al puerto (27/12, cierra a las 23:00)",
       "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
@@ -48,30 +24,6 @@
       "detail": "Domingo 27 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-27T17:00:00+01:00",
-      "endsAt": "2026-12-27T20:30:00+01:00",
-      "title": "Rudolph, el musical en el Auditorio Roig Arena (27/12, función de las 18:00, entradas agotadas)",
-      "place": "Sala Auditorio Roig Arena, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: apertura de puertas a las 17:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261227/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-27T17:30:00+01:00",
-      "endsAt": "2026-12-27T20:30:00+01:00",
-      "title": "Concierto de Ara Malikian en el Palacio de Congresos (27/12, función de las 18:00)",
-      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre a las 18:00 en el Palacio de Congresos (ese día hay dos funciones: 18:00 y 21:00). Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 17:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://aramalikian.com/conciertos/",
-      "sourceName": "Ara Malikian (web oficial del artista)"
     },
     {
       "startsAt": "2026-12-27T19:00:00+01:00",
@@ -388,62 +340,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T15:02:00+01:00",
-      "endsAt": "2026-12-27T21:00:00+01:00",
-      "title": "A-7: carril derecho cortado en Riba-roja de Túria, sentido Alicante",
-      "place": "A-7, km 335,0, Riba-roja de Túria, sentido sur (Alicante)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 335,0 (Riba-roja de Túria), en sentido Alicante, con el carril derecho cortado. Está activo desde las 15:02. Seguía en sus datos de las 19:21 del domingo 27. Calcula más tiempo si usas la A-7 para rodear València hacia el sur. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-27T17:49:00+01:00",
-      "endsAt": "2026-12-27T21:00:00+01:00",
-      "title": "A-7: vehículos detenidos en València, Sagunt y el Puig de Santa Maria",
-      "place": "A-7, km 321,0 (València, sentido norte), km 299,2 (Sagunt) y km 310,0 (el Puig de Santa Maria), sentido sur (Alicante)",
+      "startsAt": "2026-12-27T19:48:00+01:00",
+      "endsAt": "2026-12-27T23:00:00+01:00",
+      "title": "V-30: vehículos detenidos en Quart de Poblet y Paterna",
+      "place": "V-30, km 10,6 (Quart de Poblet, sentido puerto) y km 14,3 (Paterna, sentido Paterna)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de tres vehículos detenidos en la A-7: km 321,0 (término de València, sentido norte, desde las 17:49), km 299,2 (Sagunt, sentido Alicante, desde las 19:12) y km 310,0 (el Puig de Santa Maria, sentido Alicante, desde las 19:20). No indica carriles cortados. Seguían en sus datos de las 19:21 del domingo 27. Pasa con precaución si rodeas València por la A-7. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de dos vehículos detenidos en la V-30: km 10,6 (Quart de Poblet, sentido puerto, desde las 19:48) y km 14,3 (Paterna, sentido Paterna, desde las 21:12). No indica carriles cortados. Seguían en sus datos de las 21:23 del domingo 27. Pasa con precaución si usas la V-30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T18:43:00+01:00",
-      "endsAt": "2026-12-27T21:00:00+01:00",
-      "title": "A-3: vehículo detenido en Chiva, sentido València",
-      "place": "A-3, km 328,5, Chiva, sentido València (entrada)",
+      "startsAt": "2026-12-27T20:37:00+01:00",
+      "endsAt": "2026-12-27T23:00:00+01:00",
+      "title": "V-21: vehículos detenidos y arcén cortado en el Puig de Santa Maria, sentido Barcelona",
+      "place": "V-21, km 6,1, el Puig de Santa Maria, sentido norte (salida de València)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la A-3, en el km 328,5 (Chiva), en sentido València. No indica carriles cortados. Está activo desde las 18:43. Seguía en sus datos de las 19:21 del domingo 27. Pasa con precaución si vuelves de Chiva o Buñol. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-27T18:44:00+01:00",
-      "endsAt": "2026-12-27T21:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículos detenidos en Sedaví y Catarroja, sentido València",
-      "place": "V-31, km 11,0 (Sedaví) y km 8,2 (Catarroja), sentido entrada a València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la V-31 en sentido València: km 11,0 (Sedaví, desde las 18:44) y km 8,2 (Catarroja, desde las 19:20). No indica carriles cortados. Seguían en sus datos de las 19:21 del domingo 27. Calcula más tiempo al entrar por la pista de Silla. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-27T18:58:00+01:00",
-      "endsAt": "2026-12-27T21:00:00+01:00",
-      "title": "CV-35: carriles estrechados por un obstáculo en Paterna, sentido València",
-      "place": "CV-35, km 9,0, Paterna, sentido entrada a València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un objeto en la calzada de la CV-35, en el km 9,0 (Paterna), en sentido València, con los carriles estrechados. Está activo desde las 18:58. Seguía en sus datos de las 19:21 del domingo 27. Calcula más tiempo al entrar por la pista de Ademuz. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-21, en el km 6,1 (el Puig de Santa Maria), en sentido Barcelona, con el arcén derecho cortado. El aviso está activo desde las 20:37. Seguía en sus datos de las 21:23 del domingo 27. Calcula más tiempo al salir de València hacia Sagunt. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
