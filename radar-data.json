@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:22:00+01:00",
+  "updatedAt": "2026-12-27T15:22:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-27T10:30:00+01:00",
@@ -12,30 +12,6 @@
       "detail": "Domingo 27 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Coincide en Feria Valencia con el segundo y último día de Joc&Rol. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el domingo 27 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
       "source": "https://www.expojove.com/",
       "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
-    {
-      "startsAt": "2026-12-27T11:00:00+01:00",
-      "endsAt": "2026-12-27T14:30:00+01:00",
-      "title": "Rudolph, el musical en el Auditorio Roig Arena (27/12, función de las 12:00)",
-      "place": "Sala Auditorio Roig Arena, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre a las 12:00 en la Sala Auditorio del Roig Arena (ese día hay dos funciones: 12:00 y 18:00). Público familiar: apertura de puertas a las 11:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.roigarena.com/es/event/rudolph-musical-2026122712-1200/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-27T11:30:00+01:00",
-      "endsAt": "2026-12-27T15:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (27/12, función de las 12:00)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Domingo 27 de diciembre a las 12:00 en el Teatro Olympia (ese día hay dos funciones: 12:00 y 17:00). Llegadas de público desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-27T11:30:00+01:00",
@@ -424,38 +400,62 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T12:20:00+01:00",
-      "endsAt": "2026-12-27T15:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículos detenidos en València, Massanassa y Beniparrell, sentido salida",
-      "place": "V-31, km 13,6 (València), km 9,3 (Massanassa) y km 5,6 (Beniparrell), sentido sur (salida de València)",
+      "startsAt": "2026-12-27T13:28:00+01:00",
+      "endsAt": "2026-12-27T17:00:00+01:00",
+      "title": "V-31 (pista de Silla): vehículos detenidos en Beniparrell y Catarroja",
+      "place": "V-31, km 6,2 (Beniparrell, sentido salida de València) y km 7,2 (Catarroja, sentido entrada a València)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de tres vehículos detenidos en la V-31 en sentido salida: km 13,6 (València, desde las 12:20), km 9,3 (Massanassa, desde las 13:18) y km 5,6 (Beniparrell, desde las 13:20). No indica carriles cortados. Seguían en sus datos de las 13:21 del domingo 27. Pasa con precaución al salir de la ciudad por el sur. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de dos vehículos detenidos en la V-31: km 6,2 (Beniparrell, sentido salida, desde las 13:28), con el arcén derecho cortado, y km 7,2 (Catarroja, sentido València, desde las 15:08). No indica carriles cortados. Seguían en sus datos de las 15:21 del domingo 27. Pasa con precaución por la pista de Silla en los dos sentidos. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T12:58:00+01:00",
-      "endsAt": "2026-12-27T15:00:00+01:00",
-      "title": "V-21: vehículo detenido en València, sentido salida",
-      "place": "V-21, km 17,5, València, sentido norte (salida de València)",
+      "startsAt": "2026-12-27T14:56:00+01:00",
+      "endsAt": "2026-12-27T17:00:00+01:00",
+      "title": "A-3: carriles estrechados en Chiva por un vehículo detenido, sentido Madrid",
+      "place": "A-3, km 326,8, Chiva, sentido Madrid (salida de València)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-21, en el km 17,5 (València), en sentido salida. No indica carriles cortados. Está activo desde las 12:58 del domingo 27 y seguía en sus datos de las 13:21. Pasa con precaución al salir de la ciudad por el norte. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "La DGT avisa de un vehículo detenido en la A-3, en el km 326,8 (Chiva), en sentido Madrid, con los carriles estrechados. Está activo desde las 14:56. Seguía en sus datos de las 15:21 del domingo 27. Calcula más tiempo si sales hacia Chiva o Buñol. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T13:13:00+01:00",
-      "endsAt": "2026-12-27T15:00:00+01:00",
-      "title": "V-21: vehículos detenidos en Albuixech y València, sentido entrada",
-      "place": "V-21, km 10,8 (Albuixech) y km 17,4 (València), sentido sur (entrada a València)",
+      "startsAt": "2026-12-27T15:02:00+01:00",
+      "endsAt": "2026-12-27T17:00:00+01:00",
+      "title": "A-7: carril derecho cortado en Riba-roja de Túria, sentido Alicante",
+      "place": "A-7, km 335,0, Riba-roja de Túria, sentido sur (Alicante)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 335,0 (Riba-roja de Túria), en sentido Alicante, con el carril derecho cortado. Está activo desde las 15:02. Seguía en sus datos de las 15:21 del domingo 27. Calcula más tiempo si usas la A-7 para rodear València hacia el sur. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-27T15:05:00+01:00",
+      "endsAt": "2026-12-27T17:00:00+01:00",
+      "title": "CV-35: vehículo detenido en Paterna, sentido salida",
+      "place": "CV-35, km 8,5, Paterna, sentido salida de València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la V-21 en sentido València: km 17,4 (València, desde las 13:13) y km 10,8 (Albuixech, desde las 13:15), este con el arcén derecho cortado. Seguían en sus datos de las 13:21 del domingo 27. Pasa con precaución al entrar en la ciudad por el norte. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-35, en el km 8,5 (Paterna), en sentido salida. No indica carriles cortados. Está activo desde las 15:05. Seguía en sus datos de las 15:21 del domingo 27. Pasa con precaución al salir por la pista de Ademuz. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-27T15:12:00+01:00",
+      "endsAt": "2026-12-27T17:00:00+01:00",
+      "title": "V-30: vehículos detenidos en Quart de Poblet y Paterna, sentido Paterna",
+      "place": "V-30, km 12,0 (Quart de Poblet) y km 14,0 (Paterna), sentido Paterna",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de dos vehículos detenidos en la V-30 en sentido Paterna: km 12,0 (Quart de Poblet, desde las 15:12) y km 14,0 (Paterna, desde las 15:14). No indica carriles cortados. Seguían en sus datos de las 15:21 del domingo 27. Pasa con precaución si vienes del puerto o de la ronda sur. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
