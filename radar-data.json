@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:23:00+01:00",
+  "updatedAt": "2026-12-28T05:24:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -48,6 +48,18 @@
       "detail": "Lunes 28 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: apertura de puertas a las 17:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.roigarena.com/es/event/rudolph-musical-20261228/",
       "sourceName": "Roig Arena (agenda oficial)"
+    },
+    {
+      "startsAt": "2026-12-28T18:30:00+01:00",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "Concierto solidario de Navidad en los Santos Juanes (28/12, 19:00)",
+      "place": "Iglesia de los Santos Juanes, plaza del Mercado, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Lunes 28 de diciembre a las 19:00 en la iglesia de los Santos Juanes; apertura de puertas a las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/concierto-nadal-un-nounat-en-la-iglesia-de-los-santos-juanes",
+      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-28T19:30:00+01:00",
@@ -376,62 +388,38 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T23:24:00+01:00",
-      "endsAt": "2026-12-28T06:00:00+01:00",
-      "title": "V-30: carril cortado por obras en la vía de servicio, en València",
-      "place": "Vía de servicio de la V-30, entre el km 1,2 y el km 2,0, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un corte de carril por obras en la vía de servicio de la V-30, entre el km 1,2 y el km 2,0 (València), activo desde las 23:24 del domingo 27. Coincide con la zona donde la calzada principal está cortada por obras en sentido este: calcula más tiempo en las carreras al puerto. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T00:04:00+01:00",
-      "endsAt": "2026-12-28T06:00:00+01:00",
-      "title": "V-31 (pista de Silla): carril cortado por obras de noche en València, sentido salida",
-      "place": "V-31, del km 12,1 al km 11,5 (València), y vía de servicio entre Beniparrell y Albal",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un corte del carril izquierdo por obras en la V-31, entre el km 12,1 y el km 11,5 (València), en sentido salida, activo desde las 0:04 del lunes 28. También hay carriles estrechos por obras en la vía de servicio entre Beniparrell y Albal (km 6,0 a 6,9). Calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-28T01:56:00+01:00",
-      "endsAt": "2026-12-28T06:00:00+01:00",
+      "endsAt": "2026-12-28T08:00:00+01:00",
       "title": "A-7: carril derecho cortado por un obstáculo en Picassent, sentido Alicante",
       "place": "A-7, km 352,0, Picassent, sentido Alicante",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de un objeto en la calzada con el carril derecho cortado en la A-7, en el km 352,0 (Picassent), en sentido Alicante. Está activo desde las 1:56 del lunes 28 y seguía en sus datos de las 3:21. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un objeto en la calzada con el carril derecho cortado en la A-7, en el km 352,0 (Picassent), en sentido Alicante. Está activo desde las 1:56 del lunes 28 y seguía en sus datos de las 5:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T03:05:00+01:00",
-      "endsAt": "2026-12-28T05:00:00+01:00",
-      "title": "CV-368: vehículo detenido en Paterna",
-      "place": "CV-368, km 0,1, Paterna",
+      "startsAt": "2026-12-28T03:47:00+01:00",
+      "endsAt": "2026-12-28T07:30:00+01:00",
+      "title": "V-30: vehículo detenido en Quart de Poblet",
+      "place": "V-30, km 10,0, Quart de Poblet",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la CV-368, en el km 0,1 (Paterna). No indica carriles cortados. Está activo desde las 3:05 del lunes 28 y seguía en sus datos de las 3:21. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet). No indica carriles cortados. Está activo desde las 3:47 del lunes 28 y seguía en sus datos de las 5:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T03:20:00+01:00",
-      "endsAt": "2026-12-28T05:00:00+01:00",
-      "title": "A-7 (bypass): vehículo detenido en El Puig",
-      "place": "A-7, km 311,5, el Puig de Santa Maria",
+      "startsAt": "2026-12-28T04:16:00+01:00",
+      "endsAt": "2026-12-28T09:00:00+01:00",
+      "title": "A-3: quitanieves trabajando entre Buñol y Requena, en los dos sentidos",
+      "place": "A-3, del km 291,0 (Requena) al km 319,0 (Buñol)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 311,5 (el Puig de Santa Maria). No indica carriles cortados. Está activo desde las 3:20 del lunes 28. Pasa con precaución si usas el bypass. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT informa de máquinas quitanieves en servicio en la A-3 entre el km 291,0 (Requena) y el km 319,0 (Buñol), en los dos sentidos, desde las 4:16 del lunes 28. No indica que la vía esté cortada. Si tienes una carrera hacia Requena, ve con precaución y calcula más tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
