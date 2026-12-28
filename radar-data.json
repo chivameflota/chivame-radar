@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:24:00+01:00",
+  "updatedAt": "2026-12-28T07:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -321,7 +321,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus: recoge fuera del perímetro. La franja de este aviso es orientativa.",
+      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus: recoge fuera del perímetro. Metrovalencia anuncia servicio ininterrumpido toda la noche, hasta la mañana del 1 de enero (fuente: Metrovalencia). La franja de este aviso es orientativa.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
       "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
     },
@@ -388,38 +388,50 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T01:56:00+01:00",
-      "endsAt": "2026-12-28T08:00:00+01:00",
-      "title": "A-7: carril derecho cortado por un obstáculo en Picassent, sentido Alicante",
-      "place": "A-7, km 352,0, Picassent, sentido Alicante",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un objeto en la calzada con el carril derecho cortado en la A-7, en el km 352,0 (Picassent), en sentido Alicante. Está activo desde las 1:56 del lunes 28 y seguía en sus datos de las 5:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T03:47:00+01:00",
-      "endsAt": "2026-12-28T07:30:00+01:00",
+      "startsAt": "2026-12-28T06:33:00+01:00",
+      "endsAt": "2026-12-28T09:00:00+01:00",
       "title": "V-30: vehículo detenido en Quart de Poblet",
       "place": "V-30, km 10,0, Quart de Poblet",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet). No indica carriles cortados. Está activo desde las 3:47 del lunes 28 y seguía en sus datos de las 5:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet). No indica carriles cortados. Está activo desde las 6:33 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T04:16:00+01:00",
+      "startsAt": "2026-12-28T07:10:00+01:00",
       "endsAt": "2026-12-28T09:00:00+01:00",
-      "title": "A-3: quitanieves trabajando entre Buñol y Requena, en los dos sentidos",
-      "place": "A-3, del km 291,0 (Requena) al km 319,0 (Buñol)",
+      "title": "CV-410: vehículo detenido en Alaquàs",
+      "place": "CV-410, km 0,7, Alaquàs",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT informa de máquinas quitanieves en servicio en la A-3 entre el km 291,0 (Requena) y el km 319,0 (Buñol), en los dos sentidos, desde las 4:16 del lunes 28. No indica que la vía esté cortada. Si tienes una carrera hacia Requena, ve con precaución y calcula más tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-410, en el km 0,7 (Alaquàs). No indica carriles cortados. Está activo desde las 7:10 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T07:13:00+01:00",
+      "endsAt": "2026-12-28T09:00:00+01:00",
+      "title": "CV-33: vehículo detenido en Albal",
+      "place": "CV-33, km 0,0, Albal",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-33, en el km 0,0 (Albal). No indica carriles cortados. Está activo desde las 7:13 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T07:18:00+01:00",
+      "endsAt": "2026-12-28T09:00:00+01:00",
+      "title": "A-7: vehículo detenido en Alginet, sentido València",
+      "place": "A-7, km 364,5, Alginet, sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 364,5 (Alginet), en sentido València, con el arcén derecho afectado. Está activo desde las 7:18 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
