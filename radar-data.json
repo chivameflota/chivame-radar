@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:28:00+01:00",
+  "updatedAt": "2026-12-28T11:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -491,7 +491,7 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Metrovalencia avisa de una incidencia: los tranvías pueden circular con retraso. No indica líneas, causa ni hora de fin. Aviso publicado en su web a las 11:21 del lunes 28; la franja de este aviso es orientativa. Puede haber algo más de demanda de taxi junto a las paradas. Fuente: Metrovalencia.",
+      "detail": "Metrovalencia avisa de una incidencia: los tranvías pueden circular con retraso. No indica líneas, causa ni hora de fin. Aviso visible en su web a las 11:21 del lunes 28; la franja de este aviso es orientativa. Puede haber algo más de demanda de taxi junto a las paradas. Fuente: Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (avisos)"
     },
