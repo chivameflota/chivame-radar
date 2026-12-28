@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:24:00+01:00",
+  "updatedAt": "2026-12-28T15:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -348,6 +348,18 @@
       "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. El puente de Monteolivete está ocupado por el montaje y desmontaje de 8:00 a 2:30, según el Ayuntamiento: evítalo. La franja de este aviso es orientativa.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/pirotecnia-nochevieja-val%C3%A8ncia",
       "sourceName": "Ayuntamiento de València (pirotecnia de Nochevieja)"
+    },
+    {
+      "startsAt": "2027-01-01T00:00:00+01:00",
+      "endsAt": "2027-01-02T00:00:00+01:00",
+      "title": "Huelga de conductores de VTC de Vecttor (Cabify) en València (1/1, todo el día)",
+      "place": "València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Viernes 1 de enero, de 0:00 a 24:00: UGT convoca huelga de los conductores de VTC de Vecttor, filial de Cabify, en València. Empieza justo en la madrugada de Nochevieja: puede haber menos VTC y más demanda de taxi, aunque no se conoce el seguimiento ni los posibles servicios mínimos. No hemos encontrado noticia de que se haya desconvocado. Horario según Valencia Plaza, que cita a UGT.",
+      "source": "https://valenciaplaza.com/valenciaplaza/empresas1/conductores-de-vtc-de-vecttor-convocan-huelga-en-valencia-en-nochebuena-y-nochevieja",
+      "sourceName": "Valencia Plaza (comunicado de UGT)"
     }
   ],
   "traffic": [
@@ -388,86 +400,50 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T08:06:00+01:00",
-      "endsAt": "2026-12-28T16:00:00+01:00",
-      "title": "A-3: carril izquierdo cerrado por obras entre Buñol y Chiva, sentido València",
-      "place": "A-3, del km 321,0 al km 322,5, entre Buñol y Chiva, sentido València",
+      "startsAt": "2026-12-28T13:47:00+01:00",
+      "endsAt": "2026-12-28T17:00:00+01:00",
+      "title": "A-7 (bypass): vehículos detenidos entre Sagunt y Bétera",
+      "place": "A-7, km 304,5 (Sagunt), 312,5 (Rafelbunyol), 313,5 (Museros) y 319,8 (Bétera)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7. En sentido Alicante: km 319,8 (Bétera), con el arcén derecho cortado. En sentido contrario: km 313,5 (Museros), 312,5 (Rafelbunyol) y 304,5 (Sagunt). No indica carriles de circulación cortados. Pasa con precaución. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T13:51:00+01:00",
+      "endsAt": "2026-12-28T17:00:00+01:00",
+      "title": "Horta Sud: vehículos detenidos en la CV-400, CV-407, CV-33 y CV-410",
+      "place": "CV-400 (Catarroja), CV-407 (Sedaví), CV-33 (Albal) y CV-410 (Torrent)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la CV-400, km 4,0 (Catarroja); la CV-407, km 4,2 (Sedaví); la CV-33, km 0,6 (Albal); y la CV-410, km 0,8 y 1,2 (Torrent), uno en cada sentido. No indica carriles cortados. Pasa con precaución. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T15:08:00+01:00",
+      "endsAt": "2026-12-28T17:00:00+01:00",
+      "title": "Accesos al aeropuerto: vehículos detenidos en la V-11 y la CV-370",
+      "place": "V-11, km 1,3, y CV-370, km 1,8, Manises",
+      "zone": "Aeropuerto Manises",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la V-11, km 1,3, y de otro en la CV-370, km 1,8, los dos en Manises. No indica carriles cortados. Pasa con precaución en las carreras al aeropuerto. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T15:19:00+01:00",
+      "endsAt": "2026-12-28T17:00:00+01:00",
+      "title": "V-30: carril izquierdo cortado en Xirivella y tráfico lento, en los dos sentidos",
+      "place": "V-30, km 9,0 (Xirivella), con tráfico lento entre los km 7,0 y 11,0",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT mantiene cerrado por obras el carril izquierdo de la A-3 entre el km 321,0 y el km 322,5 (Buñol y Chiva), en sentido València. Activo desde las 8:06 del lunes 28 y seguía en sus datos de las 13:23. Calcula algo más de tiempo si vienes de Buñol o Requena. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T08:20:00+01:00",
-      "endsAt": "2026-12-28T16:00:00+01:00",
-      "title": "V-30: obras con los arcenes cortados, sentido A-7",
-      "place": "V-30, del km 3,0 al km 10,0, entre València y Quart de Poblet, sentido A-7",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de obras en la V-30 entre el km 3,0 (València) y el km 10,0 (Quart de Poblet), en sentido A-7, con los dos arcenes cortados. No indica carriles de circulación cortados. Activo desde las 8:20 del lunes 28 y seguía en sus datos de las 13:23. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T10:21:00+01:00",
-      "endsAt": "2026-12-28T15:00:00+01:00",
-      "title": "V-30: tráfico lento entre Xirivella y Quart de Poblet, sentido A-7",
-      "place": "V-30, del km 9,0 al km 10,0, y su vía de servicio, del km 8,0 al km 9,0, sentido A-7",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de tráfico lento en sentido A-7: en la V-30, entre los km 9,0 (Xirivella) y 10,0 (Quart de Poblet), desde las 12:01 del lunes 28; y en su vía de servicio, entre los km 8,0 y 9,0 (Xirivella), desde las 10:21. En sentido puerto hay vehículos detenidos en los km 15,6 y 14,1 (Paterna, este último en un acceso con carriles estrechados) y 11,8 (Quart de Poblet), y en la vía de servicio en los km 2,8 y 1,8 (València). Calcula algo más de tiempo. Datos de las 13:23. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T12:44:00+01:00",
-      "endsAt": "2026-12-28T15:00:00+01:00",
-      "title": "A-7 (bypass): vehículos detenidos entre Bétera y Torrent, en los dos sentidos",
-      "place": "A-7, entre los km 319,9 y 344,8: Bétera, Godella, Manises y Torrent",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de varios vehículos detenidos en la A-7. En sentido Alicante: km 322,0 (Godella), 331,1 (Manises) y 344,8 (Torrent). En sentido contrario: km 319,9 (Bétera) y 321,9 (Godella). No indica carriles cortados. Pasa con precaución. Datos de las 13:23. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T13:12:00+01:00",
-      "endsAt": "2026-12-28T15:00:00+01:00",
-      "title": "CV-35: vehículos detenidos en Burjassot y La Pobla de Vallbona, sobre todo sentido València",
-      "place": "CV-35, km 17,2, 4,4 y 3,9 (sentido València) y km 17,0 (sentido Llíria)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la CV-35. En sentido València: km 17,2 (La Pobla de Vallbona), 4,4 y 3,9 (Burjassot). En sentido Llíria: km 17,0 (La Pobla de Vallbona) y, en la vía de servicio, km 9,1 (Paterna). No indica carriles cortados. Pasa con precaución. Datos de las 13:23. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T13:12:00+01:00",
-      "endsAt": "2026-12-28T15:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículos detenidos en Albal y Beniparrell, salida de València",
-      "place": "V-31, km 6,9 (Albal) y km 6,0 (Beniparrell), sentido salida de València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la V-31, en sentido salida de València: km 6,9 (Albal) y km 6,0 (Beniparrell), activos desde las 13:12 del lunes 28. No indica carriles cortados. El tráfico lento de la mañana en la entrada ya no aparece en sus datos. Pasa con precaución. Datos de las 13:23. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T13:22:00+01:00",
-      "endsAt": "2026-12-28T15:00:00+01:00",
-      "title": "CV-30: tráfico lento entre Paterna y Quart de Poblet, sentido V-30",
-      "place": "CV-30, del km 1,0 al km 0,0, Paterna y Quart de Poblet, sentido V-30",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de tráfico lento en la CV-30 entre los km 1,0 (Paterna) y 0,0 (Quart de Poblet), en sentido V-30, activo desde las 13:22 del lunes 28. Además hay un vehículo detenido en el km 4,7 (València), en sentido contrario. Calcula algo más de tiempo. Datos de las 13:23. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa del carril izquierdo cortado por vehículos detenidos en el km 9,0 de la V-30 (Xirivella), en los dos sentidos. Hay tráfico lento entre los km 7,0 y 9,0 en sentido A-7 (también en la vía de servicio, entre los km 8,0 y 9,0) y entre los km 9,0 y 11,0 en sentido puerto. Más al norte, también en sentido puerto, tráfico lento entre los km 13,0 y 14,0 (Paterna). Evita ese tramo si puedes y calcula más tiempo. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
