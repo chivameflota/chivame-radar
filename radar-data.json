@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:27:00+01:00",
+  "updatedAt": "2026-12-28T11:28:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -297,7 +297,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Jueves 31 de diciembre: fiesta infantil de 10:30 a 13:00, con las campanadas a las 12:00. Público familiar con niños y más demanda de vuelta entre las 12:15 y las 13:30. El plan de movilidad de Navidad se aplica ese día en el centro desde las 10:00: recoge fuera de la plaza. La franja de este aviso es orientativa.",
+      "detail": "Jueves 31 de diciembre: fiesta infantil de 10:30 a 13:00, con las campanadas a las 12:00. Público familiar con niños y más demanda de vuelta entre las 12:15 y las 13:30. El Ayuntamiento prevé cortes de tráfico en los accesos a la plaza desde las 10:30. El plan de movilidad de Navidad se aplica ese día en el centro desde las 10:00: recoge fuera de la plaza. La franja de este aviso es orientativa.",
       "source": "https://www.visitvalencia.com/agenda-valencia/fiesta-de-nochevieja-en-valencia-campanadas-musica-y-fuegos-artificiales-en-la",
       "sourceName": "Visit València (agenda)"
     },
@@ -345,7 +345,7 @@
       "zone": "Ciudad de las Artes",
       "kind": "evento",
       "level": "alto",
-      "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. No hemos encontrado publicados los cortes de tráfico de esa zona: evita el puente de Monteolivete. La franja de este aviso es orientativa.",
+      "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. El puente de Monteolivete está ocupado por el montaje y desmontaje de 8:00 a 2:30, según el Ayuntamiento: evítalo. La franja de este aviso es orientativa.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/pirotecnia-nochevieja-val%C3%A8ncia",
       "sourceName": "Ayuntamiento de València (pirotecnia de Nochevieja)"
     }
@@ -388,18 +388,6 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T07:18:00+01:00",
-      "endsAt": "2026-12-28T11:00:00+01:00",
-      "title": "A-7: vehículos detenidos en Alginet, sentido València",
-      "place": "A-7, km 364,5, Alginet, sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la A-7, en torno al km 364,5 (Alginet), en sentido València; uno de ellos afecta al arcén derecho. Activos desde las 7:18 y las 8:52 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-28T08:06:00+01:00",
       "endsAt": "2026-12-28T14:00:00+01:00",
       "title": "A-3: carril izquierdo cerrado por obras entre Buñol y Chiva, sentido València",
@@ -407,7 +395,7 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT mantiene cerrado por obras el carril izquierdo de la A-3 entre el km 321,0 y el km 322,5 (Buñol y Chiva), en sentido València. Activo desde las 8:06 del lunes 28 y seguía en sus datos de las 9:22. Calcula algo más de tiempo si vienes de Buñol o Requena. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT mantiene cerrado por obras el carril izquierdo de la A-3 entre el km 321,0 y el km 322,5 (Buñol y Chiva), en sentido València. Activo desde las 8:06 del lunes 28 y seguía en sus datos de las 11:22. Calcula algo más de tiempo si vienes de Buñol o Requena. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -419,57 +407,93 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de obras en la V-30 entre el km 3,0 (València) y el km 10,0 (Quart de Poblet), en sentido A-7, con los dos arcenes cortados. No indica carriles de circulación cortados. Activo desde las 8:20 del lunes 28 y seguía en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la V-30 entre el km 3,0 (València) y el km 10,0 (Quart de Poblet), en sentido A-7, con los dos arcenes cortados. No indica carriles de circulación cortados. Activo desde las 8:20 del lunes 28 y seguía en sus datos de las 11:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T09:08:00+01:00",
-      "endsAt": "2026-12-28T11:00:00+01:00",
-      "title": "CV-35: varios vehículos detenidos en Paterna, sentido salida de València",
-      "place": "CV-35, entre los km 4,8 y 7,5, Paterna, sentido Llíria",
+      "startsAt": "2026-12-28T09:55:00+01:00",
+      "endsAt": "2026-12-28T13:00:00+01:00",
+      "title": "A-7 (bypass): vehículos detenidos entre Bétera y Manises, sobre todo sentido Alicante",
+      "place": "A-7, entre los km 318,8 y 330,2, Bétera, Paterna y Manises",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de cuatro vehículos detenidos en la CV-35, entre los km 4,8 y 7,5 (Paterna), en sentido Llíria. No indica carriles cortados. Activos desde las 9:08 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de varios vehículos detenidos en la A-7. En sentido Alicante: km 318,8 (Bétera), 325,3 y 327,3 (Paterna) y en torno al 330 (Manises), donde está cortado el arcén derecho. En sentido contrario: km 325,7 (Paterna). No indica carriles de circulación cortados. Pasa con precaución. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T09:12:00+01:00",
-      "endsAt": "2026-12-28T11:00:00+01:00",
-      "title": "A-7: varios vehículos detenidos entre Picassent y Torrent",
-      "place": "A-7, entre los km 349,8 y 345,8, Picassent y Torrent, sentido norte",
+      "startsAt": "2026-12-28T10:21:00+01:00",
+      "endsAt": "2026-12-28T12:30:00+01:00",
+      "title": "V-30: tráfico lento en Xirivella, sentido A-7",
+      "place": "Vía de servicio de la V-30, del km 8,0 al km 9,0, Xirivella, sentido A-7",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de tres vehículos detenidos en la A-7, entre los km 349,8 (Picassent) y 345,8 (Torrent), en sentido norte. No indica carriles cortados. Activos desde las 9:12 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la vía de servicio de la V-30 entre los km 8,0 y 9,0 (Xirivella), en sentido A-7, activo desde las 10:21 del lunes 28. Además hay dos vehículos detenidos en la V-30 en Paterna: km 15,9 en sentido A-7 y km 14,7 en sentido contrario. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T09:19:00+01:00",
-      "endsAt": "2026-12-28T11:00:00+01:00",
-      "title": "CV-36: vehículo detenido en Torrent, sentido València",
-      "place": "CV-36, km 10,8, Torrent, sentido València",
+      "startsAt": "2026-12-28T10:48:00+01:00",
+      "endsAt": "2026-12-28T12:30:00+01:00",
+      "title": "CV-30: tráfico lento entre Paterna y Quart de Poblet, sentido V-30",
+      "place": "CV-30, del km 1,0 al km 0,0, Paterna y Quart de Poblet, sentido V-30",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la CV-36, en el km 10,8 (Torrent), en sentido València. No indica carriles cortados. Activo desde las 9:19 del lunes 28 y seguía en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la CV-30 entre los km 1,0 (Paterna) y 0,0 (Quart de Poblet), en sentido V-30, activo desde las 10:48 del lunes 28. Calcula algo más de tiempo. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T09:21:00+01:00",
-      "endsAt": "2026-12-28T11:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículos detenidos en Alfafar y Silla",
-      "place": "V-31, km 10,3 (Alfafar, salida de València) y km 3,3 (Silla, entrada a València)",
+      "startsAt": "2026-12-28T10:57:00+01:00",
+      "endsAt": "2026-12-28T12:30:00+01:00",
+      "title": "CV-35: vehículos detenidos en Burjassot, Paterna y San Antonio de Benagéber, sentido Llíria",
+      "place": "CV-35, km 3,0, 11,2 y 12,1, sentido Llíria",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en la V-31: uno en el km 10,3 (Alfafar), en sentido salida de València, y otro en el km 3,3 (Silla), en sentido entrada. No indica carriles cortados. Activos desde las 9:21 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la CV-35, en sentido Llíria: km 3,0 (Burjassot), 11,2 (Paterna) y 12,1 (San Antonio de Benagéber). No indica carriles cortados. Pasa con precaución. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T10:57:00+01:00",
+      "endsAt": "2026-12-28T12:30:00+01:00",
+      "title": "V-21: vehículo detenido en Alboraia, sentido Puçol",
+      "place": "V-21, km 13,8, Alboraia, sentido Puçol",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la V-21, en el km 13,8 (Alboraia), en sentido Puçol, activo desde las 10:57 del lunes 28. No indica carriles cortados. Pasa con precaución. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T11:06:00+01:00",
+      "endsAt": "2026-12-28T12:30:00+01:00",
+      "title": "V-31 (pista de Silla): tráfico lento en Catarroja y Albal, entrada a València",
+      "place": "V-31, del km 7,0 al km 8,0 (entrada) y km 11,2 y 11,9 (salida)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de tráfico lento en la V-31 entre los km 7,0 (Albal) y 8,0 (Catarroja), en sentido entrada a València, activo desde las 11:06 del lunes 28. En sentido salida hay dos vehículos detenidos: km 11,2 (Sedaví) y km 11,9 (València). Calcula algo más de tiempo. Datos de las 11:22. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T11:21:00+01:00",
+      "endsAt": "2026-12-28T13:30:00+01:00",
+      "title": "Metrovalencia: los tranvías pueden ir con retraso (28/12)",
+      "place": "Red de tranvía de Metrovalencia, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Metrovalencia avisa de una incidencia: los tranvías pueden circular con retraso. No indica líneas, causa ni hora de fin. Aviso publicado en su web a las 11:21 del lunes 28; la franja de este aviso es orientativa. Puede haber algo más de demanda de taxi junto a las paradas. Fuente: Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/",
+      "sourceName": "Metrovalencia (avisos)"
     },
     {
       "startsAt": "2026-12-28T17:00:00+01:00",
@@ -520,6 +544,18 @@
       "sourceName": "Ayuntamiento de València (reglamento y recorrido de la San Silvestre 2026)"
     },
     {
+      "startsAt": "2026-12-31T08:00:00+01:00",
+      "endsAt": "2027-01-01T02:30:00+01:00",
+      "title": "Puente de Monteolivete: montaje y lanzamiento del castillo de Nochevieja (31/12, de 8:00 a 2:30)",
+      "place": "Puente de Monteolivete, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Jueves 31 de diciembre, de 8:00 a 2:30 de la madrugada: el puente de Monteolivete es zona de lanzamiento del castillo de fin de año, con montaje y desmontaje. El castillo está previsto de 23:59 a 0:20. El Ayuntamiento no detalla los cortes: cuenta con que el puente pueda estar cerrado y usa otro para cruzar el cauce. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
+      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
+    },
+    {
       "startsAt": "2026-12-31T10:00:00+01:00",
       "endsAt": "2026-12-31T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles en el centro desde las 10:00 (31/12)",
@@ -532,16 +568,16 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-31T20:30:00+01:00",
+      "startsAt": "2026-12-31T17:00:00+01:00",
       "endsAt": "2027-01-01T03:00:00+01:00",
-      "title": "Nochevieja: plaza del Ayuntamiento cerrada desde las 20:30 (31/12)",
+      "title": "Nochevieja: cortes en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre a las 20:30 (31/12)",
       "place": "Plaza del Ayuntamiento y calles de acceso, València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "alto",
-      "detail": "Jueves 31 de diciembre: cierre perimetral de la plaza del Ayuntamiento a las 20:30. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
-      "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
+      "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
+      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
     }
   ]
 }
