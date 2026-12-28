@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-27T23:25:00+01:00",
+  "updatedAt": "2026-12-28T01:25:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-27T11:30:00+01:00",
-      "endsAt": "2026-12-27T23:30:00+01:00",
-      "title": "Festival Mundial de Magia en La Rambleta (27/12, funciones a las 12:00, 17:00 y 20:30)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Domingo 27 de diciembre en La Rambleta, con tres funciones: 12:00, 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-27T16:30:00+01:00",
-      "endsAt": "2026-12-27T23:30:00+01:00",
-      "title": "Feria de Atracciones de Navidad junto al puerto (27/12, cierra a las 23:00)",
-      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Domingo 27 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-27T20:30:00+01:00",
-      "endsAt": "2026-12-27T23:45:00+01:00",
-      "title": "Concierto de Ara Malikian en el Palacio de Congresos (27/12, función de las 21:00)",
-      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Domingo 27 de diciembre a las 21:00 en el Palacio de Congresos (ese día hay dos funciones: 18:00 y 21:00). Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 20:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://aramalikian.com/conciertos/",
-      "sourceName": "Ara Malikian (web oficial del artista)"
-    },
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
       "endsAt": "2026-12-28T20:30:00+01:00",
@@ -59,6 +23,18 @@
       "level": "bajo",
       "detail": "Lunes 28 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
       "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-28T16:30:00+01:00",
+      "endsAt": "2026-12-28T23:30:00+01:00",
+      "title": "Feria de Atracciones de Navidad junto al puerto (28/12, cierra a las 23:00)",
+      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Lunes 28 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -288,12 +264,84 @@
       "detail": "Miércoles 30 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-31T09:30:00+01:00",
+      "endsAt": "2026-12-31T14:30:00+01:00",
+      "title": "Expojove en Feria Valencia (31/12, cierra a las 14:00)",
+      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 31 de diciembre: Expojove tiene horario reducido, de 10:00 a 14:00. Público familiar, con llegadas desde las 9:30 y más movimiento hacia el cierre de las 14:00.",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2026-12-31T10:00:00+01:00",
+      "endsAt": "2026-12-31T13:45:00+01:00",
+      "title": "Campanadas infantiles en la plaza del Ayuntamiento (31/12, 12:00)",
+      "place": "Plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Jueves 31 de diciembre: fiesta infantil de 10:30 a 13:00, con las campanadas a las 12:00. Público familiar con niños y más demanda de vuelta entre las 12:15 y las 13:30. El plan de movilidad de Navidad se aplica ese día en el centro desde las 10:00: recoge fuera de la plaza. La franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/fiesta-de-nochevieja-en-valencia-campanadas-musica-y-fuegos-artificiales-en-la",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-31T11:30:00+01:00",
+      "endsAt": "2026-12-31T14:30:00+01:00",
+      "title": "Festival Mundial de Magia en La Rambleta (31/12, 12:00)",
+      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Jueves 31 de diciembre a las 12:00 en La Rambleta, única función del día. Llegadas de público desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-31T21:30:00+01:00",
+      "endsAt": "2027-01-01T03:00:00+01:00",
+      "title": "Nochevieja en la plaza del Ayuntamiento: hasta 30.000 personas (31/12)",
+      "place": "Plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus: recoge fuera del perímetro. La franja de este aviso es orientativa.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
+      "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
+    },
+    {
+      "startsAt": "2026-12-31T22:00:00+01:00",
+      "endsAt": "2027-01-01T02:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (31/12, función de Nochevieja a las 22:30)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Jueves 31 de diciembre a las 22:30 en el Teatro Olympia. Llegadas de público desde las 22:00. Está muy cerca de la plaza del Ayuntamiento, cerrada al tráfico esa noche. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2026-12-31T22:30:00+01:00",
+      "endsAt": "2027-01-01T02:00:00+01:00",
+      "title": "Drones y castillo de fuegos de Nochevieja junto a la Ciudad de las Artes (31/12, 23:52)",
+      "place": "Antiguo cauce del Turia (tramos XII y XIV) y puente de Monteolivete, València",
+      "zone": "Ciudad de las Artes",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. No hemos encontrado publicados los cortes de tráfico de esa zona: evita el puente de Monteolivete. La franja de este aviso es orientativa.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/pirotecnia-nochevieja-val%C3%A8ncia",
+      "sourceName": "Ayuntamiento de València (pirotecnia de Nochevieja)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2026-12-30T23:59:00+01:00",
+      "endsAt": "2026-12-31T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -305,7 +353,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2026-12-30T23:59:00+01:00",
+      "endsAt": "2026-12-31T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -317,7 +365,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2026-12-30T23:59:00+01:00",
+      "endsAt": "2026-12-31T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -328,38 +376,38 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T22:59:00+01:00",
-      "endsAt": "2026-12-28T01:00:00+01:00",
-      "title": "CV-30: vehículo detenido en València",
-      "place": "CV-30, km 4,9, València, sentido noroeste",
+      "startsAt": "2026-12-27T23:24:00+01:00",
+      "endsAt": "2026-12-28T06:00:00+01:00",
+      "title": "V-30: carril cortado por obras en la vía de servicio, en València",
+      "place": "Vía de servicio de la V-30, entre el km 1,2 y el km 2,0, València",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la CV-30, en el km 4,9 (València), en sentido noroeste. No indica carriles cortados. Está activo desde las 22:59 y seguía en sus datos de las 23:21 del domingo 27. Pasa con precaución si usas la ronda norte. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "La DGT avisa de un corte de carril por obras en la vía de servicio de la V-30, entre el km 1,2 y el km 2,0 (València), activo desde las 23:24 del domingo 27. Coincide con la zona donde la calzada principal está cortada por obras en sentido este: calcula más tiempo en las carreras al puerto. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T23:10:00+01:00",
-      "endsAt": "2026-12-28T01:00:00+01:00",
-      "title": "V-30: vehículos detenidos en Quart de Poblet y València, sentido puerto",
-      "place": "V-30, km 12,2 (Quart de Poblet) y vía de servicio, km 3,8 (València), sentido puerto",
+      "startsAt": "2026-12-28T00:04:00+01:00",
+      "endsAt": "2026-12-28T06:00:00+01:00",
+      "title": "V-31 (pista de Silla): carriles cortados por obras de noche en Sedaví y València",
+      "place": "V-31, km 10,8 (Sedaví) y del km 12,1 al km 11,5 (València)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de dos vehículos detenidos en sentido puerto: V-30, km 12,2 (Quart de Poblet, desde las 23:10), y vía de servicio de la V-30, km 3,8 (València, desde las 23:16). No indica carriles cortados. Seguían en sus datos de las 23:21 del domingo 27. Pasa con precaución si vas hacia el puerto. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "La DGT avisa de dos cortes de carril por obras en la V-31: en el km 10,8 (Sedaví), sentido entrada a València, y entre el km 12,1 y el 11,5 (València), sentido salida. Activos desde las 0:04 y las 0:13 del lunes 28. Calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-27T23:18:00+01:00",
-      "endsAt": "2026-12-28T01:00:00+01:00",
-      "title": "V-31 (pista de Silla): vehículo detenido en la vía de servicio en Alfafar",
-      "place": "Vía de servicio de la V-31, km 10,2, Alfafar, sentido entrada a València",
+      "startsAt": "2026-12-28T00:09:00+01:00",
+      "endsAt": "2026-12-28T06:00:00+01:00",
+      "title": "A-7 (bypass): carril cortado por obras de noche en Moncada",
+      "place": "A-7, entre el km 315,5 y el km 316,6, Moncada",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la vía de servicio de la V-31, en el km 10,2 (Alfafar), sentido entrada a València. No indica carriles cortados. Está activo desde las 23:18 y seguía en sus datos de las 23:21 del domingo 27. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un corte de carril por obras en la A-7, entre el km 315,5 y el km 316,6 (Moncada), en un solo sentido, activo desde las 0:09 del lunes 28. Calcula algo más de tiempo si usas el bypass. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -410,6 +458,30 @@
       "detail": "Miércoles 30 de diciembre a las 20:00: la carrera sale de la calle Xàtiva (cruce con San Vicente Mártir), rodea Ciutat Vella por Guillem de Castro y el paseo de la Ciutadella y termina en la plaza del Ayuntamiento. Evita el recorrido y cruzar el centro a esas horas. No hemos encontrado publicado el horario oficial de los cortes de este año: puede haber cortes antes por el montaje. La franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026",
       "sourceName": "Ayuntamiento de València (reglamento y recorrido de la San Silvestre 2026)"
+    },
+    {
+      "startsAt": "2026-12-31T10:00:00+01:00",
+      "endsAt": "2026-12-31T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles en el centro desde las 10:00 (31/12)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Jueves 31 de diciembre: el plan de movilidad de Navidad se aplica desde las 10:00, no desde las 17:00. La Policía Local puede cortar los accesos al centro y ampliar los cortes a Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro. La hora de fin de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-31T20:30:00+01:00",
+      "endsAt": "2027-01-01T03:00:00+01:00",
+      "title": "Nochevieja: plaza del Ayuntamiento cerrada desde las 20:30 (31/12)",
+      "place": "Plaza del Ayuntamiento y calles de acceso, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Jueves 31 de diciembre: cierre perimetral de la plaza del Ayuntamiento a las 20:30. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
+      "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
     }
   ]
 }
