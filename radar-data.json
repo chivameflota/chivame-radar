@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:23:00+01:00",
+  "updatedAt": "2026-12-28T09:27:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -388,50 +388,86 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T06:33:00+01:00",
-      "endsAt": "2026-12-28T09:00:00+01:00",
-      "title": "V-30: vehículo detenido en Quart de Poblet",
-      "place": "V-30, km 10,0, Quart de Poblet",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet). No indica carriles cortados. Está activo desde las 6:33 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T07:10:00+01:00",
-      "endsAt": "2026-12-28T09:00:00+01:00",
-      "title": "CV-410: vehículo detenido en Alaquàs",
-      "place": "CV-410, km 0,7, Alaquàs",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la CV-410, en el km 0,7 (Alaquàs). No indica carriles cortados. Está activo desde las 7:10 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T07:13:00+01:00",
-      "endsAt": "2026-12-28T09:00:00+01:00",
-      "title": "CV-33: vehículo detenido en Albal",
-      "place": "CV-33, km 0,0, Albal",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la CV-33, en el km 0,0 (Albal). No indica carriles cortados. Está activo desde las 7:13 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-28T07:18:00+01:00",
-      "endsAt": "2026-12-28T09:00:00+01:00",
-      "title": "A-7: vehículo detenido en Alginet, sentido València",
+      "endsAt": "2026-12-28T11:00:00+01:00",
+      "title": "A-7: vehículos detenidos en Alginet, sentido València",
       "place": "A-7, km 364,5, Alginet, sentido València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 364,5 (Alginet), en sentido València, con el arcén derecho afectado. Está activo desde las 7:18 del lunes 28 y seguía en sus datos de las 7:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de dos vehículos detenidos en la A-7, en torno al km 364,5 (Alginet), en sentido València; uno de ellos afecta al arcén derecho. Activos desde las 7:18 y las 8:52 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T08:06:00+01:00",
+      "endsAt": "2026-12-28T14:00:00+01:00",
+      "title": "A-3: carril izquierdo cerrado por obras entre Buñol y Chiva, sentido València",
+      "place": "A-3, del km 321,0 al km 322,5, entre Buñol y Chiva, sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT mantiene cerrado por obras el carril izquierdo de la A-3 entre el km 321,0 y el km 322,5 (Buñol y Chiva), en sentido València. Activo desde las 8:06 del lunes 28 y seguía en sus datos de las 9:22. Calcula algo más de tiempo si vienes de Buñol o Requena. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T08:20:00+01:00",
+      "endsAt": "2026-12-28T14:00:00+01:00",
+      "title": "V-30: obras con los arcenes cortados, sentido A-7",
+      "place": "V-30, del km 3,0 al km 10,0, entre València y Quart de Poblet, sentido A-7",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de obras en la V-30 entre el km 3,0 (València) y el km 10,0 (Quart de Poblet), en sentido A-7, con los dos arcenes cortados. No indica carriles de circulación cortados. Activo desde las 8:20 del lunes 28 y seguía en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T09:08:00+01:00",
+      "endsAt": "2026-12-28T11:00:00+01:00",
+      "title": "CV-35: varios vehículos detenidos en Paterna, sentido salida de València",
+      "place": "CV-35, entre los km 4,8 y 7,5, Paterna, sentido Llíria",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de cuatro vehículos detenidos en la CV-35, entre los km 4,8 y 7,5 (Paterna), en sentido Llíria. No indica carriles cortados. Activos desde las 9:08 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T09:12:00+01:00",
+      "endsAt": "2026-12-28T11:00:00+01:00",
+      "title": "A-7: varios vehículos detenidos entre Picassent y Torrent",
+      "place": "A-7, entre los km 349,8 y 345,8, Picassent y Torrent, sentido norte",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de tres vehículos detenidos en la A-7, entre los km 349,8 (Picassent) y 345,8 (Torrent), en sentido norte. No indica carriles cortados. Activos desde las 9:12 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T09:19:00+01:00",
+      "endsAt": "2026-12-28T11:00:00+01:00",
+      "title": "CV-36: vehículo detenido en Torrent, sentido València",
+      "place": "CV-36, km 10,8, Torrent, sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-36, en el km 10,8 (Torrent), en sentido València. No indica carriles cortados. Activo desde las 9:19 del lunes 28 y seguía en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T09:21:00+01:00",
+      "endsAt": "2026-12-28T11:00:00+01:00",
+      "title": "V-31 (pista de Silla): vehículos detenidos en Alfafar y Silla",
+      "place": "V-31, km 10,3 (Alfafar, salida de València) y km 3,3 (Silla, entrada a València)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de dos vehículos detenidos en la V-31: uno en el km 10,3 (Alfafar), en sentido salida de València, y otro en el km 3,3 (Silla), en sentido entrada. No indica carriles cortados. Activos desde las 9:21 del lunes 28 y seguían en sus datos de las 9:22. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
