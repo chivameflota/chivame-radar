@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-28T21:24:00+01:00",
+  "updatedAt": "2026-12-28T23:24:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-28T16:30:00+01:00",
-      "endsAt": "2026-12-28T23:30:00+01:00",
-      "title": "Feria de Atracciones de Navidad junto al puerto (28/12, cierra a las 23:00)",
-      "place": "Antigua estación del Grao, avenida de l'Enginyer Manuel Soto 11, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Lunes 28 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-28T19:30:00+01:00",
-      "endsAt": "2026-12-28T23:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (28/12)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Lunes 28 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-28T19:30:00+01:00",
-      "endsAt": "2026-12-28T22:30:00+01:00",
-      "title": "Concierto Zimmer, Williams y 100 años de cine en el Palacio de Congresos (28/12)",
-      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Lunes 28 de diciembre a las 20:00 en el Palacio de Congresos. Aforo de unas 1.400 personas según el Palacio de Congresos. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://excelentiamusica.com/conciertos-valencia/",
-      "sourceName": "Excelentia (promotor del concierto)"
-    },
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
       "endsAt": "2026-12-29T18:00:00+01:00",
@@ -376,26 +340,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T17:00:00+01:00",
-      "endsAt": "2026-12-28T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "startsAt": "2026-12-28T22:05:00+01:00",
+      "endsAt": "2026-12-29T06:00:00+01:00",
+      "title": "V-31 (pista de Silla): carril izquierdo cortado por obras a la salida de València, sentido Alicante",
+      "place": "V-31, València (del km 12,1 al km 11,5, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+      "detail": "La DGT avisa de obras en la V-31 entre el km 12,1 y el km 11,5 (València), en sentido Alicante, con el carril izquierdo cortado desde las 22:05 del lunes 28. Pasa con precaución y calcula algo más de tiempo hacia l'Horta Sud. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 23:22. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T20:10:00+01:00",
-      "endsAt": "2026-12-28T23:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-3, V-30, CV-368 y A-7",
-      "place": "A-3, km 351,1 y 352,0 (Mislata); V-30, km 10,0 (Quart de Poblet); CV-368, km 0,9 (Paterna); A-7, km 322,8 (Godella)",
+      "startsAt": "2026-12-28T22:35:00+01:00",
+      "endsAt": "2026-12-29T01:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-7, CV-31, CV-403 y CV-366",
+      "place": "A-7, km 324,4 y 325,5 (Paterna); CV-31, km 2,7 (Paterna); CV-403, km 0,2 (Quart de Poblet); CV-366, km 1,2 (Torrent)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 351,1 y 352,0 (Mislata), en sentido Madrid, y en su vía de servicio, km 340,8 (Riba-roja de Túria); la V-30, km 10,0 (Quart de Poblet), en sentido A-7; la CV-368, km 0,9 (Paterna); la A-7, km 322,8 (Godella); y la CV-32, km 0,6 (Massalfassar). Pasa con precaución. No indica carriles cortados. Datos de las 21:23 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, km 324,4 (con el arcén derecho cortado, sentido Alicante) y km 325,5 (Paterna); la CV-31, km 2,7 (Paterna); la CV-403, km 0,2 (Quart de Poblet); y la CV-366, km 1,2 (Torrent). Más al norte, también en la A-7, km 310,8 (el Puig de Santa Maria). Pasa con precaución. Datos de las 23:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
