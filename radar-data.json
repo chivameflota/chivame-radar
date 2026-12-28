@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:25:00+01:00",
+  "updatedAt": "2026-12-28T17:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -256,14 +256,14 @@
     {
       "startsAt": "2026-12-30T19:00:00+01:00",
       "endsAt": "2026-12-30T22:30:00+01:00",
-      "title": "San Silvestre Popular Valenciana (30/12, 20:00): hasta 18.000 dorsales en el centro",
+      "title": "San Silvestre Popular Valenciana (30/12, 20:00): hasta 18.300 dorsales en el centro",
       "place": "Salida en calle Xàtiva con San Vicente Mártir; meta en la plaza del Ayuntamiento, València",
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Miércoles 30 de diciembre a las 20:00: carrera popular de 5 km con 18.000 dorsales generales. Salida en la calle Xàtiva y meta en la plaza del Ayuntamiento; el Ayuntamiento prevé la prueba de 20:00 a 21:45. Mucha demanda de ida al centro antes de las 20:00 y de vuelta desde las 20:30; recoge fuera del recorrido. La franja de este aviso es orientativa.",
-      "source": "https://www.valencia.es/documents/d/guest/reglamento_san_silvestre_2026",
-      "sourceName": "Ayuntamiento de València (reglamento y recorrido de la San Silvestre 2026)"
+      "detail": "Miércoles 30 de diciembre a las 20:00: carrera popular de 5,3 km con 18.300 dorsales. Salida en la calle Xàtiva y meta en la plaza del Ayuntamiento; el Ayuntamiento prevé la prueba de 20:00 a 21:45. Mucha demanda de ida al centro antes de las 20:00 y de vuelta desde las 20:30. Hay cortes de tráfico en el centro desde las 15:00 y la línea C1 de la EMT no circula de 17:00 a 22:00: recoge fuera del recorrido. La franja de este aviso es orientativa.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
+      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
       "startsAt": "2026-12-30T19:30:00+01:00",
@@ -314,6 +314,18 @@
       "sourceName": "Visit València (agenda)"
     },
     {
+      "startsAt": "2026-12-31T20:00:00+01:00",
+      "endsAt": "2027-01-01T08:00:00+01:00",
+      "title": "Posible huelga de taxi en Nochevieja: la Federación Sindical del Taxi no la descarta (sin convocar)",
+      "place": "València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "La Federación Sindical del Taxi de Valencia dijo el lunes 28 de diciembre que valora una huelga y que no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. De momento no hemos encontrado ninguna convocatoria: es solo una posibilidad. La franja de este aviso es orientativa. Según Valencia Plaza (Europa Press), que cita al presidente de la federación.",
+      "source": "https://valenciaplaza.com/valenciaplaza/valencia/los-taxistas-de-valencia-avanzan-una-respuesta-contundente-ante-la-reduccion-de-sus-descansos-en-2027",
+      "sourceName": "Valencia Plaza (Europa Press)"
+    },
+    {
       "startsAt": "2026-12-31T21:30:00+01:00",
       "endsAt": "2027-01-01T03:00:00+01:00",
       "title": "Nochevieja en la plaza del Ayuntamiento: hasta 30.000 personas (31/12)",
@@ -360,6 +372,18 @@
       "detail": "Viernes 1 de enero, de 0:00 a 24:00: UGT convoca huelga de los conductores de VTC de Vecttor, filial de Cabify, en València. Empieza justo en la madrugada de Nochevieja: puede haber menos VTC y más demanda de taxi, aunque no se conoce el seguimiento ni los posibles servicios mínimos. No hemos encontrado noticia de que se haya desconvocado. Horario según Valencia Plaza, que cita a UGT.",
       "source": "https://valenciaplaza.com/valenciaplaza/empresas1/conductores-de-vtc-de-vecttor-convocan-huelga-en-valencia-en-nochebuena-y-nochevieja",
       "sourceName": "Valencia Plaza (comunicado de UGT)"
+    },
+    {
+      "startsAt": "2027-01-01T00:00:00+01:00",
+      "endsAt": "2027-01-02T00:00:00+01:00",
+      "title": "Nuevos descansos del taxi desde el 1 de enero: hasta 20 horas diarias de servicio",
+      "place": "Área conjunta de València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Desde el viernes 1 de enero, los taxis del área conjunta de València podrán prestar servicio un máximo de 20 horas diarias, con dos descansos obligatorios semanales: un día de lunes a viernes según la terminación de la licencia y un sábado o domingo alterno según sea par o impar. El 1 de enero tiene franjas sin descanso obligatorio. Consulta los horarios exactos en la resolución publicada el 28 de diciembre en el DOGV. Según Valencia Plaza (Europa Press).",
+      "source": "https://valenciaplaza.com/valenciaplaza/valencia/los-taxistas-de-valencia-avanzan-una-respuesta-contundente-ante-la-reduccion-de-sus-descansos-en-2027",
+      "sourceName": "Valencia Plaza (Europa Press)"
     }
   ],
   "traffic": [
@@ -400,50 +424,50 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T13:47:00+01:00",
-      "endsAt": "2026-12-28T17:00:00+01:00",
-      "title": "A-7 (bypass): vehículos detenidos entre Sagunt y Bétera",
-      "place": "A-7, km 304,5 (Sagunt), 312,5 (Rafelbunyol), 313,5 (Museros) y 319,8 (Bétera)",
+      "startsAt": "2026-12-28T15:45:00+01:00",
+      "endsAt": "2026-12-28T19:00:00+01:00",
+      "title": "A-7: vehículos detenidos en Sagunt, Riba-roja y Picassent",
+      "place": "A-7, km 296,5 y 305,1 (Sagunt), 332,9 (Riba-roja de Túria) y 359,7 (Picassent)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7. En sentido Alicante: km 319,8 (Bétera), con el arcén derecho cortado. En sentido contrario: km 313,5 (Museros), 312,5 (Rafelbunyol) y 304,5 (Sagunt). No indica carriles de circulación cortados. Pasa con precaución. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, en los km 296,5 y 305,1 (Sagunt), 332,9 (Riba-roja de Túria) y 359,7 (Picassent). Pasa con precaución. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T13:51:00+01:00",
-      "endsAt": "2026-12-28T17:00:00+01:00",
-      "title": "Horta Sud: vehículos detenidos en la CV-400, CV-407, CV-33 y CV-410",
-      "place": "CV-400 (Catarroja), CV-407 (Sedaví), CV-33 (Albal) y CV-410 (Torrent)",
+      "startsAt": "2026-12-28T15:50:00+01:00",
+      "endsAt": "2026-12-28T19:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la V-21, V-31, A-3 y CV-500",
+      "place": "V-21, km 18,2 y 18,8 (València); V-31, km 11,2 (Sedaví); A-3, km 342,1 (Quart de Poblet); CV-500, km 1,1, 3,8 y 6,7 (València)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la CV-400, km 4,0 (Catarroja); la CV-407, km 4,2 (Sedaví); la CV-33, km 0,6 (Albal); y la CV-410, km 0,8 y 1,2 (Torrent), uno en cada sentido. No indica carriles cortados. Pasa con precaución. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-21, km 18,2 (en los dos sentidos) y 18,8; la V-31, km 11,2 (Sedaví); la A-3, km 342,1, y su vía de servicio, km 349,2 (Quart de Poblet); y la CV-500, km 1,1, 3,8 y 6,7 (València). Pasa con precaución. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T15:08:00+01:00",
-      "endsAt": "2026-12-28T17:00:00+01:00",
-      "title": "Accesos al aeropuerto: vehículos detenidos en la V-11 y la CV-370",
-      "place": "V-11, km 1,3, y CV-370, km 1,8, Manises",
-      "zone": "Aeropuerto Manises",
+      "startsAt": "2026-12-28T16:17:00+01:00",
+      "endsAt": "2026-12-28T19:00:00+01:00",
+      "title": "CV-30: tráfico lento en Quart de Poblet y Paterna, y vehículos detenidos en València",
+      "place": "CV-30, km 0,0 a 1,0 (Quart de Poblet y Paterna) y km 2,4 y 3,3 (València)",
+      "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-11, km 1,3, y de otro en la CV-370, km 1,8, los dos en Manises. No indica carriles cortados. Pasa con precaución en las carreras al aeropuerto. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la CV-30 entre los km 0 y 1, en sentido oeste, y de vehículos detenidos en los km 2,4 y 3,3, en sentido este. Calcula más tiempo. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T15:19:00+01:00",
-      "endsAt": "2026-12-28T17:00:00+01:00",
-      "title": "V-30: carril izquierdo cortado en Xirivella y tráfico lento, en los dos sentidos",
-      "place": "V-30, km 9,0 (Xirivella), con tráfico lento entre los km 7,0 y 11,0",
+      "startsAt": "2026-12-28T16:42:00+01:00",
+      "endsAt": "2026-12-28T19:00:00+01:00",
+      "title": "V-30: tráfico lento en Xirivella y Quart de Poblet, en los dos sentidos",
+      "place": "V-30, entre los km 8,0 y 10,0 (Xirivella y Quart de Poblet)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa del carril izquierdo cortado por vehículos detenidos en el km 9,0 de la V-30 (Xirivella), en los dos sentidos. Hay tráfico lento entre los km 7,0 y 9,0 en sentido A-7 (también en la vía de servicio, entre los km 8,0 y 9,0) y entre los km 9,0 y 11,0 en sentido puerto. Más al norte, también en sentido puerto, tráfico lento entre los km 13,0 y 14,0 (Paterna). Evita ese tramo si puedes y calcula más tiempo. Datos de las 15:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la V-30: entre los km 8 y 10 en sentido A-7 (también en la vía de servicio, entre los km 7 y 10) y entre los km 9 y 8 en sentido puerto. Hay vehículos detenidos en los km 8,2, 8,8, 9,1 y 10,4 en sentido A-7, y en los km 12,4 y 4,6 en sentido puerto. Evita ese tramo si puedes y calcula más tiempo. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -472,6 +496,30 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
+      "startsAt": "2026-12-29T22:00:00+01:00",
+      "endsAt": "2027-01-01T08:00:00+01:00",
+      "title": "Paradas de taxi de Correos y el Ateneo: prohibido estacionar desde el martes 29 a las 22:00",
+      "place": "Plaza del Ayuntamiento (frente a Correos y al Ateneo), calle Ribera y avenida Marqués de Sotelo, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Desde las 22:00 del martes 29 de diciembre hasta las 8:00 del viernes 1 de enero, el Ayuntamiento prohíbe estacionar en las zonas de taxis (frente a Correos y al Ateneo) y en las de carga y descarga; la restricción afecta también a la calle Ribera y la avenida Marqués de Sotelo. Usa otras paradas. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
+      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
+    },
+    {
+      "startsAt": "2026-12-30T15:00:00+01:00",
+      "endsAt": "2026-12-30T22:30:00+01:00",
+      "title": "San Silvestre: cortes en el centro desde las 15:00 y en la ronda y puentes desde las 19:00 (30/12)",
+      "place": "San Vicente Mártir, Xàtiva, Colón, Guillem de Castro, Blanqueria, Pintor López, Navarro Reverter, La Paz y plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Miércoles 30 de diciembre, cortes previstos: 15:00, San Vicente Mártir; 16:30, Xàtiva y accesos a la plaza del Ayuntamiento desde Periodista Azzati, San Agustín y Colón; desde las 17:30, según la afluencia, Russafa desde Germanies, San Vicente desde plaza de España, avenida del Oeste, Xàtiva desde Russafa y Colón desde Porta de la Mar; 19:00, Guillem de Castro y los pasos inferiores de la Petxina y la Blanqueria; 19:20, puente de les Arts; 19:30, puentes de Fusta y del Real. La carrera, de 20:00 a 21:45, pasa además por Pintor López, paseo de la Ciutadella, Navarro Reverter y La Paz. Evita cruzar el centro. No hay hora oficial de reapertura; el fin de este aviso es orientativo. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
+      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
+    },
+    {
       "startsAt": "2026-12-30T17:00:00+01:00",
       "endsAt": "2026-12-30T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -482,18 +530,6 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2026-12-30T18:30:00+01:00",
-      "endsAt": "2026-12-30T22:00:00+01:00",
-      "title": "San Silvestre: carrera por el centro y la ronda (30/12, de 20:00 a 21:45)",
-      "place": "Calle Xàtiva, Guillem de Castro, Blanqueria, Pintor López, paseo de la Ciutadella, Navarro Reverter, La Paz, San Vicente Mártir y plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "Miércoles 30 de diciembre, de 20:00 a 21:45 según el Ayuntamiento. Recorrido del plano municipal: calle Xàtiva, Guillem de Castro, Blanqueria, Pintor López, paseo de la Ciutadella, Navarro Reverter, La Paz, San Vicente Mártir y plaza del Ayuntamiento. Evita esas calles y cruzar el centro. El plano muestra la hora 18:30 junto a Guillem de Castro sin aclarar a qué se refiere, y no hemos encontrado el horario detallado de los cortes: cuenta con que puedan empezar antes de la carrera. La franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
-      "sourceName": "Ayuntamiento de València (previsiones y plano del recorrido)"
     },
     {
       "startsAt": "2026-12-31T08:00:00+01:00",
