@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-28T19:28:00+01:00",
+  "updatedAt": "2026-12-28T21:24:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-28T10:30:00+01:00",
-      "endsAt": "2026-12-28T20:30:00+01:00",
-      "title": "Expojove en Feria Valencia (28/12)",
-      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Lunes 28 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el lunes 28 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
-    {
-      "startsAt": "2026-12-28T11:30:00+01:00",
-      "endsAt": "2026-12-28T20:00:00+01:00",
-      "title": "Festival Mundial de Magia en La Rambleta (28/12, funciones a las 12:00 y 17:00)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Lunes 28 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
     {
       "startsAt": "2026-12-28T16:30:00+01:00",
       "endsAt": "2026-12-28T23:30:00+01:00",
@@ -35,30 +11,6 @@
       "level": "bajo",
       "detail": "Lunes 28 de diciembre: la feria abre de 11:30 a 14:30 y de 16:30 a 23:00. Público familiar y joven, con posible demanda de vuelta a casa hacia el cierre de las 23:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/feria-de-atracciones-de-navidad-en-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-28T17:00:00+01:00",
-      "endsAt": "2026-12-28T20:30:00+01:00",
-      "title": "Rudolph, el musical en el Auditorio Roig Arena (28/12, entradas agotadas)",
-      "place": "Sala Auditorio Roig Arena, València",
-      "zone": "Roig Arena",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Lunes 28 de diciembre a las 18:00 en la Sala Auditorio del Roig Arena, con las entradas agotadas. Público familiar: apertura de puertas a las 17:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.roigarena.com/es/event/rudolph-musical-20261228/",
-      "sourceName": "Roig Arena (agenda oficial)"
-    },
-    {
-      "startsAt": "2026-12-28T18:30:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "Concierto solidario de Navidad en los Santos Juanes (28/12, 19:00)",
-      "place": "Iglesia de los Santos Juanes, plaza del Mercado, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Lunes 28 de diciembre a las 19:00 en la iglesia de los Santos Juanes; apertura de puertas a las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/concierto-nadal-un-nounat-en-la-iglesia-de-los-santos-juanes",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -424,18 +376,6 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T16:42:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "V-30: tráfico lento en Xirivella, Mislata y Quart de Poblet, sentido A-7",
-      "place": "V-30, entre los km 7,9 y 10,1 (Xirivella, Mislata y Quart de Poblet)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de tráfico lento en la V-30 entre los km 7,9 y 10,1, en sentido A-7, y en su vía de servicio entre los km 7,1 y 10. Hay un vehículo detenido en el km 15,4 (Paterna), en sentido puerto. Evita ese tramo si puedes y calcula más tiempo. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-28T17:00:00+01:00",
       "endsAt": "2026-12-28T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -448,50 +388,14 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-28T18:57:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-3, V-31, CV-500, CV-365, CV-410 y N-220",
-      "place": "A-3, km 342,1 (Quart de Poblet); V-31, km 9,9 (Alfafar); CV-500, km 0,1 (València); CV-365, km 2,8 y 3,4 (Paterna); CV-410, km 1,3 y 1,4 (Alaquàs); N-220, km 0,1 (Manises)",
+      "startsAt": "2026-12-28T20:10:00+01:00",
+      "endsAt": "2026-12-28T23:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-3, V-30, CV-368 y A-7",
+      "place": "A-3, km 351,1 y 352,0 (Mislata); V-30, km 10,0 (Quart de Poblet); CV-368, km 0,9 (Paterna); A-7, km 322,8 (Godella)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 342,1, y su vía de servicio, km 340,4; la V-31, km 9,9 (Alfafar); la CV-500, km 0,1 (València); la CV-365, km 2,8 y 3,4 (Paterna); la CV-410, km 1,3 y 1,4 (Alaquàs); la CV-308, km 1,4, 1,9 y 2,4 (València) y 3,1 (Moncada); y la N-220, km 0,1 (Manises). Pasa con precaución. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T18:58:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "V-31 (pista de Silla): tráfico lento en Albal y Catarroja, sentido València",
-      "place": "V-31, entre los km 6,9 y 7,3 (Albal y Catarroja)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de tráfico lento en la V-31 entre los km 6,9 y 7,3, en sentido València. Calcula más tiempo para entrar desde l'Horta Sud. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T19:06:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "V-30: accidente en el km 5 en València, carril derecho cortado en sentido A-7",
-      "place": "V-30, km 5,0 (València), sentido A-7",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "La DGT avisa de un accidente en la V-30, km 5, en sentido A-7, con el carril derecho cortado y tráfico lento entre los km 4 y 5. Evita ese tramo si vienes del puerto y calcula más tiempo. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T19:14:00+01:00",
-      "endsAt": "2026-12-28T21:00:00+01:00",
-      "title": "A-7: vehículos detenidos en Manises, Alcàsser y Picassent",
-      "place": "A-7, km 331,8 (Manises), 350,2 (Alcàsser) y 353,3 (Picassent)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, en los km 331,8 (Manises), 350,2 (Alcàsser) y 353,3 (Picassent). También en la AP-7, km 529,8 (Silla) y 536,1 (Almussafes). Pasa con precaución. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 351,1 y 352,0 (Mislata), en sentido Madrid, y en su vía de servicio, km 340,8 (Riba-roja de Túria); la V-30, km 10,0 (Quart de Poblet), en sentido A-7; la CV-368, km 0,9 (Paterna); la A-7, km 322,8 (Godella); y la CV-32, km 0,6 (Massalfassar). Pasa con precaución. No indica carriles cortados. Datos de las 21:23 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
