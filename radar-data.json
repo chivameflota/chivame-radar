@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:25:00+01:00",
+  "updatedAt": "2026-12-28T19:28:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -333,7 +333,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus: recoge fuera del perímetro. Metrovalencia anuncia servicio ininterrumpido toda la noche, hasta la mañana del 1 de enero (fuente: Metrovalencia). La franja de este aviso es orientativa.",
+      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus: recoge fuera del perímetro. Metrovalencia anuncia servicio ininterrumpido toda la noche, hasta la mañana del 1 de enero (fuente: Metrovalencia). Los trenes a Picassent, Bétera, Llíria, Rafelbunyol y Riba-roja solo circulan hasta las 3:00 aproximadamente: después puede haber más demanda de taxi hacia esos municipios (horarios según Valencia Plaza, Europa Press). La franja de este aviso es orientativa.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
       "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
     },
@@ -424,50 +424,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T15:45:00+01:00",
-      "endsAt": "2026-12-28T19:00:00+01:00",
-      "title": "A-7: vehículos detenidos en Sagunt, Riba-roja y Picassent",
-      "place": "A-7, km 296,5 y 305,1 (Sagunt), 332,9 (Riba-roja de Túria) y 359,7 (Picassent)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, en los km 296,5 y 305,1 (Sagunt), 332,9 (Riba-roja de Túria) y 359,7 (Picassent). Pasa con precaución. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T15:50:00+01:00",
-      "endsAt": "2026-12-28T19:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la V-21, V-31, A-3 y CV-500",
-      "place": "V-21, km 18,2 y 18,8 (València); V-31, km 11,2 (Sedaví); A-3, km 342,1 (Quart de Poblet); CV-500, km 1,1, 3,8 y 6,7 (València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-21, km 18,2 (en los dos sentidos) y 18,8; la V-31, km 11,2 (Sedaví); la A-3, km 342,1, y su vía de servicio, km 349,2 (Quart de Poblet); y la CV-500, km 1,1, 3,8 y 6,7 (València). Pasa con precaución. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-28T16:17:00+01:00",
-      "endsAt": "2026-12-28T19:00:00+01:00",
-      "title": "CV-30: tráfico lento en Quart de Poblet y Paterna, y vehículos detenidos en València",
-      "place": "CV-30, km 0,0 a 1,0 (Quart de Poblet y Paterna) y km 2,4 y 3,3 (València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de tráfico lento en la CV-30 entre los km 0 y 1, en sentido oeste, y de vehículos detenidos en los km 2,4 y 3,3, en sentido este. Calcula más tiempo. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-28T16:42:00+01:00",
-      "endsAt": "2026-12-28T19:00:00+01:00",
-      "title": "V-30: tráfico lento en Xirivella y Quart de Poblet, en los dos sentidos",
-      "place": "V-30, entre los km 8,0 y 10,0 (Xirivella y Quart de Poblet)",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "V-30: tráfico lento en Xirivella, Mislata y Quart de Poblet, sentido A-7",
+      "place": "V-30, entre los km 7,9 y 10,1 (Xirivella, Mislata y Quart de Poblet)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de tráfico lento en la V-30: entre los km 8 y 10 en sentido A-7 (también en la vía de servicio, entre los km 7 y 10) y entre los km 9 y 8 en sentido puerto. Hay vehículos detenidos en los km 8,2, 8,8, 9,1 y 10,4 en sentido A-7, y en los km 12,4 y 4,6 en sentido puerto. Evita ese tramo si puedes y calcula más tiempo. No indica carriles cortados. Datos de las 17:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la V-30 entre los km 7,9 y 10,1, en sentido A-7, y en su vía de servicio entre los km 7,1 y 10. Hay un vehículo detenido en el km 15,4 (Paterna), en sentido puerto. Evita ese tramo si puedes y calcula más tiempo. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -482,6 +446,54 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-28T18:57:00+01:00",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-3, V-31, CV-500, CV-365, CV-410 y N-220",
+      "place": "A-3, km 342,1 (Quart de Poblet); V-31, km 9,9 (Alfafar); CV-500, km 0,1 (València); CV-365, km 2,8 y 3,4 (Paterna); CV-410, km 1,3 y 1,4 (Alaquàs); N-220, km 0,1 (Manises)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 342,1, y su vía de servicio, km 340,4; la V-31, km 9,9 (Alfafar); la CV-500, km 0,1 (València); la CV-365, km 2,8 y 3,4 (Paterna); la CV-410, km 1,3 y 1,4 (Alaquàs); la CV-308, km 1,4, 1,9 y 2,4 (València) y 3,1 (Moncada); y la N-220, km 0,1 (Manises). Pasa con precaución. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T18:58:00+01:00",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "V-31 (pista de Silla): tráfico lento en Albal y Catarroja, sentido València",
+      "place": "V-31, entre los km 6,9 y 7,3 (Albal y Catarroja)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de tráfico lento en la V-31 entre los km 6,9 y 7,3, en sentido València. Calcula más tiempo para entrar desde l'Horta Sud. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T19:06:00+01:00",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "V-30: accidente en el km 5 en València, carril derecho cortado en sentido A-7",
+      "place": "V-30, km 5,0 (València), sentido A-7",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "La DGT avisa de un accidente en la V-30, km 5, en sentido A-7, con el carril derecho cortado y tráfico lento entre los km 4 y 5. Evita ese tramo si vienes del puerto y calcula más tiempo. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T19:14:00+01:00",
+      "endsAt": "2026-12-28T21:00:00+01:00",
+      "title": "A-7: vehículos detenidos en Manises, Alcàsser y Picassent",
+      "place": "A-7, km 331,8 (Manises), 350,2 (Alcàsser) y 353,3 (Picassent)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, en los km 331,8 (Manises), 350,2 (Alcàsser) y 353,3 (Picassent). También en la AP-7, km 529,8 (Silla) y 536,1 (Almussafes). Pasa con precaución. No indica carriles cortados. Datos de las 19:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-29T17:00:00+01:00",
