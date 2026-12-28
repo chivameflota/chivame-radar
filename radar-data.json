@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:25:00+01:00",
+  "updatedAt": "2026-12-28T03:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-28T10:30:00+01:00",
@@ -390,24 +390,48 @@
     {
       "startsAt": "2026-12-28T00:04:00+01:00",
       "endsAt": "2026-12-28T06:00:00+01:00",
-      "title": "V-31 (pista de Silla): carriles cortados por obras de noche en Sedaví y València",
-      "place": "V-31, km 10,8 (Sedaví) y del km 12,1 al km 11,5 (València)",
+      "title": "V-31 (pista de Silla): carril cortado por obras de noche en València, sentido salida",
+      "place": "V-31, del km 12,1 al km 11,5 (València), y vía de servicio entre Beniparrell y Albal",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de dos cortes de carril por obras en la V-31: en el km 10,8 (Sedaví), sentido entrada a València, y entre el km 12,1 y el 11,5 (València), sentido salida. Activos desde las 0:04 y las 0:13 del lunes 28. Calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un corte del carril izquierdo por obras en la V-31, entre el km 12,1 y el km 11,5 (València), en sentido salida, activo desde las 0:04 del lunes 28. También hay carriles estrechos por obras en la vía de servicio entre Beniparrell y Albal (km 6,0 a 6,9). Calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T00:09:00+01:00",
+      "startsAt": "2026-12-28T01:56:00+01:00",
       "endsAt": "2026-12-28T06:00:00+01:00",
-      "title": "A-7 (bypass): carril cortado por obras de noche en Moncada",
-      "place": "A-7, entre el km 315,5 y el km 316,6, Moncada",
+      "title": "A-7: carril derecho cortado por un obstáculo en Picassent, sentido Alicante",
+      "place": "A-7, km 352,0, Picassent, sentido Alicante",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un objeto en la calzada con el carril derecho cortado en la A-7, en el km 352,0 (Picassent), en sentido Alicante. Está activo desde las 1:56 del lunes 28 y seguía en sus datos de las 3:21. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T03:05:00+01:00",
+      "endsAt": "2026-12-28T05:00:00+01:00",
+      "title": "CV-368: vehículo detenido en Paterna",
+      "place": "CV-368, km 0,1, Paterna",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de un corte de carril por obras en la A-7, entre el km 315,5 y el km 316,6 (Moncada), en un solo sentido, activo desde las 0:09 del lunes 28. Calcula algo más de tiempo si usas el bypass. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la CV-368, en el km 0,1 (Paterna). No indica carriles cortados. Está activo desde las 3:05 del lunes 28 y seguía en sus datos de las 3:21. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-28T03:20:00+01:00",
+      "endsAt": "2026-12-28T05:00:00+01:00",
+      "title": "A-7 (bypass): vehículo detenido en El Puig",
+      "place": "A-7, km 311,5, el Puig de Santa Maria",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de un vehículo detenido en la A-7, en el km 311,5 (el Puig de Santa Maria). No indica carriles cortados. Está activo desde las 3:20 del lunes 28. Pasa con precaución si usas el bypass. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
