@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-29T21:23:00+01:00",
+  "updatedAt": "2026-12-29T23:23:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-29T19:00:00+01:00",
-      "endsAt": "2026-12-29T22:00:00+01:00",
-      "title": "Festival de canción popular navideña en el Palau de la Música (29/12)",
-      "place": "Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Martes 29 de diciembre a las 19:30 en el Palau de la Música. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://palauvalencia.com/",
-      "sourceName": "Palau de la Música (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-29T19:30:00+01:00",
-      "endsAt": "2026-12-29T23:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (29/12)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Martes 29 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-29T19:30:00+01:00",
-      "endsAt": "2026-12-29T23:00:00+01:00",
-      "title": "Concierto de Great Straits en el Palacio de Congresos (29/12)",
-      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Martes 29 de diciembre a las 20:30 en el Palacio de Congresos; apertura de puertas a las 19:30. Aforo de unas 1.400 personas según el Palacio de Congresos. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.enterticket.es/eventos/great-straits-the-great-songs-of-dire-straits-en-valencia-392790",
-      "sourceName": "Enterticket (venta de entradas enlazada por el Palacio de Congresos)"
-    },
     {
       "startsAt": "2026-12-30T07:30:00+01:00",
       "endsAt": "2026-12-30T18:00:00+01:00",
@@ -316,50 +280,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T17:00:00+01:00",
-      "endsAt": "2026-12-29T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2026-12-29T20:12:00+01:00",
-      "endsAt": "2026-12-29T23:30:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la CV-35, A-7, A-3, CV-36 y V-23",
-      "place": "Accesos a València y área metropolitana",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la CV-35, km 2,6 y 2,8 (València), 3,3 (Burjassot) y 5,5, 6,1, 7,1, 7,3, 8,0 y 8,2 (Paterna); la A-7, km 322,2 (Godella) y 327,0 (Paterna); la vía de servicio de la A-3, km 340,4 (Riba-roja); la CV-36, km 5,4 (Torrent); la V-23, km 9,9 (Sagunt); la CV-368, km 0,4 y 3,4 (Paterna); la CV-370, km 3,6 (Manises); y la CV-336, km 13,2 (Bétera). Pasa con precaución, sobre todo en la CV-35 a la altura de Paterna. Datos de las 21:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T20:44:00+01:00",
-      "endsAt": "2026-12-30T00:00:00+01:00",
-      "title": "A-3: niebla entre Siete Aguas y Requena, en los dos sentidos",
-      "place": "A-3, entre los km 291,0 (Requena) y 306,0 (Siete Aguas)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de niebla con visibilidad reducida en la A-3 entre los km 291,0 (Requena) y 306,0 (Siete Aguas), en los dos sentidos, desde las 20:44. Reduce la velocidad si tienes una carrera larga hacia Requena o Utiel. Datos de las 21:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-29T21:22:00+01:00",
-      "endsAt": "2026-12-30T00:00:00+01:00",
-      "title": "V-30: obras entre Paterna y València (km 17 a 0), sentido puerto",
-      "place": "V-30, entre los km 17,0 (Paterna) y 0,0 (València), sentido puerto",
+      "endsAt": "2026-12-30T02:00:00+01:00",
+      "title": "V-30: obras entre València y Paterna (km 0 a 17), sentido Paterna",
+      "place": "V-30, entre los km 0,0 (València) y 17,0 (Paterna), sentido Paterna",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de obras en la V-30 entre los km 17,0 (Paterna) y 0,0 (València), en sentido puerto, activas desde las 21:22. Marca afectada toda la calzada, pero no dice que esté cortada. Calcula más tiempo en las carreras hacia el puerto. Datos de las 21:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la V-30 entre los km 0,0 (València) y 17,0 (Paterna), en sentido Paterna (saliendo del puerto), activas desde las 21:22. Corrige el aviso anterior, que indicaba sentido puerto. Marca afectada toda la calzada, pero no dice que esté cortada. Calcula más tiempo en las carreras desde el puerto hacia Quart, Manises y Paterna. Datos de las 23:21 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -374,6 +302,54 @@
       "detail": "Desde las 22:00 del martes 29 de diciembre hasta las 8:00 del viernes 1 de enero, el Ayuntamiento prohíbe estacionar en las zonas de taxis (frente a Correos y al Ateneo) y en las de carga y descarga; la restricción afecta también a la calle Ribera y la avenida Marqués de Sotelo. Usa otras paradas. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
+    },
+    {
+      "startsAt": "2026-12-29T22:01:00+01:00",
+      "endsAt": "2026-12-30T02:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la V-30, V-21, CV-35 y vía de servicio de la V-31",
+      "place": "Accesos a València y área metropolitana",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet), sentido Paterna; la V-21, km 4,1 (El Puig), sentido Puçol, con el arcén derecho cortado; la CV-35, km 3,9 (Burjassot); la vía de servicio de la V-31, km 6,2 (Beniparrell); la CV-365, km 0,2 (Burjassot); la CV-368, km 0,4 (Paterna); y la CV-336, km 13,2 (Bétera). Pasa con precaución. Datos de las 23:21 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T22:22:00+01:00",
+      "endsAt": "2026-12-30T02:00:00+01:00",
+      "title": "V-31 (pista de Silla): cortes por obras en los ramales de entrada y salida de Albal, sentido València",
+      "place": "V-31, km 7,0 (Albal), sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de cortes de carril por obras en los ramales de entrada y de salida de la V-31 en el km 7,0 (Albal), en sentido València, desde las 22:22. No indica cortes en el tronco de la vía. Si vas a Albal o sales de allí, prevé otro acceso. Datos de las 23:21 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T22:24:00+01:00",
+      "endsAt": "2026-12-30T02:00:00+01:00",
+      "title": "A-7: carril izquierdo cortado por obras en Sagunt (km 299,8 a 304), sentido Alicante",
+      "place": "A-7, entre los km 299,8 y 304,0 (Sagunt), sentido Alicante",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa del carril izquierdo cortado por obras en la A-7 entre los km 299,8 y 304,0 (Sagunt), en sentido Alicante, desde las 22:24. Calcula algo más de tiempo si vienes de Sagunt o Castelló. Datos de las 23:21 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T22:25:00+01:00",
+      "endsAt": "2026-12-30T02:00:00+01:00",
+      "title": "A-3: niebla entre Siete Aguas y Requena, en los dos sentidos",
+      "place": "A-3, entre los km 286,0 (Requena) y 302,0 (Siete Aguas)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de niebla con visibilidad reducida en la A-3 entre los km 286,0 (Requena) y 302,0 (Siete Aguas), en los dos sentidos, desde las 22:25. Reduce la velocidad si tienes una carrera larga hacia Requena o Utiel. Datos de las 23:21 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-30T15:00:00+01:00",
