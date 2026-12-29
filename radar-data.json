@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:24:00+01:00",
+  "updatedAt": "2026-12-29T01:24:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -300,6 +300,42 @@
       "detail": "Desde el viernes 1 de enero, los taxis del área conjunta de València podrán prestar servicio un máximo de 20 horas diarias, con dos descansos obligatorios semanales: un día de lunes a viernes según la terminación de la licencia y un sábado o domingo alterno según sea par o impar. El 1 de enero tiene franjas sin descanso obligatorio. Consulta los horarios exactos en la resolución publicada el 28 de diciembre en el DOGV. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/valencia/los-taxistas-de-valencia-avanzan-una-respuesta-contundente-ante-la-reduccion-de-sus-descansos-en-2027",
       "sourceName": "Valencia Plaza (Europa Press)"
+    },
+    {
+      "startsAt": "2027-01-01T15:30:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
+      "title": "Expojove en Feria Valencia (1/1, de 16:00 a 21:00)",
+      "place": "Feria Valencia",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Viernes 1 de enero: Expojove abre solo por la tarde, de 16:00 a 21:00. Público familiar, con llegadas desde las 15:30 y más movimiento hacia el cierre de las 21:00.",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial)"
+    },
+    {
+      "startsAt": "2027-01-01T18:00:00+01:00",
+      "endsAt": "2027-01-01T23:00:00+01:00",
+      "title": "Concierto de Año Nuevo en el Roig Arena (1/1, 19:30)",
+      "place": "Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "concierto",
+      "level": "medio",
+      "detail": "Viernes 1 de enero a las 19:30 en el Roig Arena, con acceso prioritario desde las 18:00. Después hay un cóctel prémium con acceso a las 21:45, así que las salidas pueden repartirse en dos tandas. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/concierto-ano-nuevo-20270101/",
+      "sourceName": "Roig Arena (web oficial)"
+    },
+    {
+      "startsAt": "2027-01-01T18:30:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
+      "title": "Alabama Gospel Choir en el Teatro Olympia (1/1, 19:00)",
+      "place": "Teatro Olympia, València",
+      "zone": "Otra zona",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero a las 19:00 en el Teatro Olympia. Llegadas de público desde las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/show-oh-happy-day-de-alabama-gospel-en-el-teatro-olympia",
+      "sourceName": "Visit València"
     }
   ],
   "traffic": [
@@ -347,19 +383,31 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de obras en la V-31 entre el km 12,1 y el km 11,5 (València), en sentido Alicante, con el carril izquierdo cortado desde las 22:05 del lunes 28. Pasa con precaución y calcula algo más de tiempo hacia l'Horta Sud. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 23:22. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la V-31 entre el km 12,1 y el km 11,5 (València), en sentido Alicante, con el carril izquierdo cortado desde las 22:05 del lunes 28. Pasa con precaución y calcula algo más de tiempo hacia l'Horta Sud. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de la 1:23 del martes 29. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-28T22:35:00+01:00",
-      "endsAt": "2026-12-29T01:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-7, CV-31, CV-403 y CV-366",
-      "place": "A-7, km 324,4 y 325,5 (Paterna); CV-31, km 2,7 (Paterna); CV-403, km 0,2 (Quart de Poblet); CV-366, km 1,2 (Torrent)",
+      "startsAt": "2026-12-28T23:50:00+01:00",
+      "endsAt": "2026-12-29T03:00:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la V-31, V-30, A-3 y CV-407",
+      "place": "V-31, V-30, A-3 y CV-407",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, km 324,4 (con el arcén derecho cortado, sentido Alicante) y km 325,5 (Paterna); la CV-31, km 2,7 (Paterna); la CV-403, km 0,2 (Quart de Poblet); y la CV-366, km 1,2 (Torrent). Más al norte, también en la A-7, km 310,8 (el Puig de Santa Maria). Pasa con precaución. Datos de las 23:22 del lunes 28. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-31, km 12,3 (València) y km 8,3 (Catarroja), en sentido València; la V-30, km 11,2 (Paterna); la A-3, km 338,6 (Riba-roja de Túria); y la CV-407, km 2,8 (València). Pasa con precaución. Datos de la 1:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T00:24:00+01:00",
+      "endsAt": "2026-12-29T06:00:00+01:00",
+      "title": "V-30: carril izquierdo cortado por obras entre Quart de Poblet y Xirivella, sentido puerto",
+      "place": "V-30, km 10,2 a 7,8",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de obras en la V-30 entre el km 10,2 (Quart de Poblet) y el km 7,8 (Xirivella), en sentido puerto, con el carril izquierdo cortado desde las 0:24 del martes 29. Pasa con precaución y calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de la 1:23. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -446,6 +494,18 @@
       "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T17:00:00+01:00",
+      "endsAt": "2027-01-01T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     }
   ]
 }
