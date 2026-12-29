@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:25:00+01:00",
+  "updatedAt": "2026-12-29T11:27:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -376,14 +376,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T04:54:00+01:00",
-      "endsAt": "2026-12-29T11:30:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-3, A-7, V-30, V-31, CV-35 y CV-31",
-      "place": "A-3 (Quart de Poblet); A-7 (Paterna, Manises, Riba-roja, Alcàsser, Picassent y l'Alcúdia); V-30 (Quart de Poblet); V-31 (Alfafar, Albal, Beniparrell y Silla); CV-35 (Burjassot); CV-31 (València)",
+      "startsAt": "2026-12-29T07:23:00+01:00",
+      "endsAt": "2026-12-29T13:30:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-7, V-21, V-30, V-31, CV-30, CV-31, CV-35 y CV-400",
+      "place": "A-7 (Paterna, Riba-roja, Torrent y Picassent); V-21 (València, Alboraia, Albalat dels Sorells y Meliana); V-30 (Paterna, Quart de Poblet, Mislata y València); V-31 (València, Albal y Silla); CV-30 (València); CV-31 (Paterna); CV-35 (Paterna y San Antonio de Benagéber); CV-400 (Catarroja y Paiporta)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 344,7 (Quart de Poblet, salida sentido València); la A-7, km 325,5 (Paterna), 329,8 y 330,0 (Manises), 335,9 (Riba-roja), 350,6 (Alcàsser), 357,5 (Picassent) y 372,9 (l'Alcúdia); la V-30, km 10,6 (Quart de Poblet); la V-31, km 9,9 (Alfafar), 7,1 (Albal), 6,0 (Beniparrell) y 5,2 (Silla); la CV-35, km 3,9 y 4,2 (Burjassot); y la CV-31, km 1,1 (València). Pasa con precaución. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, km 324,4 (Paterna), 333,6 (Riba-roja), 340,9 (Torrent), 348,8 y 357,5 (Picassent); la V-21, km 8,6 (València), 11,8 (Albalat dels Sorells), 12,8 (Meliana) y 15,5 a 17,2 (Alboraia); la V-30, km 3,3 (València), 9,6 (Mislata), 11,0 (Quart de Poblet) y 14,0 (Paterna); la V-31, km 0,4 (Silla), 6,5 (Albal), 11,4 y 12,8 (València); la CV-30, km 1,9, 2,3 y 4,8 (València); la CV-31, km 3,8 (Paterna); la CV-35, km 7,3 a 10,6 (Paterna), 14,6 y 15,4 (San Antonio de Benagéber); y la CV-400, km 3,5 (Paiporta) y 4,8 (Catarroja). Pasa con precaución. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -395,19 +395,7 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de obras en la V-30 entre los km 8,0 y 0,0, en sentido puerto, activas desde las 8:07. No indica qué carriles están afectados. Calcula más tiempo en las carreras hacia el puerto. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T08:20:00+01:00",
-      "endsAt": "2026-12-29T11:00:00+01:00",
-      "title": "V-30: accidente en el km 5 en València, carril derecho cortado en sentido puerto",
-      "place": "V-30, km 5,0 (València), sentido puerto",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "La DGT avisa de un accidente en la V-30, km 5, en sentido puerto, con el carril derecho cortado y el izquierdo estrechado. Hay tráfico lento entre los km 7 y 5, y en la vía de servicio entre los km 6 y 5. Evita ese tramo si vas al puerto y calcula más tiempo. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la V-30 entre los km 8,0 y 0,0, en sentido puerto, activas desde las 8:07. No indica qué carriles están afectados. Calcula más tiempo en las carreras hacia el puerto. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -419,7 +407,43 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de obras en la CV-33 entre los km 0,0 y 3,0 (Albal), con los carriles estrechados, activas desde las 8:57. Pasa con precaución. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la CV-33 entre los km 0,0 y 3,0 (Albal), con los carriles estrechados, activas desde las 8:57. Pasa con precaución. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T09:27:00+01:00",
+      "endsAt": "2026-12-29T14:00:00+01:00",
+      "title": "CV-35: carril derecho cortado por obras en Llíria, sentido València",
+      "place": "CV-35, entre los km 24,0 y 22,0 (Llíria), sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de obras en la CV-35 entre los km 24,0 y 22,0 (Llíria), con el carril derecho cortado en sentido València, activas desde las 9:27. Calcula algo más de tiempo si vienes de Llíria. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T10:47:00+01:00",
+      "endsAt": "2026-12-29T13:00:00+01:00",
+      "title": "A-7: vehículo detenido con corte de carril en Paterna, sentido Alicante",
+      "place": "A-7, km 327,3 (Paterna), sentido Alicante",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un vehículo detenido en la A-7, km 327,3 (Paterna), con corte de carril en sentido Alicante, activo desde las 10:47. No indica qué carril está cortado. Calcula más tiempo si pasas por ese tramo. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T11:20:00+01:00",
+      "endsAt": "2026-12-29T12:30:00+01:00",
+      "title": "V-30: tráfico lento entre Xirivella y Quart de Poblet, sentido A-7",
+      "place": "V-30, entre los km 9,0 (Xirivella) y 10,0 (Quart de Poblet), sentido A-7",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de tráfico lento en la V-30 entre los km 9,0 y 10,0, en sentido A-7, desde las 11:20. Calcula más tiempo en ese tramo. Datos de las 11:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
