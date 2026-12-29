@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:25:00+01:00",
+  "updatedAt": "2026-12-29T19:26:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-29T07:30:00+01:00",
-      "endsAt": "2026-12-29T18:00:00+01:00",
-      "title": "Crucero Viking Vesta en el puerto (29/12, unos 1.000 pasajeros)",
-      "place": "Terminal de cruceros, Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Martes 29 de diciembre: llegada prevista a las 8:00 y salida a las 18:00, con unos 1.000 pasajeros como máximo. Puede haber demanda desde la terminal hacia el centro por la mañana y de vuelta al puerto por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-29T10:30:00+01:00",
       "endsAt": "2026-12-29T20:30:00+01:00",
@@ -364,62 +352,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T08:57:00+01:00",
-      "endsAt": "2026-12-29T18:00:00+01:00",
-      "title": "CV-33: carriles estrechados por obras en Albal",
-      "place": "CV-33, entre los km 0,0 y 3,0 (Albal)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de obras en la CV-33 entre los km 0,0 y 3,0 (Albal), con los carriles estrechados, activas desde las 8:57. Pasa con precaución. Datos de las 17:24 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T16:27:00+01:00",
-      "endsAt": "2026-12-29T19:30:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-3, A-7, V-21, V-30, V-31, CV-31, CV-33 y CV-35",
-      "place": "Accesos a València y área metropolitana",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, km 300,5 a 306,4 (Sagunt), 318,7 y 320,4 (Bétera), 328,0 (Paterna) y 342,7 a 345,6 (Torrent); la V-21, km 1,2 y 3,2 (Puçol), 6,2 (el Puig), 7,2 (la Pobla de Farnals), 14,2 y 15,2 (Alboraia) y 18,1 a 18,2 (València); la V-30, km 8,2 (Xirivella), 13,4 y 16,2 (Paterna), y en la vía de servicio, km 1,0 (València); la V-31, km 6,3 (Beniparrell); la vía de servicio de la A-3, km 340,3 (Riba-roja) y 343,6 (Quart de Poblet); la CV-31, km 1,7 y 3,5 (Paterna); la CV-33, km 7,3 (Torrent); la CV-35, km 12,1 y 15,5 (San Antonio de Benagéber), y en la vía de servicio, km 17,8 (la Pobla de Vallbona); la CV-366, km 0,3 (Torrent); y la CV-403, km 1,9 (Alaquàs) y 3,3 (Picanya). Pasa con precaución. Datos de las 17:24 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-29T16:35:00+01:00",
-      "endsAt": "2026-12-29T19:30:00+01:00",
-      "title": "V-30: tráfico lento entre Xirivella y Quart de Poblet, en los dos sentidos",
-      "place": "V-30, entre los km 8,0 (Xirivella) y 10,0 (Quart de Poblet), en los dos sentidos",
+      "endsAt": "2026-12-29T21:30:00+01:00",
+      "title": "V-30: tráfico lento entre València y Quart de Poblet, sentido A-7",
+      "place": "V-30, entre los km 5,0 (València) y 10,0 (Quart de Poblet), sentido A-7",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de tráfico lento en la V-30: en sentido A-7, entre los km 8,6 y 10,0, desde las 16:35; en sentido puerto, entre los km 10,0 y 8,0, desde las 17:13; y en la vía de servicio en sentido A-7, entre los km 7,1 (València) y 9,0 (Xirivella). Calcula más tiempo en ese tramo. Datos de las 17:24 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T16:51:00+01:00",
-      "endsAt": "2026-12-29T19:30:00+01:00",
-      "title": "CV-30 y CV-31: tráfico lento entre Paterna, València y Quart de Poblet",
-      "place": "CV-30, entre los km 1,5 (València) y 0,0 (Quart de Poblet), sentido V-30; CV-31, entre los km 0,7 (Paterna) y 0,2 (València), sentido CV-30",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de tráfico lento en la CV-30 entre los km 1,5 y 0,0, en sentido V-30, desde las 16:51, y en la CV-31 entre los km 0,7 y 0,2, en sentido CV-30, desde las 16:58. Calcula más tiempo si pasas por ese enlace. Datos de las 17:24 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T16:56:00+01:00",
-      "endsAt": "2026-12-29T19:30:00+01:00",
-      "title": "A-3: tráfico lento en Riba-roja, sentido València",
-      "place": "A-3, entre los km 337,0 y 338,0 (Riba-roja de Túria), sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de tráfico lento en la A-3 entre los km 337,0 y 338,0, a la altura del enlace con la A-7, en sentido València, desde las 16:56. Calcula más tiempo si entras a València por la A-3. Datos de las 17:24 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de tráfico lento en la V-30 en sentido A-7: entre los km 8,6 y 10,0, desde las 16:35; entre los km 5,0 y 6,0, desde las 17:27; y en la vía de servicio, entre los km 7,1 (València) y 9,8 (Mislata), desde las 18:29. Calcula más tiempo en ese tramo. Datos de las 19:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -434,6 +374,42 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-29T17:45:00+01:00",
+      "endsAt": "2026-12-29T21:30:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-3, A-7, V-30, V-31, CV-33, CV-35 y CV-36",
+      "place": "Accesos a València y área metropolitana",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, km 299,5 (Sagunt), 331,2 (Manises), 332,7 y 335,8 (Riba-roja), 338,1 y 338,4 (Quart de Poblet), 339,4 (Chiva) y 340,5 a 343,4 (Torrent); la A-3, km 326,2 y 328,7 (Chiva), 329,7 (Cheste), 335,2 y 335,8 (Chiva) y 337,8 (Riba-roja); la V-30, km 4,8 y 6,5 (València) y 8,2 y 8,9 (Xirivella), y en la vía de servicio, km 3,5 y 4,5 (València); la V-31, km 5,8 (Beniparrell) y 13,5 (València), y en la vía de servicio, km 9,4 (Massanassa); la CV-33, km 8,1 (Torrent); la CV-35, km 2,6 (València), 7,6 (Paterna), 14,1 y 14,2 (San Antonio de Benagéber) y 20,5 (la Pobla de Vallbona); la CV-36, km 10,4 (Aldaia) y 11,8 (Torrent); la CV-368, km 0,4, 1,8 y 4,0 (Paterna) y 4,7 a 5,4 (San Antonio de Benagéber); y la CV-410, km 2,2 (Alaquàs). Pasa con precaución. Datos de las 19:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T18:17:00+01:00",
+      "endsAt": "2026-12-29T21:30:00+01:00",
+      "title": "CV-36: tráfico lento en Picanya, sentido València",
+      "place": "CV-36, entre los km 3,9 y 3,3 (Picanya), sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de tráfico lento en la CV-36 entre los km 3,9 y 3,3 (Picanya), en sentido València, desde las 18:17. Calcula más tiempo si entras a València desde Torrent. Datos de las 19:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T19:07:00+01:00",
+      "endsAt": "2026-12-29T21:30:00+01:00",
+      "title": "A-7: accidente en Moncada, sentido Paterna",
+      "place": "A-7, km 316,4 (Moncada), sentido Paterna",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un accidente en la A-7, km 316,4 (Moncada), en sentido Paterna, desde las 19:07, con el arcén derecho cortado. Pasa con precaución y calcula más tiempo si usas el baipás. Datos de las 19:23 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-29T22:00:00+01:00",
