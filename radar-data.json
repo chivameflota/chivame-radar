@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:24:00+01:00",
+  "updatedAt": "2026-12-29T07:24:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -376,26 +376,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T00:24:00+01:00",
-      "endsAt": "2026-12-29T07:30:00+01:00",
-      "title": "V-30: carril izquierdo cortado por obras entre Quart de Poblet y Xirivella, sentido puerto",
-      "place": "V-30, km 10,2 a 7,8",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de obras en la V-30 entre el km 10,2 (Quart de Poblet) y el km 7,8 (Xirivella), en sentido puerto, con el carril izquierdo cortado desde las 0:24 del martes 29. Pasa con precaución y calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 5:22. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T01:40:00+01:00",
-      "endsAt": "2026-12-29T07:30:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la V-30, A-3 y A-7",
-      "place": "V-30, A-3 y A-7",
+      "startsAt": "2026-12-29T04:54:00+01:00",
+      "endsAt": "2026-12-29T09:30:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-7 (Picassent y l'Alcúdia) y la CV-300",
+      "place": "A-7 (Picassent y l'Alcúdia) y CV-300 (València)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet); la A-3, km 338,6 (Riba-roja de Túria, en un acceso sentido Madrid, con calzada estrechada); y la A-7, sentido València, km 377,5 (Massalavés) y km 372,9 (l'Alcúdia, con el arcén cortado). Pasa con precaución. Datos de las 5:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, sentido norte, km 357,5 (Picassent) y km 372,9 (l'Alcúdia, con el arcén cortado), y en la CV-300, km 11,7 (València). Pasa con precaución. Datos de las 7:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
