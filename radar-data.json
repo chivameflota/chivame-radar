@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:24:00+01:00",
+  "updatedAt": "2026-12-29T09:25:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -377,13 +377,49 @@
     },
     {
       "startsAt": "2026-12-29T04:54:00+01:00",
-      "endsAt": "2026-12-29T09:30:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-7 (Picassent y l'Alcúdia) y la CV-300",
-      "place": "A-7 (Picassent y l'Alcúdia) y CV-300 (València)",
+      "endsAt": "2026-12-29T11:30:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la A-3, A-7, V-30, V-31, CV-35 y CV-31",
+      "place": "A-3 (Quart de Poblet); A-7 (Paterna, Manises, Riba-roja, Alcàsser, Picassent y l'Alcúdia); V-30 (Quart de Poblet); V-31 (Alfafar, Albal, Beniparrell y Silla); CV-35 (Burjassot); CV-31 (València)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, sentido norte, km 357,5 (Picassent) y km 372,9 (l'Alcúdia, con el arcén cortado), y en la CV-300, km 11,7 (València). Pasa con precaución. Datos de las 7:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 344,7 (Quart de Poblet, salida sentido València); la A-7, km 325,5 (Paterna), 329,8 y 330,0 (Manises), 335,9 (Riba-roja), 350,6 (Alcàsser), 357,5 (Picassent) y 372,9 (l'Alcúdia); la V-30, km 10,6 (Quart de Poblet); la V-31, km 9,9 (Alfafar), 7,1 (Albal), 6,0 (Beniparrell) y 5,2 (Silla); la CV-35, km 3,9 y 4,2 (Burjassot); y la CV-31, km 1,1 (València). Pasa con precaución. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T08:07:00+01:00",
+      "endsAt": "2026-12-29T14:00:00+01:00",
+      "title": "V-30: obras entre Xirivella y València (km 8 a 0), sentido puerto",
+      "place": "V-30, entre los km 8,0 (Xirivella) y 0,0 (València), sentido puerto",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de obras en la V-30 entre los km 8,0 y 0,0, en sentido puerto, activas desde las 8:07. No indica qué carriles están afectados. Calcula más tiempo en las carreras hacia el puerto. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T08:20:00+01:00",
+      "endsAt": "2026-12-29T11:00:00+01:00",
+      "title": "V-30: accidente en el km 5 en València, carril derecho cortado en sentido puerto",
+      "place": "V-30, km 5,0 (València), sentido puerto",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "La DGT avisa de un accidente en la V-30, km 5, en sentido puerto, con el carril derecho cortado y el izquierdo estrechado. Hay tráfico lento entre los km 7 y 5, y en la vía de servicio entre los km 6 y 5. Evita ese tramo si vas al puerto y calcula más tiempo. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-29T08:57:00+01:00",
+      "endsAt": "2026-12-29T14:00:00+01:00",
+      "title": "CV-33: carriles estrechados por obras en Albal",
+      "place": "CV-33, entre los km 0,0 y 3,0 (Albal)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de obras en la CV-33 entre los km 0,0 y 3,0 (Albal), con los carriles estrechados, activas desde las 8:57. Pasa con precaución. Datos de las 9:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
