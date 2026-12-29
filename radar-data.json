@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:22:00+01:00",
+  "updatedAt": "2026-12-29T05:24:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-29T07:30:00+01:00",
@@ -377,37 +377,25 @@
     },
     {
       "startsAt": "2026-12-29T00:24:00+01:00",
-      "endsAt": "2026-12-29T06:00:00+01:00",
+      "endsAt": "2026-12-29T07:30:00+01:00",
       "title": "V-30: carril izquierdo cortado por obras entre Quart de Poblet y Xirivella, sentido puerto",
       "place": "V-30, km 10,2 a 7,8",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de obras en la V-30 entre el km 10,2 (Quart de Poblet) y el km 7,8 (Xirivella), en sentido puerto, con el carril izquierdo cortado desde las 0:24 del martes 29. Pasa con precaución y calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 3:20. Fuente: DGT.",
+      "detail": "La DGT avisa de obras en la V-30 entre el km 10,2 (Quart de Poblet) y el km 7,8 (Xirivella), en sentido puerto, con el carril izquierdo cortado desde las 0:24 del martes 29. Pasa con precaución y calcula algo más de tiempo. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 5:22. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-29T01:40:00+01:00",
-      "endsAt": "2026-12-29T05:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la V-30, V-11, A-7 y A-3",
-      "place": "V-30, V-11, A-7 y A-3",
+      "endsAt": "2026-12-29T07:30:00+01:00",
+      "title": "Accesos a València: vehículos detenidos en la V-30, A-3 y A-7",
+      "place": "V-30, A-3 y A-7",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet); la V-11, km 0,0 (Quart de Poblet); la A-7, km 329,8 (Manises) y km 311,9 (el Puig de Santa Maria, con calzada estrechada); y la A-3, km 338,6 (Riba-roja de Túria, en un acceso sentido Madrid, con calzada estrechada). Pasa con precaución. Datos de las 3:20 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T02:20:00+01:00",
-      "endsAt": "2026-12-29T06:00:00+01:00",
-      "title": "V-31 (pista de Silla): carril derecho cortado por obras a la salida de València, sentido Alicante",
-      "place": "V-31, València (del km 12,1 al km 11,5, sentido Alicante)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de obras en la V-31 entre el km 12,1 y el km 11,5 (València), en sentido Alicante, con el carril derecho cortado desde las 2:20 del martes 29. Pasa con precaución y calcula algo más de tiempo hacia l'Horta Sud. La DGT no da hora de fin; la franja de este aviso es orientativa. Datos de las 3:20 del martes 29. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet); la A-3, km 338,6 (Riba-roja de Túria, en un acceso sentido Madrid, con calzada estrechada); y la A-7, sentido València, km 377,5 (Massalavés) y km 372,9 (l'Alcúdia, con el arcén cortado). Pasa con precaución. Datos de las 5:22 del martes 29. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
