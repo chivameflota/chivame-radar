@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:23:04+01:00",
+  "updatedAt": "2026-12-30T09:24:53+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T07:30:00+01:00",
@@ -12,6 +12,18 @@
       "detail": "Miércoles 30 de diciembre: Celestyal Discovery, llegada prevista a las 8:00 y salida a las 18:00 (unos 1.582 pasajeros como máximo); Star Explorer, de 8:00 a 17:00 (unos 172). Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
       "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
+    },
+    {
+      "startsAt": "2026-12-30T09:30:00+01:00",
+      "endsAt": "2027-01-01T08:00:00+01:00",
+      "title": "Nuevas tarifas del taxi en València, en vigor desde el 29 de diciembre",
+      "place": "Área de València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. Consulta en la resolución del DOGV qué noches son especiales. Según Valencia Plaza (Europa Press).",
+      "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
+      "sourceName": "Valencia Plaza (Europa Press)"
     },
     {
       "startsAt": "2026-12-30T10:30:00+01:00",
@@ -141,7 +153,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A martes 29 de diciembre la convocatoria no está formalizada y no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A primera hora del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -353,37 +365,85 @@
     },
     {
       "startsAt": "2026-12-30T04:38:00+01:00",
-      "endsAt": "2026-12-30T09:30:00+01:00",
+      "endsAt": "2026-12-30T11:30:00+01:00",
       "title": "Torrent: accidente en el enlace de la CV-33 con la CV-366, con carriles cortados",
       "place": "CV-33, km 6,7, y CV-366, km 0,0 a 0,1 (Torrent)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de un accidente en Torrent desde las 4:38. En la CV-33, km 6,7, está cortado el carril izquierdo en sentido CV-36. En la CV-366, km 0,0 a 0,1, hay corte de carril en el enlace hacia la CV-33 sentido València y carriles desviados hacia la CV-33 sentido Albal. Evita ese enlace en las carreras a Torrent si puedes. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un accidente en Torrent desde las 4:38. En la CV-33, km 6,7, está cortado el carril izquierdo en sentido CV-36. En la CV-366, km 0,0 a 0,1, hay corte de carril en el enlace hacia la CV-33 sentido València y carriles desviados hacia la CV-33 sentido Albal. Evita ese enlace en las carreras a Torrent si puedes. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-30T06:05:00+01:00",
-      "endsAt": "2026-12-30T09:30:00+01:00",
-      "title": "V-31 y V-21: vehículos detenidos en València, Alfafar y Meliana",
-      "place": "V-31 (València), vía de servicio de la V-31 (Alfafar) y V-21 (Meliana)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-31 (pista de Silla), km 11,7 (València), sentido sur, desde las 6:05; en la vía de servicio de la V-31, km 10,1 y 10,4 (Alfafar), sentido nordeste, desde las 7:10; y en la V-21, km 13,1 (Meliana), sentido norte, desde las 7:12. No indica carriles cortados. Pasa con precaución. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T06:06:00+01:00",
-      "endsAt": "2026-12-30T09:30:00+01:00",
-      "title": "A-7: vehículos detenidos con corte de carril en Riba-roja y Sagunt",
-      "place": "A-7, km 332,5 (Riba-roja de Túria) y km 297,7 y 302,9 (Sagunt)",
+      "startsAt": "2026-12-30T06:58:00+01:00",
+      "endsAt": "2026-12-30T11:30:00+01:00",
+      "title": "A-7: vehículos detenidos en Sagunt y Torrent",
+      "place": "A-7, km 302,9 y 298,4 (Sagunt) y km 340,3 (Torrent)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7: km 332,5 (Riba-roja de Túria), sentido Alicante, con corte de carril, desde las 6:06; km 297,7 (Sagunt), sentido Castellón, con corte de carril, desde las 6:36; y km 302,9 (Sagunt), sentido Barcelona, con el carril derecho estrechado, desde las 6:58. Pasa con precaución y calcula más tiempo. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7: km 302,9 (Sagunt), sentido Barcelona, con el carril derecho estrechado, desde las 6:58; km 340,3 (Torrent), sentido Barcelona, con el arcén derecho cortado, desde las 8:53; y km 298,4 (Sagunt), sentido suroeste, desde las 9:19. Pasa con precaución y calcula más tiempo. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T08:12:00+01:00",
+      "endsAt": "2026-12-30T14:00:00+01:00",
+      "title": "V-30, V-21 y CV-35: obras esta mañana en los accesos a València",
+      "place": "V-30, km 5,0 a 0,0 (València); V-21, km 12,8 (Meliana); CV-35, km 2,5 a 6,0 (València-Paterna)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de obras en tres accesos: V-30, del km 5,0 al 0,0, sentido Puerto, en los dos arcenes, desde las 8:12; V-21, km 12,8 (Meliana), sentido València, con el arcén derecho cortado, desde las 8:33; y CV-35, entre los km 2,5 y 6,0 (València-Paterna), en los dos sentidos, desde las 8:44, sin detallar si hay carriles cortados. En la V-30 se suma al corte de calzada por obras entre los km 2,0 y 0,0. Pasa con precaución. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T08:23:00+01:00",
+      "endsAt": "2026-12-30T11:30:00+01:00",
+      "title": "V-30, V-31, V-21 y CV-36: vehículos detenidos en los accesos a València",
+      "place": "V-30 (Paterna y Quart de Poblet), V-31 y V-21 (València) y CV-36 (Torrent)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la V-31 (pista de Silla), km 12,2 (València), sentido sur; la V-30, km 14,7 y 14,0 (Paterna) y km 11,2 (Quart de Poblet); la V-21, km 18,3 (València), sentido suroeste; y la CV-36, km 6,2 (Torrent), sentido oeste. No indica carriles cortados. Pasa con precaución. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T09:08:00+01:00",
+      "endsAt": "2026-12-30T11:30:00+01:00",
+      "title": "A-3 y CV-370: vehículos detenidos en Quart de Poblet y Manises",
+      "place": "A-3, km 344,0 y 345,8 (Quart de Poblet), y CV-370, km 0,1 (Manises)",
+      "zone": "Aeropuerto Manises",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 344,0 y 345,8 (Quart de Poblet), en dirección oeste, y en la CV-370, km 0,1 (Manises), sentido oeste. No indica carriles cortados. Tenlo en cuenta en las carreras hacia el aeropuerto. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T09:11:00+01:00",
+      "endsAt": "2026-12-30T11:30:00+01:00",
+      "title": "Niebla en la A-3 (Buñol-Chiva) y en la A-7 (Alginet-l'Alcúdia)",
+      "place": "A-3, km 321 a 327 (Buñol-Chiva), y A-7, km 366 a 375 (Alginet-l'Alcúdia)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de visibilidad reducida por niebla, en los dos sentidos, en la A-3, entre los km 321 y 327 (Buñol-Chiva), y en la A-7, entre los km 366 y 375 (Alginet-l'Alcúdia). También en la A-7, más al sur, entre los km 394 y 412 (Xàtiva-Aielo de Malferit). Reduce la velocidad y aumenta la distancia. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T09:19:00+01:00",
+      "endsAt": "2026-12-30T10:30:00+01:00",
+      "title": "CV-30: tráfico lento hacia la V-30 entre Paterna y Quart de Poblet",
+      "place": "CV-30, km 1,0 a 0,0 (Paterna-Quart de Poblet)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de circulación lenta en la CV-30, del km 1,0 al 0,0, sentido V-30, desde las 9:19. Hay además un vehículo detenido en el km 1,3 (Paterna). Calcula más tiempo en ese enlace. Datos de las 9:23 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
