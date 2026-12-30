@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:26:00+01:00",
+  "updatedAt": "2026-12-30T21:22:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -12,30 +12,6 @@
       "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. Consulta en la resolución del DOGV qué noches son especiales. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
       "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2026-12-30T10:30:00+01:00",
-      "endsAt": "2026-12-30T20:30:00+01:00",
-      "title": "Expojove en Feria Valencia (30/12)",
-      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Miércoles 30 de diciembre: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00. Metrovalencia lleva el tranvía de la línea 4 hasta la parada Fira; el miércoles 30 el último sale de Fira a las 22:19 (fuente: Metrovalencia).",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
-    {
-      "startsAt": "2026-12-30T11:30:00+01:00",
-      "endsAt": "2026-12-30T20:00:00+01:00",
-      "title": "Festival Mundial de Magia en La Rambleta (30/12, funciones a las 12:00 y 17:00)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Miércoles 30 de diciembre en La Rambleta, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-30T18:00:00+01:00",
@@ -129,7 +105,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 19:25 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 21:25 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -364,18 +340,6 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-30T16:00:00+01:00",
-      "endsAt": "2026-12-30T21:00:00+01:00",
-      "title": "V-30 y CV-30: tráfico lento en València, Mislata, Xirivella y Quart de Poblet",
-      "place": "V-30, km 5,0 a 6,8 (València) y 8,0 a 9,4 (Xirivella-Mislata), sentido A-7; V-30, km 8,0 a 10,0 (Xirivella-Quart de Poblet), sentido puerto; CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de circulación lenta en la V-30 en los dos sentidos. Hacia la A-7: entre los km 8,0 y 9,4 desde las 16:00 y entre los km 5,0 y 6,8 desde las 17:47. Hacia el puerto: entre los km 8,0 y 10,0 desde las 17:58. También en la CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna), hacia la V-30, desde las 19:11. Calcula más tiempo en esos tramos, también en las carreras al aeropuerto. Datos de las 19:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-30T17:00:00+01:00",
       "endsAt": "2026-12-30T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -388,14 +352,14 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-30T18:31:00+01:00",
-      "endsAt": "2026-12-30T21:00:00+01:00",
-      "title": "Vehículos detenidos en la V-30 (Quart de Poblet) y la A-7 (Bétera y Manises)",
-      "place": "V-30, km 10,0 (Quart de Poblet); A-7, km 318,0 (Bétera) y 329,8 (Manises)",
+      "startsAt": "2026-12-30T20:47:00+01:00",
+      "endsAt": "2026-12-30T23:00:00+01:00",
+      "title": "Vehículos detenidos en la V-30 (Quart de Poblet), su vía de servicio (València) y la CV-370 (Manises)",
+      "place": "V-30, km 10,0 (Quart de Poblet); vía de servicio de la V-30, km 2,7 (València); CV-370, km 1,0 (Manises)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet), desde las 18:47; y en la A-7, km 318,0 (Bétera), desde las 18:31, y km 329,8 (Manises), desde las 19:15. Pasa con precaución. Datos de las 19:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet), desde las 20:47; en la CV-370, km 1,0 (Manises), desde las 20:55; y en la vía de servicio de la V-30, km 2,7 (València), desde las 21:00. Pasa con precaución. Datos de las 21:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
