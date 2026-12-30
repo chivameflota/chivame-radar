@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-30T17:28:00+01:00",
+  "updatedAt": "2026-12-30T19:26:00+01:00",
   "alerts": [
-    {
-      "startsAt": "2026-12-30T07:30:00+01:00",
-      "endsAt": "2026-12-30T18:00:00+01:00",
-      "title": "Cruceros Celestyal Discovery y Star Explorer en el puerto (30/12, unos 1.750 pasajeros)",
-      "place": "Puerto de València",
-      "zone": "Puerto · Cruceros",
-      "kind": "crucero",
-      "level": "medio",
-      "detail": "Miércoles 30 de diciembre: Celestyal Discovery, llegada prevista a las 8:00 y salida a las 18:00 (unos 1.582 pasajeros como máximo); Star Explorer, de 8:00 a 17:00 (unos 172). Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
-      "source": "https://www.valenciaport.com/wp-content/uploads/Actualizacion-a-la-prevision-de-cruceros-para-el-ano-2026-V.5.pdf",
-      "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2026)"
-    },
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
       "endsAt": "2027-01-01T08:00:00+01:00",
@@ -141,7 +129,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 17:20 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 19:25 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -180,6 +168,18 @@
       "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. El puente de Monteolivete está ocupado por el montaje y desmontaje de 8:00 a 2:30, según el Ayuntamiento: evítalo. La franja de este aviso es orientativa.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/pirotecnia-nochevieja-val%C3%A8ncia",
       "sourceName": "Ayuntamiento de València (pirotecnia de Nochevieja)"
+    },
+    {
+      "startsAt": "2026-12-31T23:00:00+01:00",
+      "endsAt": "2027-01-01T08:00:00+01:00",
+      "title": "Cotillones de Nochevieja: 23 fiestas autorizadas en la provincia (noche del 31/12 al 1/1)",
+      "place": "València, Alboraya, Náquera, Sagunt y otros municipios de la provincia",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "La Generalitat ha autorizado 23 cotillones y fiestas en establecimientos de la provincia. Los municipios son València, Alboraya, Náquera, Sagunt, Alzira, Riola, Gandia, Oliva, Bellreguard, Beniarjó, Piles, Xeraco y Jalance. No se han publicado los nombres de los locales ni sus horarios. Puede haber demanda de ida tras las campanadas y de vuelta durante toda la madrugada; la franja de este aviso es orientativa. Según El Periódico de Aquí (EFE), que cita a la Generalitat.",
+      "source": "https://www.elperiodicodeaqui.com/comunitat-valenciana/66-cotillones-nochevieja-autorizados-por-generalitat-estos-son-municipios_100126389_102.html",
+      "sourceName": "El Periódico de Aquí (EFE)"
     },
     {
       "startsAt": "2027-01-01T00:00:00+01:00",
@@ -365,37 +365,13 @@
     },
     {
       "startsAt": "2026-12-30T16:00:00+01:00",
-      "endsAt": "2026-12-30T19:30:00+01:00",
-      "title": "V-30, CV-30 y A-3: tráfico lento en Mislata, Xirivella, Quart de Poblet y Riba-roja",
-      "place": "V-30, km 7,7 a 9,5 (València-Xirivella-Mislata), sentido A-7; CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna); A-3, km 337,0 a 338,0 (Riba-roja de Túria), sentido València",
+      "endsAt": "2026-12-30T21:00:00+01:00",
+      "title": "V-30 y CV-30: tráfico lento en València, Mislata, Xirivella y Quart de Poblet",
+      "place": "V-30, km 5,0 a 6,8 (València) y 8,0 a 9,4 (Xirivella-Mislata), sentido A-7; V-30, km 8,0 a 10,0 (Xirivella-Quart de Poblet), sentido puerto; CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de circulación lenta en la V-30, sentido A-7: entre los km 8,0 y 9,4 desde las 16:00, y en la vía de servicio entre los km 7,7 y 9,5 desde las 17:06. También en la CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna), hacia la V-30, desde las 16:11; y en la A-3, km 337,0 a 338,0 (Riba-roja de Túria), sentido València, junto al enlace con la A-7, desde las 17:04. Calcula más tiempo en esos tramos, también en las carreras al aeropuerto. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T16:18:00+01:00",
-      "endsAt": "2026-12-30T19:30:00+01:00",
-      "title": "A-7: carril derecho cortado en Alcàsser por un vehículo detenido, sentido Barcelona",
-      "place": "A-7, km 350,2 (Alcàsser), sentido Barcelona",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un vehículo detenido en la A-7, km 350,2 (Alcàsser), sentido Barcelona, con el carril derecho cortado desde las 16:18. Pasa con precaución y calcula más tiempo. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T16:36:00+01:00",
-      "endsAt": "2026-12-30T19:30:00+01:00",
-      "title": "Vehículos detenidos en la V-30, A-7, AP-7, A-38 y CV-410",
-      "place": "V-30, km 16,5 (Paterna), 10,0 (Quart de Poblet) y 8,8 (Xirivella); A-7, km 319,9 (Bétera); AP-7, km 531,2 (Almussafes); A-38, km 2,1 (Sollana); CV-410, km 4,3 y 5,0 (Aldaia)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30: km 16,5 (Paterna), en un enlace, sentido Alicante, con el arcén derecho cortado; km 10,0 (Quart de Poblet); y km 8,8 (Xirivella), en la vía de servicio. También en la A-7, km 319,9 (Bétera), sentido norte; la AP-7, km 531,2 (Almussafes); la A-38, km 2,1 (Sollana); y la CV-410, km 4,3 y 5,0 (Aldaia). Pasa con precaución. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de circulación lenta en la V-30 en los dos sentidos. Hacia la A-7: entre los km 8,0 y 9,4 desde las 16:00 y entre los km 5,0 y 6,8 desde las 17:47. Hacia el puerto: entre los km 8,0 y 10,0 desde las 17:58. También en la CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna), hacia la V-30, desde las 19:11. Calcula más tiempo en esos tramos, también en las carreras al aeropuerto. Datos de las 19:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -410,6 +386,18 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2026-12-30T18:31:00+01:00",
+      "endsAt": "2026-12-30T21:00:00+01:00",
+      "title": "Vehículos detenidos en la V-30 (Quart de Poblet) y la A-7 (Bétera y Manises)",
+      "place": "V-30, km 10,0 (Quart de Poblet); A-7, km 318,0 (Bétera) y 329,8 (Manises)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet), desde las 18:47; y en la A-7, km 318,0 (Bétera), desde las 18:31, y km 329,8 (Manises), desde las 19:15. Pasa con precaución. Datos de las 19:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-31T08:00:00+01:00",
