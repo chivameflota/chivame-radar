@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:22:59+01:00",
+  "updatedAt": "2026-12-30T05:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T07:30:00+01:00",
@@ -340,18 +340,6 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T21:22:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
-      "title": "V-30: obras entre València y Paterna (km 0 a 17), sentido Paterna",
-      "place": "V-30, entre los km 0,0 (València) y 17,0 (Paterna), sentido Paterna",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de obras en la V-30 entre los km 0,0 (València) y 17,0 (Paterna), en sentido Paterna (saliendo del puerto), activas desde las 21:22 del martes. Marca afectada toda la calzada, pero no dice que esté cortada. Calcula más tiempo en las carreras desde el puerto hacia Quart, Manises y Paterna. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-29T22:00:00+01:00",
       "endsAt": "2027-01-01T08:00:00+01:00",
       "title": "Paradas de taxi de Correos y el Ateneo: prohibido estacionar desde el martes 29 a las 22:00",
@@ -364,62 +352,38 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-29T22:22:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
-      "title": "V-31 (pista de Silla): cortes por obras en los ramales de entrada y salida de Albal, sentido València",
-      "place": "V-31, km 7,0 (Albal), sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de cortes de carril por obras en los ramales de entrada y de salida de la V-31 en el km 7,0 (Albal), en sentido València, desde las 22:22. No indica cortes en el tronco de la vía. Si vas a Albal o sales de allí, prevé otro acceso. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T22:24:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
-      "title": "A-7: carril izquierdo cortado por obras en Sagunt (km 299,8 a 304), sentido Alicante",
-      "place": "A-7, entre los km 299,8 y 304,0 (Sagunt), sentido Alicante",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa del carril izquierdo cortado por obras en la A-7 entre los km 299,8 y 304,0 (Sagunt), en sentido Alicante, desde las 22:24. Calcula algo más de tiempo si vienes de Sagunt o Castelló. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T22:25:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
-      "title": "A-3: niebla entre Buñol y Requena, en los dos sentidos",
-      "place": "A-3, entre los km 286,0 (Requena) y 312,0 (Buñol)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de niebla con visibilidad reducida en la A-3 entre los km 286,0 (Requena) y 312,0 (Buñol), en los dos sentidos. Reduce la velocidad si tienes una carrera larga hacia Buñol, Requena o Utiel. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-29T23:40:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
-      "title": "Accesos a València: vehículos detenidos en la A-3 y la V-30 (Quart de Poblet)",
-      "place": "Accesos a València y área metropolitana",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-3, km 344,1 (Quart de Poblet), sentido Madrid; y en la V-30, km 10,0 (Quart de Poblet), sentido Paterna. Pasa con precaución. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-30T01:46:00+01:00",
-      "endsAt": "2026-12-30T06:00:00+01:00",
+      "endsAt": "2026-12-30T08:00:00+01:00",
       "title": "CV-35: niebla entre Paterna y San Antonio de Benagéber, en los dos sentidos",
       "place": "CV-35, entre los km 11,0 (Paterna) y 14,0 (San Antonio de Benagéber)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de niebla con visibilidad reducida en la CV-35 (pista de Ademuz) entre los km 11,0 (Paterna) y 14,0 (San Antonio de Benagéber), en los dos sentidos, desde la 1:46. Reduce la velocidad en las carreras hacia Paterna, La Canyada, San Antonio de Benagéber y L'Eliana. Datos de las 3:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de niebla con visibilidad reducida en la CV-35 (pista de Ademuz) entre los km 11,0 (Paterna) y 14,0 (San Antonio de Benagéber), en los dos sentidos, desde la 1:46. Reduce la velocidad en las carreras hacia Paterna, La Canyada, San Antonio de Benagéber y L'Eliana. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T04:38:00+01:00",
+      "endsAt": "2026-12-30T07:30:00+01:00",
+      "title": "Torrent: accidente en el enlace de la CV-33 con la CV-366, con carriles cortados",
+      "place": "CV-33, km 6,7, y CV-366, km 0,0 a 0,1 (Torrent)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un accidente en Torrent desde las 4:38. En la CV-33, km 6,7, está cortado el carril izquierdo en sentido CV-36. En la CV-366, km 0,0 a 0,1, hay corte de carril en el enlace hacia la CV-33 sentido València y carriles desviados hacia la CV-33 sentido Albal. Evita ese enlace en las carreras a Torrent si puedes. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T04:54:00+01:00",
+      "endsAt": "2026-12-30T07:30:00+01:00",
+      "title": "A-7 y CV-310: vehículos detenidos en Riba-roja, Alginet, l'Alcúdia y Bétera",
+      "place": "A-7 (Riba-roja de Túria, Alginet y l'Alcúdia) y CV-310 (Bétera)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7, sentido Alicante, en los km 332,5 (Riba-roja de Túria), 366,8 y 367,1 (Alginet); en la A-7, km 372,1 (l'Alcúdia), sentido València, con corte de carril; y en la CV-310, km 8,6 (Bétera). Pasa con precaución. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
