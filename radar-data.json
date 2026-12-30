@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:23:00+01:00",
+  "updatedAt": "2026-12-30T07:23:04+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T07:30:00+01:00",
@@ -352,38 +352,38 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-30T01:46:00+01:00",
-      "endsAt": "2026-12-30T08:00:00+01:00",
-      "title": "CV-35: niebla entre Paterna y San Antonio de Benagéber, en los dos sentidos",
-      "place": "CV-35, entre los km 11,0 (Paterna) y 14,0 (San Antonio de Benagéber)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de niebla con visibilidad reducida en la CV-35 (pista de Ademuz) entre los km 11,0 (Paterna) y 14,0 (San Antonio de Benagéber), en los dos sentidos, desde la 1:46. Reduce la velocidad en las carreras hacia Paterna, La Canyada, San Antonio de Benagéber y L'Eliana. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-30T04:38:00+01:00",
-      "endsAt": "2026-12-30T07:30:00+01:00",
+      "endsAt": "2026-12-30T09:30:00+01:00",
       "title": "Torrent: accidente en el enlace de la CV-33 con la CV-366, con carriles cortados",
       "place": "CV-33, km 6,7, y CV-366, km 0,0 a 0,1 (Torrent)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "La DGT avisa de un accidente en Torrent desde las 4:38. En la CV-33, km 6,7, está cortado el carril izquierdo en sentido CV-36. En la CV-366, km 0,0 a 0,1, hay corte de carril en el enlace hacia la CV-33 sentido València y carriles desviados hacia la CV-33 sentido Albal. Evita ese enlace en las carreras a Torrent si puedes. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un accidente en Torrent desde las 4:38. En la CV-33, km 6,7, está cortado el carril izquierdo en sentido CV-36. En la CV-366, km 0,0 a 0,1, hay corte de carril en el enlace hacia la CV-33 sentido València y carriles desviados hacia la CV-33 sentido Albal. Evita ese enlace en las carreras a Torrent si puedes. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-30T04:54:00+01:00",
-      "endsAt": "2026-12-30T07:30:00+01:00",
-      "title": "A-7 y CV-310: vehículos detenidos en Riba-roja, Alginet, l'Alcúdia y Bétera",
-      "place": "A-7 (Riba-roja de Túria, Alginet y l'Alcúdia) y CV-310 (Bétera)",
+      "startsAt": "2026-12-30T06:05:00+01:00",
+      "endsAt": "2026-12-30T09:30:00+01:00",
+      "title": "V-31 y V-21: vehículos detenidos en València, Alfafar y Meliana",
+      "place": "V-31 (València), vía de servicio de la V-31 (Alfafar) y V-21 (Meliana)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-7, sentido Alicante, en los km 332,5 (Riba-roja de Túria), 366,8 y 367,1 (Alginet); en la A-7, km 372,1 (l'Alcúdia), sentido València, con corte de carril; y en la CV-310, km 8,6 (Bétera). Pasa con precaución. Datos de las 5:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-31 (pista de Silla), km 11,7 (València), sentido sur, desde las 6:05; en la vía de servicio de la V-31, km 10,1 y 10,4 (Alfafar), sentido nordeste, desde las 7:10; y en la V-21, km 13,1 (Meliana), sentido norte, desde las 7:12. No indica carriles cortados. Pasa con precaución. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T06:06:00+01:00",
+      "endsAt": "2026-12-30T09:30:00+01:00",
+      "title": "A-7: vehículos detenidos con corte de carril en Riba-roja y Sagunt",
+      "place": "A-7, km 332,5 (Riba-roja de Túria) y km 297,7 y 302,9 (Sagunt)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de vehículos detenidos en la A-7: km 332,5 (Riba-roja de Túria), sentido Alicante, con corte de carril, desde las 6:06; km 297,7 (Sagunt), sentido Castellón, con corte de carril, desde las 6:36; y km 302,9 (Sagunt), sentido Barcelona, con el carril derecho estrechado, desde las 6:58. Pasa con precaución y calcula más tiempo. Datos de las 7:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
