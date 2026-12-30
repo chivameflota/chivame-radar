@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:22:00+01:00",
+  "updatedAt": "2026-12-30T23:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -12,54 +12,6 @@
       "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. Consulta en la resolución del DOGV qué noches son especiales. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
       "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2026-12-30T18:00:00+01:00",
-      "endsAt": "2026-12-30T21:30:00+01:00",
-      "title": "Concierto de Revolver en el Palacio de Congresos (30/12)",
-      "place": "Palacio de Congresos, avenida de les Corts Valencianes 60, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Miércoles 30 de diciembre a las 19:00 en el Palacio de Congresos; apertura de puertas a las 18:00. Aforo de unas 1.400 personas según el Palacio de Congresos. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.enterticket.es/eventos/concierto-revolver-valencia-palacio-de-congresos-miercoles-30-de-diciembre-70162",
-      "sourceName": "Enterticket (venta de entradas enlazada por el Palacio de Congresos)"
-    },
-    {
-      "startsAt": "2026-12-30T19:00:00+01:00",
-      "endsAt": "2026-12-30T22:00:00+01:00",
-      "title": "Concierto de Gabrieli Roar en el Palau de la Música (30/12)",
-      "place": "Palau de la Música, passeig de l'Albereda 30, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Miércoles 30 de diciembre a las 19:30 en el Palau de la Música. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://palauvalencia.com/",
-      "sourceName": "Palau de la Música (programación oficial)"
-    },
-    {
-      "startsAt": "2026-12-30T19:00:00+01:00",
-      "endsAt": "2026-12-30T22:30:00+01:00",
-      "title": "San Silvestre Popular Valenciana (30/12, 20:00): hasta 18.300 dorsales en el centro",
-      "place": "Salida en calle Xàtiva con San Vicente Mártir; meta en la plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "alto",
-      "detail": "Miércoles 30 de diciembre a las 20:00: carrera popular de 5,3 km con 18.300 dorsales. Salida en la calle Xàtiva y meta en la plaza del Ayuntamiento; el Ayuntamiento prevé la prueba de 20:00 a 21:45. Mucha demanda de ida al centro antes de las 20:00 y de vuelta desde las 20:30. Hay cortes de tráfico en el centro desde las 15:00 y la línea C1 de la EMT no circula de 17:00 a 22:00: recoge fuera del recorrido. La franja de este aviso es orientativa.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
-      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
-    },
-    {
-      "startsAt": "2026-12-30T19:30:00+01:00",
-      "endsAt": "2026-12-30T23:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (30/12)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Miércoles 30 de diciembre a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-31T09:30:00+01:00",
@@ -105,7 +57,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 21:25 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 23:23 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -165,7 +117,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Viernes 1 de enero, de 0:00 a 24:00: UGT convoca huelga de los conductores de VTC de Vecttor, filial de Cabify, en València. Empieza justo en la madrugada de Nochevieja: puede haber menos VTC y más demanda de taxi, aunque no se conoce el seguimiento ni los posibles servicios mínimos. No hemos encontrado noticia de que se haya desconvocado. Horario según Valencia Plaza, que cita a UGT.",
+      "detail": "Viernes 1 de enero, de 0:00 a 24:00: UGT convoca huelga de los conductores de VTC de Vecttor, filial de Cabify, en València. Empieza justo en la madrugada de Nochevieja: puede haber menos VTC y más demanda de taxi, aunque no se conoce el seguimiento ni los posibles servicios mínimos. UGT ha desconvocado la de Madrid tras un acuerdo (según Merca2), pero no hemos encontrado noticia de que se haya desconvocado la de València. Horario según Valencia Plaza, que cita a UGT.",
       "source": "https://valenciaplaza.com/valenciaplaza/empresas1/conductores-de-vtc-de-vecttor-convocan-huelga-en-valencia-en-nochebuena-y-nochevieja",
       "sourceName": "Valencia Plaza (comunicado de UGT)"
     },
@@ -328,38 +280,14 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-30T15:00:00+01:00",
-      "endsAt": "2026-12-30T22:30:00+01:00",
-      "title": "San Silvestre: cortes en el centro desde las 15:00 y en la ronda y puentes desde las 19:00 (30/12)",
-      "place": "San Vicente Mártir, Xàtiva, Colón, Guillem de Castro, Blanqueria, Pintor López, Navarro Reverter, La Paz y plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "Miércoles 30 de diciembre, cortes previstos: 15:00, San Vicente Mártir; 16:30, Xàtiva y accesos a la plaza del Ayuntamiento desde Periodista Azzati, San Agustín y Colón; desde las 17:30, según la afluencia, Russafa desde Germanies, San Vicente desde plaza de España, avenida del Oeste, Xàtiva desde Russafa y Colón desde Porta de la Mar; 19:00, Guillem de Castro y los pasos inferiores de la Petxina y la Blanqueria; 19:20, puente de les Arts; 19:30, puentes de Fusta y del Real. La carrera, de 20:00 a 21:45, pasa además por Pintor López, paseo de la Ciutadella, Navarro Reverter y La Paz. Evita cruzar el centro. No hay hora oficial de reapertura; el fin de este aviso es orientativo. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
-      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
-    },
-    {
-      "startsAt": "2026-12-30T17:00:00+01:00",
-      "endsAt": "2026-12-30T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2026-12-30T20:47:00+01:00",
-      "endsAt": "2026-12-30T23:00:00+01:00",
-      "title": "Vehículos detenidos en la V-30 (Quart de Poblet), su vía de servicio (València) y la CV-370 (Manises)",
-      "place": "V-30, km 10,0 (Quart de Poblet); vía de servicio de la V-30, km 2,7 (València); CV-370, km 1,0 (Manises)",
+      "startsAt": "2026-12-30T22:44:00+01:00",
+      "endsAt": "2026-12-31T01:00:00+01:00",
+      "title": "Vehículos detenidos en la V-21 (Puçol), la CV-370 (Riba-roja) y la A-38 (Sollana)",
+      "place": "V-21, km 2,5 (Puçol); CV-370, km 11,1 (Riba-roja de Túria); A-38, km 2,7 (Sollana)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 10,0 (Quart de Poblet), desde las 20:47; en la CV-370, km 1,0 (Manises), desde las 20:55; y en la vía de servicio de la V-30, km 2,7 (València), desde las 21:00. Pasa con precaución. Datos de las 21:21 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de vehículos detenidos en la V-21, km 2,5 (Puçol), desde las 23:19; en la CV-370, km 11,1 (Riba-roja de Túria), desde las 22:47; y en la A-38, km 2,7 (Sollana), desde las 22:44. Pasa con precaución. Datos de las 23:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -395,7 +323,7 @@
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "alto",
-      "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30; desde las 20:45 la Policía Local despeja la plaza. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
     },
