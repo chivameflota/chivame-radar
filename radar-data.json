@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:24:00+01:00",
+  "updatedAt": "2026-12-30T17:28:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T07:30:00+01:00",
@@ -141,7 +141,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 15:20 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 17:20 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -352,54 +352,6 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-30T08:33:00+01:00",
-      "endsAt": "2026-12-30T17:30:00+01:00",
-      "title": "V-21: obras en Meliana, con el arcén derecho cortado hacia València",
-      "place": "V-21, km 12,8 (Meliana), sentido València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de obras en la V-21, km 12,8 (Meliana), sentido València, con el arcén derecho cortado desde las 8:33. Pasa con precaución. Datos de las 15:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T12:30:00+01:00",
-      "endsAt": "2026-12-30T17:30:00+01:00",
-      "title": "V-30: tráfico lento entre València, Mislata y Xirivella, sentido A-7",
-      "place": "V-30, km 6,5 a 10,0 (València-Mislata-Xirivella), sentido A-7",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de circulación lenta en la V-30, sentido A-7: entre los km 8,0 y 10,0 desde las 12:30, y en la vía de servicio entre los km 6,5 y 9,5 desde las 13:40. También hay un vehículo detenido en el km 10,0 (Quart de Poblet). Calcula más tiempo en ese tramo, también en las carreras al aeropuerto. Datos de las 15:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T13:29:00+01:00",
-      "endsAt": "2026-12-30T17:30:00+01:00",
-      "title": "A-3 y V-21: vehículos detenidos en los accesos a València",
-      "place": "A-3, km 350,0 y 348,9 (Quart de Poblet), 333,2 y 327,6 (Chiva); V-21, km 16,2 (Alboraia) y 6,8 (el Puig de Santa Maria)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la A-3: sentido València, km 350,0 (Quart de Poblet) y km 327,6 (Chiva), los dos con el arcén derecho cortado; sentido Madrid, km 348,9 (Quart de Poblet, vía de servicio) y km 333,2 (Chiva). También en la V-21, sentido València, km 16,2 (Alboraia) y km 6,8 (el Puig de Santa Maria), este con el arcén derecho cortado. Pasa con precaución. Datos de las 15:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-30T14:10:00+01:00",
-      "endsAt": "2026-12-30T17:30:00+01:00",
-      "title": "Vehículos detenidos en la V-30, A-7, CV-30, CV-31, CV-36 y CV-365",
-      "place": "V-30, km 2,5 (València); A-7, km 326,5 (Paterna); CV-30, km 4,9 (València); CV-31, km 0,8 (Paterna); CV-36, km 2,0 (Picanya); CV-365, km 2,7 (Paterna)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-30, km 2,5 (València), vía de servicio, sentido este; la A-7, km 326,5 (Paterna); la CV-30, km 4,9 (València); la CV-31, km 0,8 (Paterna); la CV-36, km 2,0 (Picanya); y la CV-365, km 2,7 (Paterna), con el arcén derecho cortado. Pasa con precaución. Datos de las 15:22 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2026-12-30T15:00:00+01:00",
       "endsAt": "2026-12-30T22:30:00+01:00",
       "title": "San Silvestre: cortes en el centro desde las 15:00 y en la ronda y puentes desde las 19:00 (30/12)",
@@ -410,6 +362,42 @@
       "detail": "Miércoles 30 de diciembre, cortes previstos: 15:00, San Vicente Mártir; 16:30, Xàtiva y accesos a la plaza del Ayuntamiento desde Periodista Azzati, San Agustín y Colón; desde las 17:30, según la afluencia, Russafa desde Germanies, San Vicente desde plaza de España, avenida del Oeste, Xàtiva desde Russafa y Colón desde Porta de la Mar; 19:00, Guillem de Castro y los pasos inferiores de la Petxina y la Blanqueria; 19:20, puente de les Arts; 19:30, puentes de Fusta y del Real. La carrera, de 20:00 a 21:45, pasa además por Pintor López, paseo de la Ciutadella, Navarro Reverter y La Paz. Evita cruzar el centro. No hay hora oficial de reapertura; el fin de este aviso es orientativo. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
+    },
+    {
+      "startsAt": "2026-12-30T16:00:00+01:00",
+      "endsAt": "2026-12-30T19:30:00+01:00",
+      "title": "V-30, CV-30 y A-3: tráfico lento en Mislata, Xirivella, Quart de Poblet y Riba-roja",
+      "place": "V-30, km 7,7 a 9,5 (València-Xirivella-Mislata), sentido A-7; CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna); A-3, km 337,0 a 338,0 (Riba-roja de Túria), sentido València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de circulación lenta en la V-30, sentido A-7: entre los km 8,0 y 9,4 desde las 16:00, y en la vía de servicio entre los km 7,7 y 9,5 desde las 17:06. También en la CV-30, km 0,0 a 1,0 (Quart de Poblet-Paterna), hacia la V-30, desde las 16:11; y en la A-3, km 337,0 a 338,0 (Riba-roja de Túria), sentido València, junto al enlace con la A-7, desde las 17:04. Calcula más tiempo en esos tramos, también en las carreras al aeropuerto. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T16:18:00+01:00",
+      "endsAt": "2026-12-30T19:30:00+01:00",
+      "title": "A-7: carril derecho cortado en Alcàsser por un vehículo detenido, sentido Barcelona",
+      "place": "A-7, km 350,2 (Alcàsser), sentido Barcelona",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un vehículo detenido en la A-7, km 350,2 (Alcàsser), sentido Barcelona, con el carril derecho cortado desde las 16:18. Pasa con precaución y calcula más tiempo. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-30T16:36:00+01:00",
+      "endsAt": "2026-12-30T19:30:00+01:00",
+      "title": "Vehículos detenidos en la V-30, A-7, AP-7, A-38 y CV-410",
+      "place": "V-30, km 16,5 (Paterna), 10,0 (Quart de Poblet) y 8,8 (Xirivella); A-7, km 319,9 (Bétera); AP-7, km 531,2 (Almussafes); A-38, km 2,1 (Sollana); CV-410, km 4,3 y 5,0 (Aldaia)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "La DGT avisa de vehículos detenidos en la V-30: km 16,5 (Paterna), en un enlace, sentido Alicante, con el arcén derecho cortado; km 10,0 (Quart de Poblet); y km 8,8 (Xirivella), en la vía de servicio. También en la A-7, km 319,9 (Bétera), sentido norte; la AP-7, km 531,2 (Almussafes); la A-38, km 2,1 (Sollana); y la CV-410, km 4,3 y 5,0 (Aldaia). Pasa con precaución. Datos de las 17:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-30T17:00:00+01:00",
