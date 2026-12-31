@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:23:00+01:00",
+  "updatedAt": "2026-12-31T01:26:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -57,7 +57,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 23:23 del miércoles 30 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A la 1:25 del jueves 31 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -228,12 +228,48 @@
       "detail": "Sábado 2 de enero en el Teatro Olympia, con dos funciones: 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2027-01-03T10:30:00+01:00",
+      "endsAt": "2027-01-03T20:30:00+01:00",
+      "title": "Expojove en Feria Valencia (3/1)",
+      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 3 de enero: Expojove abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00.",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial de Feria Valencia)"
+    },
+    {
+      "startsAt": "2027-01-03T11:00:00+01:00",
+      "endsAt": "2027-01-03T15:00:00+01:00",
+      "title": "Valencia Basket femenino - Spar Girona en el Roig Arena (3/1, 12:00)",
+      "place": "Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Domingo 3 de enero, partido de la Liga Femenina Endesa. El club y el Ayuntamiento lo anuncian a las 12:00; la web del Roig Arena indica las 12:15. El Ayuntamiento prevé el partido de 12:00 a 14:30: más demanda de vuelta desde las 14:00. El plano municipal marca una parada de taxi en Antonio Ferrandis, junto al recinto. La franja de este aviso es orientativa.",
+      "source": "https://www.valenciabasket.com/calendario",
+      "sourceName": "Valencia Basket (calendario oficial)"
+    },
+    {
+      "startsAt": "2027-01-03T11:30:00+01:00",
+      "endsAt": "2027-01-03T20:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (3/1, funciones a las 12:00 y 17:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Domingo 3 de enero en el Teatro Olympia, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2027-01-02T23:59:00+01:00",
+      "endsAt": "2027-01-03T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -245,7 +281,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2027-01-02T23:59:00+01:00",
+      "endsAt": "2027-01-03T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -257,7 +293,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2027-01-02T23:59:00+01:00",
+      "endsAt": "2027-01-03T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -280,14 +316,26 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-30T22:44:00+01:00",
-      "endsAt": "2026-12-31T01:00:00+01:00",
-      "title": "Vehículos detenidos en la V-21 (Puçol), la CV-370 (Riba-roja) y la A-38 (Sollana)",
-      "place": "V-21, km 2,5 (Puçol); CV-370, km 11,1 (Riba-roja de Túria); A-38, km 2,7 (Sollana)",
+      "startsAt": "2026-12-31T00:01:00+01:00",
+      "endsAt": "2026-12-31T03:00:00+01:00",
+      "title": "Vehículo detenido en la V-21, km 2,5 (Puçol)",
+      "place": "V-21, km 2,5 (Puçol)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "La DGT avisa de vehículos detenidos en la V-21, km 2,5 (Puçol), desde las 23:19; en la CV-370, km 11,1 (Riba-roja de Túria), desde las 22:47; y en la A-38, km 2,7 (Sollana), desde las 22:44. Pasa con precaución. Datos de las 23:20 del miércoles 30. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "La DGT avisa de un vehículo detenido en la V-21, km 2,5 (Puçol), desde las 0:01 del jueves 31; seguía activo a la 1:23. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-31T00:10:00+01:00",
+      "endsAt": "2026-12-31T03:00:00+01:00",
+      "title": "Accidente en la vía de servicio de la V-30 (km 3, València): carril derecho cortado",
+      "place": "Vía de servicio de la V-30, km 3,0, sentido puerto, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "La DGT avisa de un accidente en la vía de servicio de la V-30, km 3,0, en sentido puerto, con el carril derecho cortado. Aviso abierto a las 0:10 y actualizado a las 0:42 del jueves 31; seguía activo a la 1:23. Pasa con precaución o evita ese tramo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -354,6 +402,18 @@
     {
       "startsAt": "2027-01-02T17:00:00+01:00",
       "endsAt": "2027-01-02T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2027-01-03T17:00:00+01:00",
+      "endsAt": "2027-01-03T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
       "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
       "zone": "Otra zona",
