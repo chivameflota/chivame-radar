@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:24:57+01:00",
+  "updatedAt": "2026-12-31T17:23:30+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -326,6 +326,18 @@
       "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30; desde las 20:45 la Policía Local despeja la plaza. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-31T17:01:00+01:00",
+      "endsAt": "2026-12-31T19:30:00+01:00",
+      "title": "A-7: vehículo detenido en Torrent, carril derecho y vía de acceso, sentido Alicante",
+      "place": "A-7, Torrent (km 344,0, sentido Alicante)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 17:01 de un vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante, con cierre de carril en la vía de acceso y en el carril derecho. Precaución al pasar. Seguía activo a las 17:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2027-01-01T17:00:00+01:00",
