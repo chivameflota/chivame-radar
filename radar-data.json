@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:26:00+01:00",
+  "updatedAt": "2026-12-31T03:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -57,7 +57,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A la 1:25 del jueves 31 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
+      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 3:23 del jueves 31 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
       "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
       "sourceName": "Gaceta del Taxi"
     },
@@ -314,30 +314,6 @@
       "detail": "Desde las 22:00 del martes 29 de diciembre hasta las 8:00 del viernes 1 de enero, el Ayuntamiento prohíbe estacionar en las zonas de taxis (frente a Correos y al Ateneo) y en las de carga y descarga; la restricción afecta también a la calle Ribera y la avenida Marqués de Sotelo. Usa otras paradas. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
-    },
-    {
-      "startsAt": "2026-12-31T00:01:00+01:00",
-      "endsAt": "2026-12-31T03:00:00+01:00",
-      "title": "Vehículo detenido en la V-21, km 2,5 (Puçol)",
-      "place": "V-21, km 2,5 (Puçol)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "La DGT avisa de un vehículo detenido en la V-21, km 2,5 (Puçol), desde las 0:01 del jueves 31; seguía activo a la 1:23. Pasa con precaución. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T00:10:00+01:00",
-      "endsAt": "2026-12-31T03:00:00+01:00",
-      "title": "Accidente en la vía de servicio de la V-30 (km 3, València): carril derecho cortado",
-      "place": "Vía de servicio de la V-30, km 3,0, sentido puerto, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "La DGT avisa de un accidente en la vía de servicio de la V-30, km 3,0, en sentido puerto, con el carril derecho cortado. Aviso abierto a las 0:10 y actualizado a las 0:42 del jueves 31; seguía activo a la 1:23. Pasa con precaución o evita ese tramo. La DGT no da hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-31T08:00:00+01:00",
