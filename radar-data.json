@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:23:25+01:00",
+  "updatedAt": "2026-12-31T23:24:14+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -316,18 +316,6 @@
       "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
     },
     {
-      "startsAt": "2026-12-31T10:00:00+01:00",
-      "endsAt": "2026-12-31T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles en el centro desde las 10:00 (31/12)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Jueves 31 de diciembre: el plan de movilidad de Navidad se aplica desde las 10:00, no desde las 17:00. La Policía Local puede cortar los accesos al centro y ampliar los cortes a Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro. La hora de fin de este aviso es orientativa. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
       "startsAt": "2026-12-31T17:00:00+01:00",
       "endsAt": "2027-01-01T03:00:00+01:00",
       "title": "Nochevieja: cortes en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre a las 20:30 (31/12)",
@@ -341,37 +329,49 @@
     },
     {
       "startsAt": "2026-12-31T17:01:00+01:00",
-      "endsAt": "2026-12-31T23:30:00+01:00",
+      "endsAt": "2027-01-01T01:30:00+01:00",
       "title": "A-7: vehículo detenido en Torrent, vía de acceso con carriles estrechados, sentido Alicante",
       "place": "A-7, Torrent (km 344,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-31T21:16:00+01:00",
-      "endsAt": "2026-12-31T23:30:00+01:00",
-      "title": "A-7: vehículo detenido en un enlace en Paterna, sentido Barcelona",
-      "place": "A-7, Paterna (km 324,2, sentido Barcelona)",
+      "startsAt": "2026-12-31T20:27:00+01:00",
+      "endsAt": "2027-01-01T01:30:00+01:00",
+      "title": "A-3: vehículos detenidos en Riba-roja de Túria, junto al enlace con la A-7, sentido Madrid",
+      "place": "A-3, Riba-roja de Túria (km 340,6, sentido Madrid)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:16 de un vehículo detenido en un enlace de la A-7, en el km 324,2 (Paterna), sentido Barcelona, con carriles estrechados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: la DGT informa de dos incidencias por vehículo detenido en la A-3, en el km 340,6 (Riba-roja de Túria), sentido Madrid. Una, desde las 20:27, con el arcén derecho cerrado; la otra, desde las 21:57, en el enlace con la A-7, con carriles estrechados. Precaución al pasar y al tomar el enlace. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-31T21:20:00+01:00",
-      "endsAt": "2026-12-31T23:30:00+01:00",
+      "endsAt": "2027-01-01T01:30:00+01:00",
       "title": "CV-30: vehículo detenido en un enlace en València",
       "place": "CV-30, València (km 1,6)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:20 de un vehículo detenido en un enlace de la CV-30, en el km 1,6 (València), con carriles estrechados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:20 de un vehículo detenido en un enlace de la CV-30, en el km 1,6 (València), con carriles estrechados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2026-12-31T21:24:00+01:00",
+      "endsAt": "2027-01-01T01:30:00+01:00",
+      "title": "V-21: vehículo detenido en el carril derecho en Meliana, sentido Barcelona",
+      "place": "V-21, Meliana (km 13,2, sentido Barcelona)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:24 de un vehículo detenido en la V-21, en el km 13,2 (Meliana), sentido Barcelona, que afecta al carril derecho, con carriles estrechados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
