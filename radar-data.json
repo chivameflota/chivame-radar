@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:26:00+01:00",
+  "updatedAt": "2026-12-31T13:23:56+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. Consulta en la resolución del DOGV qué noches son especiales. Según Valencia Plaza (Europa Press).",
+      "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. En Nochevieja, el suplemento de 3 € se aplica de 21:00 a 7:00, según Gaceta del Taxi; confírmalo en la resolución del DOGV. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
       "sourceName": "Valencia Plaza (Europa Press)"
     },
@@ -48,18 +48,6 @@
       "detail": "Jueves 31 de diciembre a las 12:00 en La Rambleta, única función del día. Llegadas de público desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
       "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-31T20:00:00+01:00",
-      "endsAt": "2027-01-01T08:00:00+01:00",
-      "title": "Posible huelga de taxi en Nochevieja: la Federación Sindical del Taxi no la descarta (sin convocar)",
-      "place": "València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "La Federación Sindical del Taxi de Valencia valora una huelga y no descarta convocarla en Nochevieja, en protesta por la resolución de descansos de 2027. A las 11:25 del jueves 31 de diciembre no hemos encontrado convocatoria formal; no hay horario ni servicios mínimos: la federación dice que lo decidirá en los próximos días. De momento es solo una posibilidad. El conseller Vicente Martínez Mus dice que responde al criterio de una sola de las entidades del taxi (según Actualidad Valencia). La franja de este aviso es orientativa. Según Gaceta del Taxi, que cita al presidente de la federación.",
-      "source": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxistas-amenazan-parar-nochevieja-nuevo-calendario-descansos/20261229091403039687.html",
-      "sourceName": "Gaceta del Taxi"
     },
     {
       "startsAt": "2026-12-31T21:30:00+01:00",
@@ -129,7 +117,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "medio",
-      "detail": "Desde el viernes 1 de enero, los taxis del área conjunta de València podrán prestar servicio un máximo de 20 horas diarias, con dos descansos obligatorios semanales: un día de lunes a viernes según la terminación de la licencia y un sábado o domingo alterno según sea par o impar. El 1 de enero tiene franjas sin descanso obligatorio. Consulta los horarios exactos en la resolución publicada el 28 de diciembre en el DOGV. Según Valencia Plaza (Europa Press).",
+      "detail": "Desde el viernes 1 de enero, los taxis del área conjunta de València podrán prestar servicio un máximo de 20 horas diarias, con dos descansos obligatorios semanales: un día de lunes a viernes según la terminación de la licencia y un sábado o domingo alterno según sea par o impar. El 1 de enero tiene franjas sin descanso obligatorio. Consulta los horarios exactos en la resolución publicada el 28 de diciembre en el DOGV. Según Valencia Plaza (Europa Press). La Federación Sindical del Taxi ha descartado el paro de Nochevieja, pero anuncia protestas en enero, sin fechas localizadas, y recursos judiciales (según El Periódico de Aquí).",
       "source": "https://valenciaplaza.com/valenciaplaza/valencia/los-taxistas-de-valencia-avanzan-una-respuesta-contundente-ante-la-reduccion-de-sus-descansos-en-2027",
       "sourceName": "Valencia Plaza (Europa Press)"
     },
@@ -172,12 +160,12 @@
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
       "endsAt": "2027-01-03T00:00:00+01:00",
-      "title": "Aviso amarillo por viento en el interior y en la costa de Valencia (sábado 2/1)",
-      "place": "Interior de la provincia de Valencia y litoral norte y sur (incluye la costa de València)",
+      "title": "Aviso amarillo por viento en València, la costa y el interior (sábado 2/1)",
+      "place": "Litoral norte y sur (incluye València ciudad) e interior de la provincia de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "medio",
-      "detail": "Sábado 2 de enero. AEMET activa aviso amarillo por viento en el interior norte y sur de la provincia de Valencia, de 0:00 a 24:00: rachas máximas de 80 km/h del oeste. En la costa (litoral norte y sur), aviso amarillo por fenómenos costeros de 0:00 a 8:00, con viento del oeste y suroeste de 50 a 60 km/h. Para València ciudad no hay aviso por viento, pero la previsión municipal da rachas de hasta 70 km/h. Precaución en las carreras hacia el interior y con ramas y objetos caídos. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
+      "detail": "Sábado 2 de enero. AEMET amplía a la costa, incluida València ciudad, el aviso amarillo por viento: de 3:00 a 18:00, rachas máximas de 80 km/h del oeste. En el interior norte y sur de la provincia, de 0:00 a 24:00, también con rachas de 80 km/h. Aviso amarillo por fenómenos costeros en el litoral norte y sur de 0:00 a 16:00, con viento del oeste y suroeste de 50 a 60 km/h. Coincide con la llegada de público al derbi (16:15) y con los cruceros. Precaución con ramas y objetos caídos. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=pmna&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
@@ -352,62 +340,50 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2026-12-31T10:21:00+01:00",
-      "endsAt": "2026-12-31T13:30:00+01:00",
-      "title": "A-7: vehículo detenido en Riba-roja de Túria, sentido Alicante",
-      "place": "A-7, Riba-roja de Túria (km 333,1, sentido Alicante)",
+      "startsAt": "2026-12-31T11:26:00+01:00",
+      "endsAt": "2026-12-31T15:30:00+01:00",
+      "title": "A-7: vehículo detenido en El Puig, sentido Alicante",
+      "place": "A-7, El Puig de Santa Maria (km 310,5, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 10:21 de un vehículo detenido en la A-7, en el km 333,1 (Riba-roja de Túria), sentido Alicante. Precaución al pasar. Seguía activo a las 11:24. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 11:26 de un vehículo detenido en la A-7, en el km 310,5 (El Puig de Santa Maria), sentido Alicante. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-31T10:35:00+01:00",
-      "endsAt": "2026-12-31T13:30:00+01:00",
-      "title": "A-7: objeto en la calzada en Picassent, carril central, sentido Alicante",
-      "place": "A-7, Picassent (km 360,0, sentido Alicante)",
+      "startsAt": "2026-12-31T12:23:00+01:00",
+      "endsAt": "2026-12-31T15:30:00+01:00",
+      "title": "CV-35: accidente en San Antonio de Benagéber, carril derecho, sentido València",
+      "place": "CV-35, San Antonio de Benagéber (km 11,7, sentido València)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 10:35 de un objeto en la calzada de la A-7, en el km 360,0 (Picassent), sentido Alicante, que afecta al carril central. Precaución al pasar. Seguía activo a las 11:24. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 12:23 de un accidente en la CV-35, en el km 11,7 (San Antonio de Benagéber), sentido València, que afecta al carril derecho. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-31T10:56:00+01:00",
-      "endsAt": "2026-12-31T13:30:00+01:00",
-      "title": "V-30: tráfico lento en la vía de servicio en Xirivella",
-      "place": "Vía de servicio de la V-30, Xirivella (del km 8,0 al km 9,0, sentido noroeste)",
+      "startsAt": "2026-12-31T13:06:00+01:00",
+      "endsAt": "2026-12-31T15:30:00+01:00",
+      "title": "V-30: vehículo detenido en València, sentido puerto",
+      "place": "V-30, València (km 2,7, sentido puerto)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 10:56 de tráfico lento en la vía de servicio de la V-30, entre los km 8,0 y 9,0 (Xirivella), en sentido noroeste. Precaución al pasar. Seguía activo a las 11:24. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 13:06 de un vehículo detenido en la V-30, en el km 2,7 (València), sentido puerto. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-31T11:00:00+01:00",
-      "endsAt": "2026-12-31T13:30:00+01:00",
-      "title": "A-3: vehículo detenido en Quart de Poblet, carril derecho, sentido Madrid",
-      "place": "A-3, Quart de Poblet (km 343,6, sentido Madrid)",
+      "startsAt": "2026-12-31T13:18:00+01:00",
+      "endsAt": "2026-12-31T15:30:00+01:00",
+      "title": "CV-30: tráfico lento entre Paterna y Quart de Poblet, sentido V-30",
+      "place": "CV-30, entre Paterna y Quart de Poblet (del km 1,0 al km 0,0, sentido V-30)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 11:00 de un vehículo detenido en la A-3, en el km 343,6 (Quart de Poblet), sentido Madrid, que afecta al carril derecho y estrecha el paso. Precaución al pasar. Seguía activo a las 11:24. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T11:04:00+01:00",
-      "endsAt": "2026-12-31T13:30:00+01:00",
-      "title": "CV-35: objeto en la calzada en Llíria, sentido València",
-      "place": "CV-35, Llíria (km 33,2, sentido València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 11:04 de un objeto en la calzada de la CV-35, en el km 33,2 (Llíria), sentido València, que estrecha el paso. Precaución al pasar. Seguía activo a las 11:24. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: la DGT informa desde las 13:18 de tráfico lento en la CV-30, entre los km 1,0 y 0,0 (Paterna y Quart de Poblet), sentido V-30. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
