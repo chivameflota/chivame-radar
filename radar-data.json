@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:23:56+01:00",
+  "updatedAt": "2026-12-31T15:24:57+01:00",
   "alerts": [
     {
       "startsAt": "2026-12-30T09:30:00+01:00",
@@ -12,42 +12,6 @@
       "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. En Nochevieja, el suplemento de 3 € se aplica de 21:00 a 7:00, según Gaceta del Taxi; confírmalo en la resolución del DOGV. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
       "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2026-12-31T09:30:00+01:00",
-      "endsAt": "2026-12-31T14:30:00+01:00",
-      "title": "Expojove en Feria Valencia (31/12, cierra a las 14:00)",
-      "place": "Feria Valencia, pabellones 1 a 4 (nivel 2), acceso por Foro Centro, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Jueves 31 de diciembre: Expojove tiene horario reducido, de 10:00 a 14:00. Público familiar, con llegadas desde las 9:30 y más movimiento hacia el cierre de las 14:00.",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial de Feria Valencia)"
-    },
-    {
-      "startsAt": "2026-12-31T10:00:00+01:00",
-      "endsAt": "2026-12-31T13:45:00+01:00",
-      "title": "Campanadas infantiles en la plaza del Ayuntamiento (31/12, 12:00)",
-      "place": "Plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Jueves 31 de diciembre: fiesta infantil de 10:30 a 13:00, con las campanadas a las 12:00. Público familiar con niños y más demanda de vuelta entre las 12:15 y las 13:30. El Ayuntamiento prevé cortes de tráfico en los accesos a la plaza desde las 10:30. El plan de movilidad de Navidad se aplica ese día en el centro desde las 10:00: recoge fuera de la plaza. La franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/fiesta-de-nochevieja-en-valencia-campanadas-musica-y-fuegos-artificiales-en-la",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-31T11:30:00+01:00",
-      "endsAt": "2026-12-31T14:30:00+01:00",
-      "title": "Festival Mundial de Magia en La Rambleta (31/12, 12:00)",
-      "place": "La Rambleta, bulevar Sur esquina calle Pío IX, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre a las 12:00 en La Rambleta, única función del día. Llegadas de público desde las 11:30. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/festival-mundial-de-magia-en-valencia",
-      "sourceName": "Visit València (agenda)"
     },
     {
       "startsAt": "2026-12-31T21:30:00+01:00",
@@ -230,6 +194,18 @@
       "sourceName": "Visit València (agenda)"
     },
     {
+      "startsAt": "2027-01-02T19:45:00+01:00",
+      "endsAt": "2027-01-02T21:45:00+01:00",
+      "title": "Fuegos artificiales de Navidad en la plaza del Ayuntamiento (2/1, 20:30)",
+      "place": "Plaza del Ayuntamiento, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Sábado 2 de enero a las 20:30, espectáculo pirotécnico navideño gratuito en la plaza del Ayuntamiento. Puede haber más demanda de ida desde las 19:45 y de vuelta al terminar. Coincide con el plan de movilidad de Navidad (de 17:00 a 22:00), con posibles cortes en el centro: recoge fuera de la plaza. AEMET tiene aviso amarillo por viento ese día hasta las 18:00 en la ciudad; comprueba antes si se mantiene. La franja de este aviso es orientativa.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/espectaculos-pirotecnicos-de-navidad-los-sabados-en-el-ayuntamiento",
+      "sourceName": "Visit València (agenda)"
+    },
+    {
       "startsAt": "2027-01-03T10:30:00+01:00",
       "endsAt": "2027-01-03T20:30:00+01:00",
       "title": "Expojove en Feria Valencia (3/1)",
@@ -338,54 +314,6 @@
       "detail": "Jueves 31 de diciembre: el plan de movilidad de Navidad se aplica desde las 10:00, no desde las 17:00. La Policía Local puede cortar los accesos al centro y ampliar los cortes a Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro. La hora de fin de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2026-12-31T11:26:00+01:00",
-      "endsAt": "2026-12-31T15:30:00+01:00",
-      "title": "A-7: vehículo detenido en El Puig, sentido Alicante",
-      "place": "A-7, El Puig de Santa Maria (km 310,5, sentido Alicante)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 11:26 de un vehículo detenido en la A-7, en el km 310,5 (El Puig de Santa Maria), sentido Alicante. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T12:23:00+01:00",
-      "endsAt": "2026-12-31T15:30:00+01:00",
-      "title": "CV-35: accidente en San Antonio de Benagéber, carril derecho, sentido València",
-      "place": "CV-35, San Antonio de Benagéber (km 11,7, sentido València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 12:23 de un accidente en la CV-35, en el km 11,7 (San Antonio de Benagéber), sentido València, que afecta al carril derecho. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T13:06:00+01:00",
-      "endsAt": "2026-12-31T15:30:00+01:00",
-      "title": "V-30: vehículo detenido en València, sentido puerto",
-      "place": "V-30, València (km 2,7, sentido puerto)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 13:06 de un vehículo detenido en la V-30, en el km 2,7 (València), sentido puerto. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T13:18:00+01:00",
-      "endsAt": "2026-12-31T15:30:00+01:00",
-      "title": "CV-30: tráfico lento entre Paterna y Quart de Poblet, sentido V-30",
-      "place": "CV-30, entre Paterna y Quart de Poblet (del km 1,0 al km 0,0, sentido V-30)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 13:18 de tráfico lento en la CV-30, entre los km 1,0 y 0,0 (Paterna y Quart de Poblet), sentido V-30. Precaución al pasar. Seguía activo a las 13:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2026-12-31T17:00:00+01:00",
