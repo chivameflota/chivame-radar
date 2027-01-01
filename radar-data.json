@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:22:43+01:00",
+  "updatedAt": "2027-01-01T07:23:19+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -341,37 +341,25 @@
     },
     {
       "startsAt": "2026-12-31T17:01:00+01:00",
-      "endsAt": "2027-01-01T07:30:00+01:00",
+      "endsAt": "2027-01-01T09:30:00+01:00",
       "title": "A-7: vehículo detenido en Torrent, vía de acceso con carriles estrechados, sentido Alicante",
       "place": "A-7, Torrent (km 344,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 5:21 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 7:21 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2027-01-01T02:19:00+01:00",
-      "endsAt": "2027-01-01T07:30:00+01:00",
+      "endsAt": "2027-01-01T09:30:00+01:00",
       "title": "A-3: vehículo detenido en Chiva, arcén derecho cerrado, sentido Madrid",
       "place": "A-3, Chiva (km 329,2, sentido Madrid)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 329,2 (Chiva), sentido Madrid, desde las 2:19, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 5:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T03:27:00+01:00",
-      "endsAt": "2027-01-01T07:30:00+01:00",
-      "title": "CV-30: vehículo detenido en un enlace en Paterna, sentido V-30",
-      "place": "CV-30, Paterna (km 1,4, sentido V-30)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa desde las 3:27 de un vehículo detenido en un enlace de la CV-30, en el km 1,4 (Paterna), sentido V-30, con carriles estrechados. Precaución al pasar. Seguía activo a las 5:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 329,2 (Chiva), sentido Madrid, desde las 2:19, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 7:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
