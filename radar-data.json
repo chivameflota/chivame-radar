@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:23:19+01:00",
+  "updatedAt": "2027-01-01T09:22:55+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -12,30 +12,6 @@
       "detail": "Sábado 2 de enero. AEMET sube a naranja el aviso por viento de 6:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día hay aviso amarillo en esas zonas: rachas de 80 km/h de 0:00 a 6:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con rachas de hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Coincide con el derbi (16:15) y los cruceros. Qué evitar: las zonas expuestas al viento, sobre todo en el prelitoral. No hemos encontrado cortes de vías anunciados. AEMET pide estar preparado, tomar precauciones y seguir la predicción: puede haber daños graves a personas y bienes. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
-    },
-    {
-      "startsAt": "2026-12-30T09:30:00+01:00",
-      "endsAt": "2027-01-01T08:00:00+01:00",
-      "title": "Nuevas tarifas del taxi en València, en vigor desde el 29 de diciembre",
-      "place": "Área de València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. En Nochevieja, el suplemento de 3 € se aplica de 21:00 a 7:00, según Gaceta del Taxi; confírmalo en la resolución del DOGV. Según Valencia Plaza (Europa Press).",
-      "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
-      "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2026-12-31T23:00:00+01:00",
-      "endsAt": "2027-01-01T08:00:00+01:00",
-      "title": "Cotillones de Nochevieja: 23 fiestas autorizadas en la provincia (noche del 31/12 al 1/1)",
-      "place": "València, Alboraya, Náquera, Sagunt y otros municipios de la provincia",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "alto",
-      "detail": "La Generalitat ha autorizado 23 cotillones y fiestas en establecimientos de la provincia. Los municipios son València, Alboraya, Náquera, Sagunt, Alzira, Riola, Gandia, Oliva, Bellreguard, Beniarjó, Piles, Xeraco y Jalance. No se han publicado los nombres de los locales ni sus horarios. Puede haber demanda de ida tras las campanadas y de vuelta durante toda la madrugada; la franja de este aviso es orientativa. Según El Periódico de Aquí (EFE), que cita a la Generalitat.",
-      "source": "https://www.elperiodicodeaqui.com/comunitat-valenciana/66-cotillones-nochevieja-autorizados-por-generalitat-estos-son-municipios_100126389_102.html",
-      "sourceName": "El Periódico de Aquí (EFE)"
     },
     {
       "startsAt": "2027-01-01T00:00:00+01:00",
@@ -328,38 +304,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2026-12-29T22:00:00+01:00",
-      "endsAt": "2027-01-01T08:00:00+01:00",
-      "title": "Paradas de taxi de Correos y el Ateneo: prohibido estacionar desde el martes 29 a las 22:00",
-      "place": "Plaza del Ayuntamiento (frente a Correos y al Ateneo), calle Ribera y avenida Marqués de Sotelo, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "Desde las 22:00 del martes 29 de diciembre hasta las 8:00 del viernes 1 de enero, el Ayuntamiento prohíbe estacionar en las zonas de taxis (frente a Correos y al Ateneo) y en las de carga y descarga; la restricción afecta también a la calle Ribera y la avenida Marqués de Sotelo. Usa otras paradas. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/tr%C3%A1fico-san-silvestre-valencia",
-      "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
-    },
-    {
-      "startsAt": "2026-12-31T17:01:00+01:00",
-      "endsAt": "2027-01-01T09:30:00+01:00",
-      "title": "A-7: vehículo detenido en Torrent, vía de acceso con carriles estrechados, sentido Alicante",
+      "startsAt": "2027-01-01T08:11:00+01:00",
+      "endsAt": "2027-01-01T11:30:00+01:00",
+      "title": "A-7: vehículo detenido en Torrent, carril derecho cerrado, sentido Alicante",
       "place": "A-7, Torrent (km 344,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 7:21 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "medio",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante, con el carril derecho cerrado desde las 8:12. También indica un cierre de carril en la vía de acceso. Precaución al incorporarte y calcula algo más de tiempo. Seguía activo a las 9:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2027-01-01T02:19:00+01:00",
-      "endsAt": "2027-01-01T09:30:00+01:00",
+      "endsAt": "2027-01-01T11:30:00+01:00",
       "title": "A-3: vehículo detenido en Chiva, arcén derecho cerrado, sentido Madrid",
       "place": "A-3, Chiva (km 329,2, sentido Madrid)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 329,2 (Chiva), sentido Madrid, desde las 2:19, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 7:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 329,2 (Chiva), sentido Madrid, desde las 2:19, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 9:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
