@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:24:14+01:00",
+  "updatedAt": "2027-01-01T01:23:52+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -10,7 +10,7 @@
       "kind": "lluvia",
       "level": "alto",
       "detail": "Sábado 2 de enero. AEMET sube a naranja el aviso por viento de 6:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día hay aviso amarillo en esas zonas: rachas de 80 km/h de 0:00 a 6:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con rachas de hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Coincide con el derbi (16:15) y los cruceros. Qué evitar: las zonas expuestas al viento, sobre todo en el prelitoral. No hemos encontrado cortes de vías anunciados. AEMET pide estar preparado, tomar precauciones y seguir la predicción: puede haber daños graves a personas y bienes. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=pmna&k=val",
+      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
@@ -106,7 +106,7 @@
       "kind": "lluvia",
       "level": "bajo",
       "detail": "Viernes 1 de enero, de 15:00 a 24:00: aviso amarillo de AEMET por viento en el interior sur de la provincia, con rachas máximas de 70 km/h del oeste. No incluye València ciudad ni la costa ese día. El sábado 2 sube a naranja y se amplía a la ciudad y la costa. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=pmna&k=val",
+      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
@@ -252,12 +252,84 @@
       "detail": "Domingo 3 de enero en el Teatro Olympia, con dos funciones: 12:00 y 17:00. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2027-01-04T10:30:00+01:00",
+      "endsAt": "2027-01-04T20:30:00+01:00",
+      "title": "Expojove en Feria Valencia, último día (4/1)",
+      "place": "Feria Valencia, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Lunes 4 de enero, último día de Expojove: abre de 11:00 a 20:00. Público familiar, con llegadas desde las 10:30 y más movimiento hacia el cierre de las 20:00.",
+      "source": "https://www.expojove.com/",
+      "sourceName": "Expojove (web oficial)"
+    },
+    {
+      "startsAt": "2027-01-04T17:30:00+01:00",
+      "endsAt": "2027-01-04T20:30:00+01:00",
+      "title": "Cabalgata solidaria del Marítimo (4/1, de 18:00 a 20:00)",
+      "place": "Malva-rosa y Cabanyal, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Lunes 4 de enero, de 18:00 a 20:00, cabalgata de la Agrupación de Fallas del Marítimo. Recorrido: calle Isla de Hierro, avenida de la Malva-rosa, calle de la Reina, Pintor Ferrandis, Antonio Juan, camí del Cabanyal y Campillo de Altobuey. Puede haber demanda de ida desde las 17:30 y de vuelta al terminar. Recoge fuera del recorrido. La franja de este aviso es orientativa.",
+      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
+      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-04T18:30:00+01:00",
+      "endsAt": "2027-01-04T23:30:00+01:00",
+      "title": "Valencia Basket - Real Madrid en el Roig Arena (4/1, 20:00)",
+      "place": "Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "Lunes 4 de enero a las 20:00, partido de la Liga Endesa. El Ayuntamiento lo prevé de 20:00 a 22:30: más demanda de ida desde las 18:30 y de vuelta desde las 22:00. El plano municipal marca una parada de taxi en Antonio Ferrandis, junto al recinto. Coincide con un musical a las 19:30 en la Sala Auditorio del mismo recinto. La franja de este aviso es orientativa.",
+      "source": "https://www.valenciabasket.com/calendario",
+      "sourceName": "Valencia Basket (calendario oficial)"
+    },
+    {
+      "startsAt": "2027-01-04T18:45:00+01:00",
+      "endsAt": "2027-01-04T22:00:00+01:00",
+      "title": "Musical Estoy Solo en Casa en el Auditorio Roig Arena (4/1, 19:30)",
+      "place": "Sala Auditorio Roig Arena, València",
+      "zone": "Roig Arena",
+      "kind": "evento",
+      "level": "medio",
+      "detail": "Lunes 4 de enero a las 19:30 en la Sala Auditorio, con apertura de puertas a las 18:45. Público familiar. Coincide con el Valencia Basket - Real Madrid de las 20:00 en el mismo recinto. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.roigarena.com/es/event/estoy-solo-en-casa202701044/",
+      "sourceName": "Roig Arena (web oficial)"
+    },
+    {
+      "startsAt": "2027-01-04T19:00:00+01:00",
+      "endsAt": "2027-01-04T22:00:00+01:00",
+      "title": "Jove Orquestra de la Generalitat en Les Arts (4/1, 19:30)",
+      "place": "Palau de les Arts (Auditori), València",
+      "zone": "Ciudad de las Artes",
+      "kind": "concierto",
+      "level": "bajo",
+      "detail": "Lunes 4 de enero a las 19:30 en el Auditori del Palau de les Arts. Llegadas de público desde las 19:00. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
+      "source": "https://www.lesarts.com/es/programacion/c/1564-jove-orquestra-gv-trobada-dhivern.html",
+      "sourceName": "Palau de les Arts (programación oficial)"
+    },
+    {
+      "startsAt": "2027-01-04T19:30:00+01:00",
+      "endsAt": "2027-01-04T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (4/1, 20:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Lunes 4 de enero a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2027-01-03T23:59:00+01:00",
+      "endsAt": "2027-01-04T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -269,7 +341,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2027-01-03T23:59:00+01:00",
+      "endsAt": "2027-01-04T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -281,7 +353,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2027-01-03T23:59:00+01:00",
+      "endsAt": "2027-01-04T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -329,49 +401,13 @@
     },
     {
       "startsAt": "2026-12-31T17:01:00+01:00",
-      "endsAt": "2027-01-01T01:30:00+01:00",
+      "endsAt": "2027-01-01T03:30:00+01:00",
       "title": "A-7: vehículo detenido en Torrent, vía de acceso con carriles estrechados, sentido Alicante",
       "place": "A-7, Torrent (km 344,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T20:27:00+01:00",
-      "endsAt": "2027-01-01T01:30:00+01:00",
-      "title": "A-3: vehículos detenidos en Riba-roja de Túria, junto al enlace con la A-7, sentido Madrid",
-      "place": "A-3, Riba-roja de Túria (km 340,6, sentido Madrid)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa de dos incidencias por vehículo detenido en la A-3, en el km 340,6 (Riba-roja de Túria), sentido Madrid. Una, desde las 20:27, con el arcén derecho cerrado; la otra, desde las 21:57, en el enlace con la A-7, con carriles estrechados. Precaución al pasar y al tomar el enlace. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T21:20:00+01:00",
-      "endsAt": "2027-01-01T01:30:00+01:00",
-      "title": "CV-30: vehículo detenido en un enlace en València",
-      "place": "CV-30, València (km 1,6)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:20 de un vehículo detenido en un enlace de la CV-30, en el km 1,6 (València), con carriles estrechados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T21:24:00+01:00",
-      "endsAt": "2027-01-01T01:30:00+01:00",
-      "title": "V-21: vehículo detenido en el carril derecho en Meliana, sentido Barcelona",
-      "place": "V-21, Meliana (km 13,2, sentido Barcelona)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre: la DGT informa desde las 21:24 de un vehículo detenido en la V-21, en el km 13,2 (Meliana), sentido Barcelona, que afecta al carril derecho, con carriles estrechados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a la 1:21 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -422,6 +458,30 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2027-01-04T17:00:00+01:00",
+      "endsAt": "2027-01-04T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2027-01-04T17:30:00+01:00",
+      "endsAt": "2027-01-04T20:30:00+01:00",
+      "title": "Cabalgata solidaria en la Malva-rosa y el Cabanyal (4/1, de 18:00 a 20:00)",
+      "place": "Malva-rosa y Cabanyal, València",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Lunes 4 de enero, de 18:00 a 20:00. Recorrido: calle Isla de Hierro, avenida de la Malva-rosa, calle de la Reina, Pintor Ferrandis, Antonio Juan, camí del Cabanyal y Campillo de Altobuey. Evita esas calles durante el paso. El Ayuntamiento no detalla los cortes ni sus horas; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
+      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
     }
   ]
 }
