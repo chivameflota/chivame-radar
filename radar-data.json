@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T17:23:41+01:00",
+  "updatedAt": "2027-01-01T19:23:12+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
       "endsAt": "2027-01-03T00:00:00+01:00",
-      "title": "ALERTA: aviso naranja por viento en València y la costa, rachas de 90 km/h (sábado 2/1, de 6:00 a 18:00)",
+      "title": "ALERTA: aviso naranja por viento en València y la costa, rachas de 90 km/h (sábado 2/1, de 3:00 a 18:00)",
       "place": "Litoral norte y sur (incluye València ciudad) e interior sur de la provincia de Valencia",
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "alto",
-      "detail": "Sábado 2 de enero. AEMET sube a naranja el aviso por viento de 6:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día hay aviso amarillo en esas zonas: rachas de 80 km/h de 0:00 a 6:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con rachas de hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Coincide con el derbi (16:15) y los cruceros. Qué evitar: las zonas expuestas al viento, sobre todo en el prelitoral. No hemos encontrado cortes de vías anunciados. AEMET pide estar preparado, tomar precauciones y seguir la predicción: puede haber daños graves a personas y bienes. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
+      "detail": "Sábado 2 de enero. AEMET adelanta el aviso naranja por viento, ahora de 3:00 a 18:00, en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día hay aviso amarillo en esas zonas: rachas de 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con rachas de hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Coincide con el derbi (16:15) y los cruceros. Qué evitar: las zonas expuestas al viento, sobre todo en el prelitoral. No hemos encontrado cortes de vías anunciados. AEMET pide estar preparado, tomar precauciones y seguir la predicción: puede haber daños graves a personas y bienes. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
@@ -93,7 +93,7 @@
       "zone": "Puerto · Cruceros",
       "kind": "crucero",
       "level": "medio",
-      "detail": "Sábado 2 de enero: MSC Sinfonia, llegada prevista a las 7:00 y salida a las 21:00; Mein Schiff 4, de 8:00 a 18:00. Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Hay aviso naranja de AEMET por viento de 6:00 a 18:00, que podría afectar a las escalas. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
+      "detail": "Sábado 2 de enero: MSC Sinfonia, llegada prevista a las 7:00 y salida a las 21:00; Mein Schiff 4, de 8:00 a 18:00. Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Hay aviso naranja de AEMET por viento de 3:00 a 18:00, que podría afectar a las escalas. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Prevision-de-cruceros-para-el-2027-V_1.pdf",
       "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2027)"
     },
@@ -304,30 +304,6 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T16:31:00+01:00",
-      "endsAt": "2027-01-01T19:30:00+01:00",
-      "title": "V-30: vehículo detenido en Quart de Poblet, sentido oeste",
-      "place": "V-30, Quart de Poblet (km 11,6, sentido oeste)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-30, en el km 11,6 (Quart de Poblet), sentido oeste, desde las 16:31. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T16:51:00+01:00",
-      "endsAt": "2027-01-01T19:30:00+01:00",
-      "title": "V-31: vehículo detenido en Catarroja, arcén derecho cerrado",
-      "place": "V-31 (pista de Silla), Catarroja (km 7,7, sentido noreste)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-31 (pista de Silla), en el km 7,7 (Catarroja), sentido noreste, desde las 16:51, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2027-01-01T17:00:00+01:00",
       "endsAt": "2027-01-01T22:00:00+01:00",
       "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
@@ -341,13 +317,49 @@
     },
     {
       "startsAt": "2027-01-01T17:19:00+01:00",
-      "endsAt": "2027-01-01T19:30:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
       "title": "AP-7: accidente en Almussafes, carriles estrechados, sentido Alicante",
       "place": "AP-7, Almussafes (km 530,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "Viernes 1 de enero: la DGT informa de un accidente en la AP-7, en el km 530,0 (Almussafes), sentido Alicante, desde las 17:19, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un accidente en la AP-7, en el km 530,0 (Almussafes), sentido Alicante, desde las 17:19, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T18:16:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
+      "title": "CV-403: vehículo detenido en Xirivella, sentido norte",
+      "place": "CV-403, Xirivella (km 1,9, sentido norte)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-403, en el km 1,9 (Xirivella), sentido norte, desde las 18:16. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T18:39:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
+      "title": "A-7: vehículo detenido en Alcàsser, carriles estrechados, sentido Alicante",
+      "place": "A-7, Alcàsser (km 351,0, sentido Alicante)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 351,0 (Alcàsser), sentido Alicante, desde las 18:39. Afecta al carril derecho, con los carriles estrechados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T19:19:00+01:00",
+      "endsAt": "2027-01-01T21:30:00+01:00",
+      "title": "A-3: vehículo detenido en Mislata, sentido este",
+      "place": "A-3, Mislata (km 351,0, sentido este)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 351,0 (Mislata), sentido este, desde las 19:19. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
