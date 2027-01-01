@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:24:00+01:00",
+  "updatedAt": "2027-01-01T23:23:00+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "alto",
-      "detail": "Sábado 2 de enero. AEMET adelanta el aviso naranja por viento, ahora de 3:00 a 18:00, en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día hay aviso amarillo en esas zonas: rachas de 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con rachas de hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Coincide con el derbi (16:15) y los cruceros. Qué evitar: las zonas expuestas al viento, sobre todo en el prelitoral. No hemos encontrado cortes de vías anunciados. AEMET pide estar preparado, tomar precauciones y seguir la predicción: puede haber daños graves a personas y bienes. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
+      "detail": "Sábado 2 de enero. Aviso naranja de AEMET por viento de 3:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día, aviso amarillo en esas zonas: 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Qué evitar: viaductos, zonas con árboles (sobre todo la Devesa de El Saler), cornisas y andamios, y los paseos marítimos. Emergencias de la Generalitat pide evitar desplazamientos innecesarios, y el Ayuntamiento, reducir la velocidad en coche. València cierra parques y jardines y suspende los fuegos de las 20:30, la feria de atracciones, los circos y los mercadillos. No hemos encontrado cortes de vías anunciados. Probabilidad del 40 al 70 %: puede cambiar. Fuentes: AEMET; Emergencias y Ayuntamiento, según Valencia Extra y El Debate.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
@@ -50,18 +50,6 @@
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
-      "startsAt": "2027-01-01T18:00:00+01:00",
-      "endsAt": "2027-01-01T23:00:00+01:00",
-      "title": "Concierto de Año Nuevo en el Roig Arena (1/1, 19:30)",
-      "place": "Roig Arena, València",
-      "zone": "Roig Arena",
-      "kind": "concierto",
-      "level": "medio",
-      "detail": "Viernes 1 de enero a las 19:30 en el Roig Arena, con acceso prioritario desde las 18:00. Después hay un cóctel prémium con acceso a las 21:45, así que las salidas pueden repartirse en dos tandas. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.roigarena.com/es/event/concierto-ano-nuevo-20270101/",
-      "sourceName": "Roig Arena (web oficial)"
-    },
-    {
       "startsAt": "2027-01-02T06:30:00+01:00",
       "endsAt": "2027-01-02T21:00:00+01:00",
       "title": "Cruceros MSC Sinfonia y Mein Schiff 4 en el puerto (2/1)",
@@ -72,6 +60,18 @@
       "detail": "Sábado 2 de enero: MSC Sinfonia, llegada prevista a las 7:00 y salida a las 21:00; Mein Schiff 4, de 8:00 a 18:00. Puede haber demanda desde el puerto hacia el centro por la mañana y de vuelta por la tarde. Hay aviso naranja de AEMET por viento de 3:00 a 18:00, que podría afectar a las escalas. Horas orientativas: la Autoridad Portuaria solo las confirma 24 horas antes.",
       "source": "https://www.valenciaport.com/wp-content/uploads/Prevision-de-cruceros-para-el-2027-V_1.pdf",
       "sourceName": "Autoridad Portuaria de Valencia (previsión de cruceros 2027)"
+    },
+    {
+      "startsAt": "2027-01-02T10:00:00+01:00",
+      "endsAt": "2027-01-02T21:45:00+01:00",
+      "title": "SUSPENDIDOS los fuegos de Navidad de la plaza del Ayuntamiento (2/1, 20:30) y otros actos al aire libre",
+      "place": "Plaza del Ayuntamiento y otros puntos de València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Sábado 2 de enero: el Ayuntamiento suspende por el viento el espectáculo pirotécnico de las 20:30, así que no cuentes con ese pico de clientes. Tampoco abren la Feria de Atracciones de Navidad, los circos, la pista de hielo y el tiovivo de la plaza, los mercadillos ni La Central del Parque Central mientras dure la alerta naranja. Expojove sí abre, por ser en recinto cerrado. La franja de este aviso es orientativa. Medidas del Ayuntamiento, según El Debate.",
+      "source": "https://www.eldebate.com/espana/comunidad-valenciana/20270101/valencia-cierra-este-sabado-parques-jardines-cementerios-alerta-fenomenos-costeros_497222.html",
+      "sourceName": "El Debate (medidas del Ayuntamiento de València)"
     },
     {
       "startsAt": "2027-01-02T10:30:00+01:00",
@@ -105,7 +105,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. Hay aviso naranja de AEMET por viento hasta las 18:00: comprueba antes si hay cambios en el partido. La franja de este aviso es orientativa.",
+      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantenía a las 16:15 en la consulta del viernes por la noche, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. El viernes por la noche el tranvía estaba interrumpido entre Trinitat y Tossal del Rei, tramo que pasa junto al estadio; si sigue así, puede haber más demanda de taxi. La franja de este aviso es orientativa.",
       "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
       "sourceName": "LaLiga (calendario oficial)"
     },
@@ -119,18 +119,6 @@
       "level": "bajo",
       "detail": "Sábado 2 de enero en el Teatro Olympia, con dos funciones: 17:00 y 20:30. Llegadas de público desde media hora antes de cada una. Las horas de salida no están confirmadas; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2027-01-02T19:45:00+01:00",
-      "endsAt": "2027-01-02T21:45:00+01:00",
-      "title": "Fuegos artificiales de Navidad en la plaza del Ayuntamiento (2/1, 20:30)",
-      "place": "Plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Sábado 2 de enero a las 20:30, espectáculo pirotécnico navideño gratuito en la plaza del Ayuntamiento. Puede haber más demanda de ida desde las 19:45 y de vuelta al terminar. Coincide con el plan de movilidad de Navidad (de 17:00 a 22:00), con posibles cortes en el centro: recoge fuera de la plaza. AEMET tiene aviso naranja por viento en la ciudad hasta las 18:00 y amarillo después, hasta medianoche; no hemos encontrado anuncio de suspensión, así que comprueba antes si se mantiene. La franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/espectaculos-pirotecnicos-de-navidad-los-sabados-en-el-ayuntamiento",
       "sourceName": "Visit València (agenda)"
     },
     {
@@ -280,62 +268,38 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T17:00:00+01:00",
-      "endsAt": "2027-01-01T22:00:00+01:00",
-      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
-      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
-      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
-    },
-    {
-      "startsAt": "2027-01-01T20:14:00+01:00",
-      "endsAt": "2027-01-01T23:30:00+01:00",
-      "title": "CV-415: vehículo detenido en Picassent, sentido oeste",
-      "place": "CV-415, Picassent (km 2,2, sentido oeste)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-415, en el km 2,2 (Picassent), sentido oeste, desde las 20:14. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
       "startsAt": "2027-01-01T21:14:00+01:00",
-      "endsAt": "2027-01-01T23:30:00+01:00",
+      "endsAt": "2027-01-02T01:30:00+01:00",
       "title": "A-3: vehículo detenido en Buñol, carriles estrechados, sentido Madrid",
       "place": "A-3, Buñol (km 315,0, sentido Madrid)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 315,0 (Buñol), sentido Madrid, desde las 21:14, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 315,0 (Buñol), sentido Madrid, desde las 21:14, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T21:19:00+01:00",
-      "endsAt": "2027-01-01T23:30:00+01:00",
-      "title": "A-7: vehículo detenido en Torrent, sentido noroeste",
-      "place": "A-7, Torrent (km 341,5, sentido noroeste)",
+      "startsAt": "2027-01-01T22:42:00+01:00",
+      "endsAt": "2027-01-02T01:30:00+01:00",
+      "title": "CV-375: vehículo detenido en la Pobla de Vallbona, sentido oeste",
+      "place": "CV-375, la Pobla de Vallbona (km 2,3, sentido oeste)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 341,5 (Torrent), sentido noroeste, desde las 21:19. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-375, en el km 2,3 (la Pobla de Vallbona), sentido oeste, desde las 22:42. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T21:21:00+01:00",
-      "endsAt": "2027-01-01T23:30:00+01:00",
-      "title": "Metrovalencia: cambios en la línea 4 del tranvía, posibles supresiones",
-      "place": "Línea 4 del tranvía, València",
+      "startsAt": "2027-01-01T23:21:00+01:00",
+      "endsAt": "2027-01-02T01:30:00+01:00",
+      "title": "Tranvía interrumpido entre Trinitat y Tossal del Rei por una avería eléctrica",
+      "place": "Tranvía de Metrovalencia, entre Trinitat y Tossal del Rei (Orriols), València",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: Metrovalencia avisa de cambios en la circulación de los tranvías de la línea 4 y de posibles supresiones. Puede haber algo más de demanda de taxi junto a las paradas. El aviso estaba activo a las 21:21 y no indica hora de inicio ni de fin; la franja de este aviso es orientativa. Fuente: Metrovalencia.",
+      "level": "medio",
+      "detail": "Metrovalencia informa de que la circulación de tranvías está interrumpida entre Trinitat y Tossal del Rei por una avería eléctrica. Puede haber más demanda de taxi junto a esas paradas. El aviso estaba activo el viernes 1 de enero a las 23:21 y no indica hora de inicio ni de fin; la franja de este aviso es orientativa. Si no se repara, afectaría al derbi del sábado en el Ciutat de València. Fuente: Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (avisos de circulación)"
     },
