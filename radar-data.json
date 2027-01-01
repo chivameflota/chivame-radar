@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:22:16+01:00",
+  "updatedAt": "2027-01-01T15:23:11+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -304,14 +304,38 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T08:11:00+01:00",
-      "endsAt": "2027-01-01T15:30:00+01:00",
-      "title": "A-7: vehículo detenido en Torrent, carril derecho cerrado, sentido Alicante",
-      "place": "A-7, Torrent (km 344,0, sentido Alicante)",
+      "startsAt": "2027-01-01T13:55:00+01:00",
+      "endsAt": "2027-01-01T17:30:00+01:00",
+      "title": "V-30: vehículo detenido en Quart de Poblet, sentido oeste",
+      "place": "V-30, Quart de Poblet (km 10,0, sentido oeste)",
       "zone": "Otra zona",
       "kind": "tráfico",
-      "level": "medio",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante, con el carril derecho cerrado desde las 8:12. También indica un cierre de carril en la vía de acceso. Precaución al incorporarte y calcula algo más de tiempo. Seguía activo a las 13:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet), sentido oeste, desde las 13:55. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T14:21:00+01:00",
+      "endsAt": "2027-01-01T17:30:00+01:00",
+      "title": "CV-400: vehículo detenido en Catarroja, sentido sur",
+      "place": "CV-400, Catarroja (km 4,0, sentido sur)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-400, en el km 4,0 (Catarroja), sentido sur, desde las 14:21. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T14:46:00+01:00",
+      "endsAt": "2027-01-01T17:30:00+01:00",
+      "title": "A-3: vehículo detenido en Chiva, arcén derecho cerrado, sentido València",
+      "place": "A-3, Chiva (km 333,3, sentido València)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 333,3 (Chiva), sentido València, desde las 14:46, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
