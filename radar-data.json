@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:23:52+01:00",
+  "updatedAt": "2027-01-01T03:24:10+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -24,42 +24,6 @@
       "detail": "Tarifas urbanas publicadas en el DOGV el martes 29 de diciembre. Tarifa 1: bajada de bandera 2,05 €, km 1,39 €, hora de espera 25,45 €, mínimo 5 €. Tarifa 2: bajada 2,70 €, km 1,50 €, hora de espera 29,09 €, mínimo 7,25 €. Mínimo desde el aeropuerto: 12,50 €. Suplementos: noche especial 3 €; aeropuerto 5,45 €; muelles de cruceros, Transmediterránea y Feria de Muestras 3 €. Hay dos meses para adaptar los taxímetros. En Nochevieja, el suplemento de 3 € se aplica de 21:00 a 7:00, según Gaceta del Taxi; confírmalo en la resolución del DOGV. Según Valencia Plaza (Europa Press).",
       "source": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-publica-las-nuevas-tarifas-de-taxi-en-valencia-la-bajada-de-bandera-urbana-se-situa-en-205-euros-de-dia",
       "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2026-12-31T21:30:00+01:00",
-      "endsAt": "2027-01-01T03:00:00+01:00",
-      "title": "Nochevieja en la plaza del Ayuntamiento: hasta 30.000 personas (31/12)",
-      "place": "Plaza del Ayuntamiento, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "alto",
-      "detail": "Noche del jueves 31 de diciembre: entrada de público desde las 22:00, música desde las 22:30, campanadas y fuegos a medianoche y fin a la 1:30. Aforo limitado a unas 30.000 personas. Mucha demanda de ida entre las 21:30 y las 23:30 y de vuelta desde las 0:15. El público sale por Barcelonina, En Llop, Cotanda, Ribera, Roger de Llòria y Correus, y también por Periodista Azzati cuando acabe la revisión de seguridad tras el castillo: recoge fuera del perímetro. Metrovalencia anuncia servicio ininterrumpido toda la noche, hasta la mañana del 1 de enero (fuente: Metrovalencia). Los trenes a Picassent, Bétera, Llíria, Rafelbunyol y Riba-roja solo circulan hasta las 3:00 aproximadamente: después puede haber más demanda de taxi hacia esos municipios (horarios según Valencia Plaza, Europa Press). La franja de este aviso es orientativa.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/acceso-plaza-ayuntamiento-campanadas-nochevieja",
-      "sourceName": "Ayuntamiento de València (dispositivo de Nochevieja)"
-    },
-    {
-      "startsAt": "2026-12-31T22:00:00+01:00",
-      "endsAt": "2027-01-01T02:00:00+01:00",
-      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (31/12, función de Nochevieja a las 22:30)",
-      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "bajo",
-      "detail": "Jueves 31 de diciembre a las 22:30 en el Teatro Olympia. Llegadas de público desde las 22:00. Está muy cerca de la plaza del Ayuntamiento, cerrada al tráfico esa noche. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
-      "sourceName": "Visit València (agenda)"
-    },
-    {
-      "startsAt": "2026-12-31T22:30:00+01:00",
-      "endsAt": "2027-01-01T02:00:00+01:00",
-      "title": "Drones y castillo de fuegos de Nochevieja junto a la Ciudad de las Artes (31/12, 23:52)",
-      "place": "Antiguo cauce del Turia (tramos XII y XIV) y puente de Monteolivete, València",
-      "zone": "Ciudad de las Artes",
-      "kind": "evento",
-      "level": "alto",
-      "detail": "Noche del jueves 31 de diciembre: drones a las 23:52 y, tras las campanadas, castillo de fuegos de unos ocho minutos y medio. Se dispara desde el antiguo cauce y el puente de Monteolivete. Posible mucha demanda de ida antes de las 23:30 y de vuelta desde las 0:15. El puente de Monteolivete está ocupado por el montaje y desmontaje de 8:00 a 2:30, según el Ayuntamiento: evítalo. La franja de este aviso es orientativa.",
-      "source": "https://www.valencia.es/cas/actualidad/-/content/pirotecnia-nochevieja-val%C3%A8ncia",
-      "sourceName": "Ayuntamiento de València (pirotecnia de Nochevieja)"
     },
     {
       "startsAt": "2026-12-31T23:00:00+01:00",
@@ -376,38 +340,26 @@
       "sourceName": "Ayuntamiento de València (dispositivo de tráfico de la San Silvestre)"
     },
     {
-      "startsAt": "2026-12-31T08:00:00+01:00",
-      "endsAt": "2027-01-01T02:30:00+01:00",
-      "title": "Puente de Monteolivete: montaje y lanzamiento del castillo de Nochevieja (31/12, de 8:00 a 2:30)",
-      "place": "Puente de Monteolivete, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "Jueves 31 de diciembre, de 8:00 a 2:30 de la madrugada: el puente de Monteolivete es zona de lanzamiento del castillo de fin de año, con montaje y desmontaje. El castillo está previsto de 23:59 a 0:20. El Ayuntamiento no detalla los cortes: cuenta con que el puente pueda estar cerrado y usa otro para cruzar el cauce. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
-      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
-    },
-    {
-      "startsAt": "2026-12-31T17:00:00+01:00",
-      "endsAt": "2027-01-01T03:00:00+01:00",
-      "title": "Nochevieja: cortes en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre a las 20:30 (31/12)",
-      "place": "Plaza del Ayuntamiento y calles de acceso, València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "alto",
-      "detail": "Jueves 31 de diciembre: cortes de tráfico previos en los accesos a la plaza del Ayuntamiento desde las 17:00 y cierre perimetral a las 20:30; desde las 20:45 la Policía Local despeja la plaza. El público entra a pie desde las 22:00 por Marqués de Sotelo, Barcas, Russafa y María Cristina, y la fiesta acaba a la 1:30. Evita la plaza y esas calles, y cuenta con mucha gente a pie en todo el centro. No hay hora oficial de reapertura al tráfico; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
-      "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
-      "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
-    },
-    {
       "startsAt": "2026-12-31T17:01:00+01:00",
-      "endsAt": "2027-01-01T03:30:00+01:00",
+      "endsAt": "2027-01-01T05:30:00+01:00",
       "title": "A-7: vehículo detenido en Torrent, vía de acceso con carriles estrechados, sentido Alicante",
       "place": "A-7, Torrent (km 344,0, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a la 1:21 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Jueves 31 de diciembre: sigue el vehículo detenido en la A-7, en el km 344,0 (Torrent), sentido Alicante. La DGT ya solo indica carriles estrechados en la vía de acceso; el carril derecho ya no figura cerrado. Precaución al incorporarte. Seguía activo a la 3:20 del viernes 1. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T02:19:00+01:00",
+      "endsAt": "2027-01-01T05:30:00+01:00",
+      "title": "A-3: vehículo detenido en Chiva, arcén derecho cerrado, sentido Madrid",
+      "place": "A-3, Chiva (km 329,2, sentido Madrid)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 329,2 (Chiva), sentido Madrid, desde las 2:19, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 3:20. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
