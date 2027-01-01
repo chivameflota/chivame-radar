@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:23:12+01:00",
+  "updatedAt": "2027-01-01T21:24:00+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -50,18 +50,6 @@
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
-      "startsAt": "2027-01-01T15:30:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "Expojove en Feria Valencia (1/1, de 16:00 a 21:00)",
-      "place": "Feria Valencia",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Viernes 1 de enero: Expojove abre solo por la tarde, de 16:00 a 21:00. Público familiar, con llegadas desde las 15:30 y más movimiento hacia el cierre de las 21:00.",
-      "source": "https://www.expojove.com/",
-      "sourceName": "Expojove (web oficial)"
-    },
-    {
       "startsAt": "2027-01-01T18:00:00+01:00",
       "endsAt": "2027-01-01T23:00:00+01:00",
       "title": "Concierto de Año Nuevo en el Roig Arena (1/1, 19:30)",
@@ -72,18 +60,6 @@
       "detail": "Viernes 1 de enero a las 19:30 en el Roig Arena, con acceso prioritario desde las 18:00. Después hay un cóctel prémium con acceso a las 21:45, así que las salidas pueden repartirse en dos tandas. La hora de salida no está confirmada; la franja de este aviso es orientativa.",
       "source": "https://www.roigarena.com/es/event/concierto-ano-nuevo-20270101/",
       "sourceName": "Roig Arena (web oficial)"
-    },
-    {
-      "startsAt": "2027-01-01T18:30:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "Alabama Gospel Choir en el Teatro Olympia (1/1, 19:00)",
-      "place": "Teatro Olympia, València",
-      "zone": "Otra zona",
-      "kind": "concierto",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero a las 19:00 en el Teatro Olympia. Llegadas de público desde las 18:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
-      "source": "https://www.visitvalencia.com/agenda-valencia/show-oh-happy-day-de-alabama-gospel-en-el-teatro-olympia",
-      "sourceName": "Visit València"
     },
     {
       "startsAt": "2027-01-02T06:30:00+01:00",
@@ -316,52 +292,52 @@
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     },
     {
-      "startsAt": "2027-01-01T17:19:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "AP-7: accidente en Almussafes, carriles estrechados, sentido Alicante",
-      "place": "AP-7, Almussafes (km 530,0, sentido Alicante)",
+      "startsAt": "2027-01-01T20:14:00+01:00",
+      "endsAt": "2027-01-01T23:30:00+01:00",
+      "title": "CV-415: vehículo detenido en Picassent, sentido oeste",
+      "place": "CV-415, Picassent (km 2,2, sentido oeste)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-415, en el km 2,2 (Picassent), sentido oeste, desde las 20:14. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-01T21:14:00+01:00",
+      "endsAt": "2027-01-01T23:30:00+01:00",
+      "title": "A-3: vehículo detenido en Buñol, carriles estrechados, sentido Madrid",
+      "place": "A-3, Buñol (km 315,0, sentido Madrid)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "medio",
-      "detail": "Viernes 1 de enero: la DGT informa de un accidente en la AP-7, en el km 530,0 (Almussafes), sentido Alicante, desde las 17:19, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 315,0 (Buñol), sentido Madrid, desde las 21:14, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T18:16:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "CV-403: vehículo detenido en Xirivella, sentido norte",
-      "place": "CV-403, Xirivella (km 1,9, sentido norte)",
+      "startsAt": "2027-01-01T21:19:00+01:00",
+      "endsAt": "2027-01-01T23:30:00+01:00",
+      "title": "A-7: vehículo detenido en Torrent, sentido noroeste",
+      "place": "A-7, Torrent (km 341,5, sentido noroeste)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-403, en el km 1,9 (Xirivella), sentido norte, desde las 18:16. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 341,5 (Torrent), sentido noroeste, desde las 21:19. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 21:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T18:39:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "A-7: vehículo detenido en Alcàsser, carriles estrechados, sentido Alicante",
-      "place": "A-7, Alcàsser (km 351,0, sentido Alicante)",
+      "startsAt": "2027-01-01T21:21:00+01:00",
+      "endsAt": "2027-01-01T23:30:00+01:00",
+      "title": "Metrovalencia: cambios en la línea 4 del tranvía, posibles supresiones",
+      "place": "Línea 4 del tranvía, València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-7, en el km 351,0 (Alcàsser), sentido Alicante, desde las 18:39. Afecta al carril derecho, con los carriles estrechados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T19:19:00+01:00",
-      "endsAt": "2027-01-01T21:30:00+01:00",
-      "title": "A-3: vehículo detenido en Mislata, sentido este",
-      "place": "A-3, Mislata (km 351,0, sentido este)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 351,0 (Mislata), sentido este, desde las 19:19. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 19:21. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
+      "detail": "Viernes 1 de enero: Metrovalencia avisa de cambios en la circulación de los tranvías de la línea 4 y de posibles supresiones. Puede haber algo más de demanda de taxi junto a las paradas. El aviso estaba activo a las 21:21 y no indica hora de inicio ni de fin; la franja de este aviso es orientativa. Fuente: Metrovalencia.",
+      "source": "https://www.metrovalencia.es/es/",
+      "sourceName": "Metrovalencia (avisos de circulación)"
     },
     {
       "startsAt": "2027-01-02T14:45:00+01:00",
