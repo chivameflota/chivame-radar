@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:23:11+01:00",
+  "updatedAt": "2027-01-01T17:23:41+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -304,38 +304,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T13:55:00+01:00",
-      "endsAt": "2027-01-01T17:30:00+01:00",
+      "startsAt": "2027-01-01T16:31:00+01:00",
+      "endsAt": "2027-01-01T19:30:00+01:00",
       "title": "V-30: vehículo detenido en Quart de Poblet, sentido oeste",
-      "place": "V-30, Quart de Poblet (km 10,0, sentido oeste)",
+      "place": "V-30, Quart de Poblet (km 11,6, sentido oeste)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-30, en el km 10,0 (Quart de Poblet), sentido oeste, desde las 13:55. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-30, en el km 11,6 (Quart de Poblet), sentido oeste, desde las 16:31. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T14:21:00+01:00",
-      "endsAt": "2027-01-01T17:30:00+01:00",
-      "title": "CV-400: vehículo detenido en Catarroja, sentido sur",
-      "place": "CV-400, Catarroja (km 4,0, sentido sur)",
+      "startsAt": "2027-01-01T16:51:00+01:00",
+      "endsAt": "2027-01-01T19:30:00+01:00",
+      "title": "V-31: vehículo detenido en Catarroja, arcén derecho cerrado",
+      "place": "V-31 (pista de Silla), Catarroja (km 7,7, sentido noreste)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-400, en el km 4,0 (Catarroja), sentido sur, desde las 14:21. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T14:46:00+01:00",
-      "endsAt": "2027-01-01T17:30:00+01:00",
-      "title": "A-3: vehículo detenido en Chiva, arcén derecho cerrado, sentido València",
-      "place": "A-3, Chiva (km 333,3, sentido València)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 333,3 (Chiva), sentido València, desde las 14:46, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 15:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la V-31 (pista de Silla), en el km 7,7 (Catarroja), sentido noreste, desde las 16:51, con el arcén derecho cerrado. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
@@ -350,6 +338,18 @@
       "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
       "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
+    },
+    {
+      "startsAt": "2027-01-01T17:19:00+01:00",
+      "endsAt": "2027-01-01T19:30:00+01:00",
+      "title": "AP-7: accidente en Almussafes, carriles estrechados, sentido Alicante",
+      "place": "AP-7, Almussafes (km 530,0, sentido Alicante)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Viernes 1 de enero: la DGT informa de un accidente en la AP-7, en el km 530,0 (Almussafes), sentido Alicante, desde las 17:19, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 17:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2027-01-02T14:45:00+01:00",
