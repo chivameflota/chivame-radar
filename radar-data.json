@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:22:49+01:00",
+  "updatedAt": "2027-01-02T11:23:20+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -9,7 +9,7 @@
       "zone": "Otra zona",
       "kind": "lluvia",
       "level": "alto",
-      "detail": "Sábado 2 de enero. Aviso naranja de AEMET por viento de 3:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día, aviso amarillo en esas zonas: 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Qué evitar: viaductos, zonas con árboles (sobre todo la Devesa de El Saler), cornisas y andamios, y los paseos marítimos. Emergencias de la Generalitat pide evitar desplazamientos innecesarios, y el Ayuntamiento, reducir la velocidad en coche. València cierra parques y jardines y suspende los fuegos de las 20:30, la feria de atracciones, los circos y los mercadillos. No hemos encontrado cortes de vías anunciados. Probabilidad del 40 al 70 %: puede cambiar. Fuentes: AEMET; Emergencias y Ayuntamiento, según Valencia Extra y El Debate.",
+      "detail": "Sábado 2 de enero. Aviso naranja de AEMET por viento de 3:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día, aviso amarillo en esas zonas: 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Qué evitar: viaductos, zonas con árboles (sobre todo la Devesa de El Saler), cornisas y andamios, y los paseos marítimos. Emergencias de la Generalitat pide evitar desplazamientos innecesarios, y el Ayuntamiento, reducir la velocidad en coche. València cierra parques y jardines, incluido el Jardín del Turia, y suspende los fuegos de las 20:30, la feria de atracciones, los circos y los mercadillos. Hasta las 9:30, el Consorcio Provincial de Bomberos sumaba 15 actuaciones por el viento, sobre todo por árboles y ramas caídos (Enguera, Ontinyent, Sagunt y Gandia, entre otros), y los bomberos de València, 3 por ramas. No hemos encontrado cortes de vías por el viento en València y su entorno. Probabilidad del 40 al 70 %: puede cambiar. Fuentes: AEMET; Emergencias y Ayuntamiento, según Valencia Extra y El Debate; Visit València; bomberos, según EFE en Valencia Plaza.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
@@ -69,7 +69,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantiene a las 16:15 en la consulta de las 9:20 del sábado, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. La franja de este aviso es orientativa.",
+      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantiene a las 16:15 en la consulta de las 11:20 del sábado, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. La franja de este aviso es orientativa.",
       "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
       "sourceName": "LaLiga (calendario oficial)"
     },
@@ -256,14 +256,26 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-02T09:12:00+01:00",
-      "endsAt": "2027-01-02T12:00:00+01:00",
-      "title": "A-7: carril cortado por obras en un acceso en Torrent, sentido Alicante",
-      "place": "A-7, Torrent (km 344, vía de entrada, sentido Alicante)",
+      "startsAt": "2027-01-02T11:05:00+01:00",
+      "endsAt": "2027-01-02T13:30:00+01:00",
+      "title": "CV-365: vehículos detenidos en Paterna (km 1,1)",
+      "place": "CV-365, Paterna (km 1,1)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Sábado 2 de enero: la DGT informa de un corte de carril por obras en la vía de entrada a la A-7 del km 344 (Torrent), sentido Alicante, desde las 9:12. Precaución al incorporarte, también por el aviso naranja por viento. Seguía activo a las 9:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Sábado 2 de enero: la DGT informa de dos avisos de vehículo detenido en la CV-365, hacia el km 1,1 (Paterna), sentido oeste, desde las 11:05 y las 11:20. No indica carriles cerrados. Precaución al pasar, también por el aviso naranja por viento. Seguían activos a las 11:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-02T11:08:00+01:00",
+      "endsAt": "2027-01-02T13:30:00+01:00",
+      "title": "CV-35: vehículo detenido en València (km 2,5), sentido noroeste",
+      "place": "CV-35, València (km 2,5, sentido noroeste)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Sábado 2 de enero: la DGT informa de un vehículo detenido en la CV-35, en el km 2,5 (València), sentido noroeste, desde las 11:08. No indica carriles cerrados. Precaución al pasar, también por el aviso naranja por viento. Seguía activo a las 11:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
