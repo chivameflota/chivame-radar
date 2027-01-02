@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:22:27+01:00",
+  "updatedAt": "2027-01-02T07:22:34+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -10,7 +10,7 @@
       "kind": "lluvia",
       "level": "alto",
       "detail": "Sábado 2 de enero. Aviso naranja de AEMET por viento de 3:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día, aviso amarillo en esas zonas: 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Qué evitar: viaductos, zonas con árboles (sobre todo la Devesa de El Saler), cornisas y andamios, y los paseos marítimos. Emergencias de la Generalitat pide evitar desplazamientos innecesarios, y el Ayuntamiento, reducir la velocidad en coche. València cierra parques y jardines y suspende los fuegos de las 20:30, la feria de atracciones, los circos y los mercadillos. No hemos encontrado cortes de vías anunciados. Probabilidad del 40 al 70 %: puede cambiar. Fuentes: AEMET; Emergencias y Ayuntamiento, según Valencia Extra y El Debate.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
+      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
@@ -254,6 +254,18 @@
       "detail": "El Ayuntamiento mantiene cortada por obras toda la calle San Pablo y el acceso directo de la calle Xàtiva a la plaza de San Agustín; quedan dos carriles libres para circular por la zona. Los autobuses de la EMT se desvían por Padilla y Periodista Azzati. El corte está activo desde el 30 de septiembre y la web municipal no indica fecha de fin; la franja de este aviso es orientativa. Calcula más tiempo en las carreras por la zona de la Estación del Norte y San Vicente Mártir. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-02T06:27:00+01:00",
+      "endsAt": "2027-01-02T09:30:00+01:00",
+      "title": "A-3: vehículo detenido en Chiva, sentido Madrid",
+      "place": "A-3, Chiva (km 335,3, sentido Madrid)",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "bajo",
+      "detail": "Sábado 2 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 335,3 (Chiva), sentido Madrid, desde las 6:27. No indica carriles cerrados. Precaución al pasar, también por el aviso naranja por viento. Seguía activo a las 7:20. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+      "sourceName": "DGT (incidencias de tráfico)"
     },
     {
       "startsAt": "2027-01-02T14:45:00+01:00",
