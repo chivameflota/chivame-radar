@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:23:00+01:00",
+  "updatedAt": "2027-01-02T01:23:35+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -11,42 +11,6 @@
       "level": "alto",
       "detail": "Sábado 2 de enero. Aviso naranja de AEMET por viento de 3:00 a 18:00 en el litoral norte y sur (incluida València ciudad) y en el interior sur de la provincia: rachas máximas de 90 km/h del oeste, sobre todo en el prelitoral. El resto del día, aviso amarillo en esas zonas: 80 km/h de 0:00 a 3:00 y de 70 a 80 km/h de 18:00 a 24:00. El interior norte está en amarillo todo el día, con hasta 90 km/h. En la costa, aviso amarillo por fenómenos costeros de 0:00 a 16:00. Qué evitar: viaductos, zonas con árboles (sobre todo la Devesa de El Saler), cornisas y andamios, y los paseos marítimos. Emergencias de la Generalitat pide evitar desplazamientos innecesarios, y el Ayuntamiento, reducir la velocidad en coche. València cierra parques y jardines y suspende los fuegos de las 20:30, la feria de atracciones, los circos y los mercadillos. No hemos encontrado cortes de vías anunciados. Probabilidad del 40 al 70 %: puede cambiar. Fuentes: AEMET; Emergencias y Ayuntamiento, según Valencia Extra y El Debate.",
       "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&k=val",
-      "sourceName": "AEMET (avisos meteorológicos)"
-    },
-    {
-      "startsAt": "2027-01-01T00:00:00+01:00",
-      "endsAt": "2027-01-02T00:00:00+01:00",
-      "title": "Huelga de conductores de VTC de Vecttor (Cabify) en València (1/1, todo el día)",
-      "place": "València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Viernes 1 de enero, de 0:00 a 24:00: UGT convoca huelga de los conductores de VTC de Vecttor, filial de Cabify, en València. Empieza justo en la madrugada de Nochevieja: puede haber menos VTC y más demanda de taxi, aunque no se conoce el seguimiento ni los posibles servicios mínimos. UGT ha desconvocado la de Madrid tras un acuerdo (según Merca2), pero no hemos encontrado noticia de que se haya desconvocado la de València. Horario según Valencia Plaza, que cita a UGT.",
-      "source": "https://valenciaplaza.com/valenciaplaza/empresas1/conductores-de-vtc-de-vecttor-convocan-huelga-en-valencia-en-nochebuena-y-nochevieja",
-      "sourceName": "Valencia Plaza (comunicado de UGT)"
-    },
-    {
-      "startsAt": "2027-01-01T00:00:00+01:00",
-      "endsAt": "2027-01-02T00:00:00+01:00",
-      "title": "Nuevos descansos del taxi desde el 1 de enero: hasta 20 horas diarias de servicio",
-      "place": "Área conjunta de València",
-      "zone": "Otra zona",
-      "kind": "evento",
-      "level": "medio",
-      "detail": "Desde el viernes 1 de enero, los taxis del área conjunta de València podrán prestar servicio un máximo de 20 horas diarias, con dos descansos obligatorios semanales: un día de lunes a viernes según la terminación de la licencia y un sábado o domingo alterno según sea par o impar. El 1 de enero tiene franjas sin descanso obligatorio. Consulta los horarios exactos en la resolución publicada el 28 de diciembre en el DOGV. Según Valencia Plaza (Europa Press). La Federación Sindical del Taxi ha descartado el paro de Nochevieja, pero anuncia protestas en enero, sin fechas localizadas, y recursos judiciales (según El Periódico de Aquí).",
-      "source": "https://valenciaplaza.com/valenciaplaza/valencia/los-taxistas-de-valencia-avanzan-una-respuesta-contundente-ante-la-reduccion-de-sus-descansos-en-2027",
-      "sourceName": "Valencia Plaza (Europa Press)"
-    },
-    {
-      "startsAt": "2027-01-01T15:00:00+01:00",
-      "endsAt": "2027-01-02T00:00:00+01:00",
-      "title": "Aviso amarillo por viento en el interior sur de la provincia (viernes 1/1, desde las 15:00)",
-      "place": "Interior sur de la provincia de Valencia",
-      "zone": "Otra zona",
-      "kind": "lluvia",
-      "level": "bajo",
-      "detail": "Viernes 1 de enero, de 15:00 a 24:00: aviso amarillo de AEMET por viento en el interior sur de la provincia, con rachas máximas de 70 km/h del oeste. No incluye València ciudad ni la costa ese día. El sábado 2 sube a naranja y se amplía a la ciudad y la costa. Probabilidad del 40 al 70 %: puede cambiar. Fuente: AEMET.",
-      "source": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&k=val",
       "sourceName": "AEMET (avisos meteorológicos)"
     },
     {
@@ -105,7 +69,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantenía a las 16:15 en la consulta del viernes por la noche, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. El viernes por la noche el tranvía estaba interrumpido entre Trinitat y Tossal del Rei, tramo que pasa junto al estadio; si sigue así, puede haber más demanda de taxi. La franja de este aviso es orientativa.",
+      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantiene a las 16:15 en la consulta de la madrugada del sábado, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. El viernes por la noche el tranvía estuvo interrumpido por una avería junto al estadio; de madrugada Metrovalencia ya solo avisa de retrasos. Si siguen, puede haber más demanda de taxi. La franja de este aviso es orientativa.",
       "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
       "sourceName": "LaLiga (calendario oficial)"
     },
@@ -228,12 +192,36 @@
       "detail": "Lunes 4 de enero a las 20:00 en el Teatro Olympia. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está en el centro, con posibles cortes de tráfico por el plan de movilidad de Navidad de 17:00 a 22:00.",
       "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
       "sourceName": "Visit València (agenda)"
+    },
+    {
+      "startsAt": "2027-01-05T15:30:00+01:00",
+      "endsAt": "2027-01-05T22:00:00+01:00",
+      "title": "Cabalgata de los Reyes Magos en València (5/1, 16:30 en la Marina y 17:30 en el centro)",
+      "place": "Marina Norte y centro de València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "alto",
+      "detail": "Martes 5 de enero: los Reyes llegan a la Marina Norte a las 16:30 y la cabalgata empieza a las 17:30. Recorrido: Navarro Reverter, Porta de la Mar, General Palanca, General Tovar, La Paz, plaza de la Reina, San Vicente Mártir, plaza del Ayuntamiento y Marqués de Sotelo. Mucha demanda de ida a la Marina desde las 15:30 y al centro desde las 16:30, y de vuelta al terminar. Recoge y deja fuera del recorrido. El Ayuntamiento no indica la hora de fin; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/cavalcada-de-reis-2027",
+      "sourceName": "Ayuntamiento de València (agenda de la ciudad)"
+    },
+    {
+      "startsAt": "2027-01-05T19:30:00+01:00",
+      "endsAt": "2027-01-05T23:00:00+01:00",
+      "title": "Musical Sonrisas y Lágrimas en el Teatro Olympia (5/1, 20:00)",
+      "place": "Teatro Olympia, calle San Vicente Mártir 44, València",
+      "zone": "Otra zona",
+      "kind": "evento",
+      "level": "bajo",
+      "detail": "Martes 5 de enero a las 20:00 en el Teatro Olympia, según el horario general de lunes a jueves. Llegadas de público desde las 19:30. La hora de salida no está confirmada; la franja de este aviso es orientativa. Está junto al recorrido de la cabalgata de Reyes, que empieza a las 17:30: cuenta con calles cortadas y mucha gente en la zona.",
+      "source": "https://www.visitvalencia.com/agenda-valencia/musical-sonrisas-y-lagrimas-en-el-teatro-olympia-de-valencia",
+      "sourceName": "Visit València (agenda)"
     }
   ],
   "traffic": [
     {
       "startsAt": "2026-12-24T09:00:00+01:00",
-      "endsAt": "2027-01-04T23:59:00+01:00",
+      "endsAt": "2027-01-05T23:59:00+01:00",
       "title": "V-30: calzada cortada por obras entre el km 2 y el km 0, sentido este",
       "place": "V-30, València (del km 2,0 al km 0,0, sentido este)",
       "zone": "Otra zona",
@@ -245,7 +233,7 @@
     },
     {
       "startsAt": "2026-12-24T11:00:00+01:00",
-      "endsAt": "2027-01-04T23:59:00+01:00",
+      "endsAt": "2027-01-05T23:59:00+01:00",
       "title": "N-220: calzada cortada por obras junto al aeropuerto, en los dos sentidos",
       "place": "N-220, entre Manises y Paterna (del km 0,0 al km 1,8)",
       "zone": "Aeropuerto Manises",
@@ -257,7 +245,7 @@
     },
     {
       "startsAt": "2026-12-24T15:00:00+01:00",
-      "endsAt": "2027-01-04T23:59:00+01:00",
+      "endsAt": "2027-01-05T23:59:00+01:00",
       "title": "Plaza de San Agustín: calle San Pablo cortada por obras y paso desde Xàtiva cerrado",
       "place": "Plaza de San Agustín, calle San Pablo y calle Xàtiva, València",
       "zone": "Otra zona",
@@ -268,38 +256,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-01T21:14:00+01:00",
-      "endsAt": "2027-01-02T01:30:00+01:00",
-      "title": "A-3: vehículo detenido en Buñol, carriles estrechados, sentido Madrid",
-      "place": "A-3, Buñol (km 315,0, sentido Madrid)",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 315,0 (Buñol), sentido Madrid, desde las 21:14, con los carriles estrechados. Cuenta con posibles retenciones. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T22:42:00+01:00",
-      "endsAt": "2027-01-02T01:30:00+01:00",
-      "title": "CV-375: vehículo detenido en la Pobla de Vallbona, sentido oeste",
-      "place": "CV-375, la Pobla de Vallbona (km 2,3, sentido oeste)",
+      "startsAt": "2027-01-02T01:20:00+01:00",
+      "endsAt": "2027-01-02T03:30:00+01:00",
+      "title": "Tranvías de Metrovalencia con retraso",
+      "place": "Red de tranvía de Metrovalencia, València",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Viernes 1 de enero: la DGT informa de un vehículo detenido en la CV-375, en el km 2,3 (la Pobla de Vallbona), sentido oeste, desde las 22:42. No indica carriles cerrados. Precaución al pasar. Seguía activo a las 23:23. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
-      "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
-      "sourceName": "DGT (incidencias de tráfico)"
-    },
-    {
-      "startsAt": "2027-01-01T23:21:00+01:00",
-      "endsAt": "2027-01-02T01:30:00+01:00",
-      "title": "Tranvía interrumpido entre Trinitat y Tossal del Rei por una avería eléctrica",
-      "place": "Tranvía de Metrovalencia, entre Trinitat y Tossal del Rei (Orriols), València",
-      "zone": "Otra zona",
-      "kind": "tráfico",
-      "level": "medio",
-      "detail": "Metrovalencia informa de que la circulación de tranvías está interrumpida entre Trinitat y Tossal del Rei por una avería eléctrica. Puede haber más demanda de taxi junto a esas paradas. El aviso estaba activo el viernes 1 de enero a las 23:21 y no indica hora de inicio ni de fin; la franja de este aviso es orientativa. Si no se repara, afectaría al derbi del sábado en el Ciutat de València. Fuente: Metrovalencia.",
+      "detail": "Metrovalencia avisa de que los tranvías circulan con retraso. No indica líneas, causa ni hora de fin. Ya no aparece el aviso de interrupción entre Trinitat y Tossal del Rei (Orriols) por avería eléctrica, activo el viernes por la noche. Consulta hecha el sábado 2 de enero sobre la 1:20; la franja de este aviso es orientativa. Fuente: Metrovalencia.",
       "source": "https://www.metrovalencia.es/es/",
       "sourceName": "Metrovalencia (avisos de circulación)"
     },
@@ -362,6 +326,30 @@
       "detail": "Lunes 4 de enero, de 18:00 a 20:00. Recorrido: calle Isla de Hierro, avenida de la Malva-rosa, calle de la Reina, Pintor Ferrandis, Antonio Juan, camí del Cabanyal y Campillo de Altobuey. Evita esas calles durante el paso. El Ayuntamiento no detalla los cortes ni sus horas; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
       "source": "https://www.valencia.es/cas/movilidad/incidencias-y-previsiones",
       "sourceName": "Ayuntamiento de València (previsiones de tráfico)"
+    },
+    {
+      "startsAt": "2027-01-05T15:30:00+01:00",
+      "endsAt": "2027-01-05T22:00:00+01:00",
+      "title": "Cabalgata de Reyes: evita el recorrido por el centro (5/1, desde las 17:30)",
+      "place": "Centro de València: Navarro Reverter, Porta de la Mar, General Palanca, General Tovar, La Paz, plaza de la Reina, San Vicente Mártir, plaza del Ayuntamiento y Marqués de Sotelo",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "alto",
+      "detail": "Martes 5 de enero: la cabalgata sale a las 17:30 y pasa por Navarro Reverter, Porta de la Mar, General Palanca, General Tovar, La Paz, plaza de la Reina, San Vicente Mártir, plaza del Ayuntamiento y Marqués de Sotelo. Evita esas calles y su entorno, también el paseo de la Alameda, donde se concentra la comitiva, y la Marina Norte sobre las 16:30. El Ayuntamiento aún no ha detallado en las páginas consultadas los cortes ni sus horas; la franja de este aviso es orientativa. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/cavalcada-de-reis-2027",
+      "sourceName": "Ayuntamiento de València (agenda de la ciudad)"
+    },
+    {
+      "startsAt": "2027-01-05T17:00:00+01:00",
+      "endsAt": "2027-01-05T22:00:00+01:00",
+      "title": "Plan de movilidad de Navidad: controles de acceso al centro (cada tarde de 17:00 a 22:00)",
+      "place": "Centro de València: plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos y Vilaragut",
+      "zone": "Otra zona",
+      "kind": "tráfico",
+      "level": "medio",
+      "detail": "Cada día desde el 18 de diciembre hasta el 6 de enero, de 17:00 a 22:00: la Policía Local hará controles de saturación en los accesos al centro (plaza del Ayuntamiento, San Vicente Mártir, La Paz, Periodista Azzati, San Pablo, Marqués de Sotelo, Correos, Vilaragut y cruce de avenida del Oeste con Quevedo). Si hay aglomeraciones puede cortar también Colón, Xàtiva, Conde de Salvatierra, Isabel la Católica, Pizarro y Russafa; en los cortes solo pasa transporte público, residentes y acceso a aparcamientos. Evita cruzar el centro esas horas; mucha demanda en la zona comercial. Fuente: Ayuntamiento de València.",
+      "source": "https://www.valencia.es/cas/actualidad/-/content/plan-especial-de-movilidad-de-navidad-de-valencia",
+      "sourceName": "Ayuntamiento de València (plan de movilidad de Navidad)"
     }
   ]
 }
