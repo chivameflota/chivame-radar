@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:22:34+01:00",
+  "updatedAt": "2027-01-02T09:22:49+01:00",
   "alerts": [
     {
       "startsAt": "2027-01-02T00:00:00+01:00",
@@ -69,7 +69,7 @@
       "zone": "Otra zona",
       "kind": "evento",
       "level": "alto",
-      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantiene a las 16:15 en la consulta de la madrugada del sábado, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. Metrovalencia ya no avisa de incidencias en el tranvía que llega al estadio (consulta de la madrugada del sábado). La franja de este aviso es orientativa.",
+      "detail": "Sábado 2 de enero a las 16:15, partido de LaLiga entre los dos equipos de la ciudad. Mucha demanda de ida a Orriols desde las 14:45 y de vuelta desde las 18:00; el Ayuntamiento prevé el partido de 16:15 a 18:15. La calle Santiago Rusiñol estará cortada junto al estadio: recoge fuera de ese tramo. LaLiga lo mantiene a las 16:15 en la consulta de las 9:20 del sábado, pero hay aviso naranja por viento hasta las 18:00: comprueba antes si hay cambios. La franja de este aviso es orientativa.",
       "source": "https://www.laliga.com/clubes/levante-ud/proximos-partidos",
       "sourceName": "LaLiga (calendario oficial)"
     },
@@ -256,14 +256,14 @@
       "sourceName": "Ayuntamiento de València (incidencias de tráfico)"
     },
     {
-      "startsAt": "2027-01-02T06:27:00+01:00",
-      "endsAt": "2027-01-02T09:30:00+01:00",
-      "title": "A-3: vehículo detenido en Chiva, sentido Madrid",
-      "place": "A-3, Chiva (km 335,3, sentido Madrid)",
+      "startsAt": "2027-01-02T09:12:00+01:00",
+      "endsAt": "2027-01-02T12:00:00+01:00",
+      "title": "A-7: carril cortado por obras en un acceso en Torrent, sentido Alicante",
+      "place": "A-7, Torrent (km 344, vía de entrada, sentido Alicante)",
       "zone": "Otra zona",
       "kind": "tráfico",
       "level": "bajo",
-      "detail": "Sábado 2 de enero: la DGT informa de un vehículo detenido en la A-3, en el km 335,3 (Chiva), sentido Madrid, desde las 6:27. No indica carriles cerrados. Precaución al pasar, también por el aviso naranja por viento. Seguía activo a las 7:20. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
+      "detail": "Sábado 2 de enero: la DGT informa de un corte de carril por obras en la vía de entrada a la A-7 del km 344 (Torrent), sentido Alicante, desde las 9:12. Precaución al incorporarte, también por el aviso naranja por viento. Seguía activo a las 9:22. No hay hora de fin; la franja de este aviso es orientativa. Fuente: DGT.",
       "source": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
       "sourceName": "DGT (incidencias de tráfico)"
     },
